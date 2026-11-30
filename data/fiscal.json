@@ -1,0 +1,456 @@
+{
+  "generated": "2026-11-30T05:14:45Z",
+  "sources": [
+    {
+      "source": "us_mts",
+      "country": "US",
+      "status": "ok",
+      "rows": 15,
+      "latest": "2026-10-01",
+      "checked": "2026-11-30T05:14:45Z"
+    },
+    {
+      "source": "apbn_kita",
+      "country": "ID",
+      "status": "failed",
+      "rows": 6,
+      "fallback": "news",
+      "note": "Kemenkeu publication page is a JavaScript app; not worked around",
+      "checked": "2026-11-30T05:14:45Z"
+    }
+  ],
+  "rows": [
+    {
+      "id": "id_apbn_deficit",
+      "country": "ID",
+      "pillars": [
+        "fiscal"
+      ],
+      "name": "Budget deficit (Defisit APBN), year to date",
+      "period": "year to date",
+      "asOf": null,
+      "value": null,
+      "unit": "IDR trillion or % as named",
+      "source": "Kementerian Keuangan, APBN KiTa",
+      "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/apbn-kita",
+      "status": "failed",
+      "fallback": "news",
+      "note": "the Kemenkeu publication page is a JavaScript app with no readable document links; APBN KiTa cannot be read automatically (not worked around)"
+    },
+    {
+      "id": "id_apbn_deficit_gdp",
+      "country": "ID",
+      "pillars": [
+        "fiscal"
+      ],
+      "name": "Deficit as % of GDP",
+      "period": "year to date",
+      "asOf": null,
+      "value": null,
+      "unit": "IDR trillion or % as named",
+      "source": "Kementerian Keuangan, APBN KiTa",
+      "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/apbn-kita",
+      "status": "failed",
+      "fallback": "news",
+      "note": "the Kemenkeu publication page is a JavaScript app with no readable document links; APBN KiTa cannot be read automatically (not worked around)"
+    },
+    {
+      "id": "id_apbn_deficit_vs_target",
+      "country": "ID",
+      "pillars": [
+        "fiscal"
+      ],
+      "name": "Deficit as % of the APBN target",
+      "period": "year to date",
+      "asOf": null,
+      "value": null,
+      "unit": "IDR trillion or % as named",
+      "source": "Kementerian Keuangan, APBN KiTa",
+      "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/apbn-kita",
+      "status": "failed",
+      "fallback": "news",
+      "note": "the Kemenkeu publication page is a JavaScript app with no readable document links; APBN KiTa cannot be read automatically (not worked around)"
+    },
+    {
+      "id": "id_apbn_financing",
+      "country": "ID",
+      "pillars": [
+        "fiscal"
+      ],
+      "name": "Budget financing (Pembiayaan Anggaran), year to date",
+      "period": "year to date",
+      "asOf": null,
+      "value": null,
+      "unit": "IDR trillion or % as named",
+      "source": "Kementerian Keuangan, APBN KiTa",
+      "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/apbn-kita",
+      "status": "failed",
+      "fallback": "news",
+      "note": "the Kemenkeu publication page is a JavaScript app with no readable document links; APBN KiTa cannot be read automatically (not worked around)"
+    },
+    {
+      "id": "id_apbn_revenue",
+      "country": "ID",
+      "pillars": [
+        "fiscal"
+      ],
+      "name": "State revenue (Pendapatan Negara), year to date",
+      "period": "year to date",
+      "asOf": null,
+      "value": null,
+      "unit": "IDR trillion or % as named",
+      "source": "Kementerian Keuangan, APBN KiTa",
+      "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/apbn-kita",
+      "status": "failed",
+      "fallback": "news",
+      "note": "the Kemenkeu publication page is a JavaScript app with no readable document links; APBN KiTa cannot be read automatically (not worked around)"
+    },
+    {
+      "id": "id_apbn_spending",
+      "country": "ID",
+      "pillars": [
+        "fiscal"
+      ],
+      "name": "State spending (Belanja Negara), year to date",
+      "period": "year to date",
+      "asOf": null,
+      "value": null,
+      "unit": "IDR trillion or % as named",
+      "source": "Kementerian Keuangan, APBN KiTa",
+      "url": "https://www.kemenkeu.go.id/informasi-publik/publikasi/apbn-kita",
+      "status": "failed",
+      "fallback": "news",
+      "note": "the Kemenkeu publication page is a JavaScript app with no readable document links; APBN KiTa cannot be read automatically (not worked around)"
+    },
+    {
+      "id": "us_mts_2025_10",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, October 2025 (FY2026)",
+      "period": "month",
+      "asOf": "2025-10-01",
+      "fiscalYear": 2026,
+      "receipts": 404.4,
+      "outlays": 688.7,
+      "deficit": 284.3,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2025_11",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, November 2025 (FY2026)",
+      "period": "month",
+      "asOf": "2025-11-01",
+      "fiscalYear": 2026,
+      "receipts": 336.0,
+      "outlays": 509.3,
+      "deficit": 173.3,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2025_12",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, December 2025 (FY2026)",
+      "period": "month",
+      "asOf": "2025-12-01",
+      "fiscalYear": 2026,
+      "receipts": 484.4,
+      "outlays": 629.1,
+      "deficit": 144.8,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_01",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, January 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-01-01",
+      "fiscalYear": 2026,
+      "receipts": 560.1,
+      "outlays": 654.7,
+      "deficit": 94.6,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_02",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, February 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-02-01",
+      "fiscalYear": 2026,
+      "receipts": 313.1,
+      "outlays": 620.6,
+      "deficit": 307.5,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_03",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, March 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-03-01",
+      "fiscalYear": 2026,
+      "receipts": 384.9,
+      "outlays": 549.0,
+      "deficit": 164.1,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_04",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, April 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-04-01",
+      "fiscalYear": 2026,
+      "receipts": 837.3,
+      "outlays": 622.3,
+      "deficit": -215.0,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_05",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, May 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-05-01",
+      "fiscalYear": 2026,
+      "receipts": 335.5,
+      "outlays": 628.2,
+      "deficit": 292.6,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_06",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, June 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-06-01",
+      "fiscalYear": 2026,
+      "receipts": 495.8,
+      "outlays": 616.1,
+      "deficit": 120.3,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_07",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, July 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-07-01",
+      "fiscalYear": 2026,
+      "receipts": 334.0,
+      "outlays": 766.3,
+      "deficit": 432.3,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_08",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, August 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-08-01",
+      "fiscalYear": 2026,
+      "receipts": 360.0,
+      "outlays": 526.8,
+      "deficit": 166.8,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_09",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, September 2026 (FY2026)",
+      "period": "month",
+      "asOf": "2026-09-01",
+      "fiscalYear": 2026,
+      "receipts": 557.9,
+      "outlays": 584.9,
+      "deficit": 27.0,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_fytd_2026",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, fiscal year 2026 to date",
+      "period": "fiscal year to date",
+      "asOf": "2026-09-01",
+      "fiscalYear": 2026,
+      "receipts": 5403.3,
+      "outlays": 7395.9,
+      "deficit": 1992.6,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": "fiscal year to date through the latest month shown"
+    },
+    {
+      "id": "us_mts_2026_10",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, October 2026 (FY2027)",
+      "period": "month",
+      "asOf": "2026-10-01",
+      "fiscalYear": 2027,
+      "receipts": 368.9,
+      "outlays": 773.0,
+      "deficit": 404.1,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_fytd_2027",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, fiscal year 2027 to date",
+      "period": "fiscal year to date",
+      "asOf": "2026-10-01",
+      "fiscalYear": 2027,
+      "receipts": 368.9,
+      "outlays": 773.0,
+      "deficit": 404.1,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-10-31",
+      "status": "ok",
+      "note": "fiscal year to date through the latest month shown"
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "generated": "2026-11-30T05:14:45Z",
+  "sources": [
+    {
+      "source": "federal_reserve",
+      "country": "US",
+      "status": "ok",
+      "rows": 16,
+      "checked": "2026-11-30T05:14:45Z"
+    },
+    {
+      "source": "bank_indonesia",
+      "country": "ID",
+      "status": "failed",
+      "rows": 12,
+      "fallback": "news",
+      "note": "bi.go.id refuses automated access (not worked around): press releases, statement text, facility rates and votes are unavailable; rows give the BI-Rate change from BIS data only",
+      "checked": "2026-11-30T05:14:45Z"
+    }
+  ],
+  "rows": [
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC January 28-29, 2025",
+      "date": "2025-01-29",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250129.htm",
+      "minutesReleased": "February 19, 2025",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2025-01-29.txt",
+        "texts/fed/implementation_2025-01-29.txt",
+        "texts/fed/minutes_2025-01-29.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "action": "hold",
+      "targetLow": 4.25,
+      "targetHigh": 4.5,
+      "vote": "12-0",
+      "dissents": [],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Adriana D. Kugler; Alberto G. Musalem; Jeffrey R. Schmid; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 4.4,
+        "onrrp": 4.25,
+        "standingRepo": 4.5,
+        "primaryCredit": 4.5
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC March 18-19, 2025",
+      "date": "2025-03-19",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250319.htm",
+      "minutesReleased": "April 09, 2025",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2025-03-19.txt",
+        "texts/fed/implementation_2025-03-19.txt",
+        "texts/fed/minutes_2025-03-19.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "action": "hold",
+      "targetLow": 4.25,
+      "targetHigh": 4.5,
+      "vote": "11-1",
+      "dissents": [
+        "Voting against this action was Christopher J. Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Adriana D. Kugler; Alberto G. Musalem; and Jeffrey R. Schmid",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 4.4,
+        "onrrp": 4.25,
+        "standingRepo": 4.5,
+        "primaryCredit": 4.5
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC May 6-7, 2025",
+      "date": "2025-05-07",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250507.htm",
+      "minutesReleased": "May 28, 2025",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2025-05-07.txt",
+        "texts/fed/implementation_2025-05-07.txt",
+        "texts/fed/minutes_2025-05-07.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "action": "hold",
+      "targetLow": 4.25,
+      "targetHigh": 4.5,
+      "vote": "12-0",
+      "dissents": [],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Neel Kashkari; Adriana D. Kugler; Alberto G. Musalem; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 4.4,
+        "onrrp": 4.25,
+        "standingRepo": 4.5,
+        "primaryCredit": 4.5
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC June 17-18, 2025",
+      "date": "2025-06-18",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250618.htm",
+      "minutesReleased": "July 09, 2025",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2025-06-18.txt",
+        "texts/fed/implementation_2025-06-18.txt",
+        "texts/fed/minutes_2025-06-18.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "action": "hold",
+      "targetLow": 4.25,
+      "targetHigh": 4.5,
+      "vote": "12-0",
+      "dissents": [],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Adriana D. Kugler; Alberto G. Musalem; Jeffrey R. Schmid; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 4.4,
+        "onrrp": 4.25,
+        "standingRepo": 4.5,
+        "primaryCredit": 4.5
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC July 29-30, 2025",
+      "date": "2025-07-30",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250730.htm",
+      "minutesReleased": "August 20, 2025",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2025-07-30.txt",
+        "texts/fed/implementation_2025-07-30.txt",
+        "texts/fed/minutes_2025-07-30.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "action": "hold",
+      "targetLow": 4.25,
+      "targetHigh": 4.5,
+      "vote": "9-2",
+      "dissents": [
+        "Voting against this action were Michelle W. Bowman and Christopher J. Waller, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Alberto G. Musalem; and Jeffrey R. Schmid",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 4.4,
+        "onrrp": 4.25,
+        "standingRepo": 4.5,
+        "primaryCredit": 4.5
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC August 22 (notation vote), 2025",
+      "date": "2025-08-22",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250822a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250822a1.htm",
+      "minutesUrl": null,
+      "minutesReleased": null,
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2025-08-22.txt"
+      ],
+      "status": "ok",
+      "note": "FOMC release without a rate decision (e.g. a notation vote or policy framework statement)",
+      "decisionSentence": null,
+      "action": "no rate decision",
+      "targetLow": null,
+      "targetHigh": null,
+      "vote": null,
+      "dissents": [],
+      "rates": null
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC September 16-17, 2025",
+      "date": "2025-09-17",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250917.htm",
+      "minutesReleased": "October 08, 2025",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2025-09-17.txt",
+        "texts/fed/implementation_2025-09-17.txt",
+        "texts/fed/minutes_2025-09-17.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+      "action": "lower",
+      "targetLow": 4,
+      "targetHigh": 4.25,
+      "vote": "11-1",
+      "dissents": [
+        "Voting against this action was Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Alberto G. Musalem; Jeffrey R. Schmid; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 4.15,
+        "onrrp": 4.0,
+        "standingRepo": 4.25,
+        "primaryCredit": 4.25
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC October 28-29, 2025",
+      "date": "2025-10-29",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20251029.htm",
+      "minutesReleased": "November 19, 2025",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2025-10-29.txt",
+        "texts/fed/implementation_2025-10-29.txt",
+        "texts/fed/minutes_2025-10-29.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent.",
+      "action": "lower",
+      "targetLow": 3.75,
+      "targetHigh": 4,
+      "vote": "10-2",
+      "dissents": [
+        "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting, and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Austan D. Goolsbee; Philip N. Jefferson; Alberto G. Musalem; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 3.9,
+        "onrrp": 3.75,
+        "standingRepo": 4.0,
+        "primaryCredit": 4.0
+      }
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC December 9-10, 2025",
+      "date": "2025-12-10",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20251210.htm",
+      "minutesReleased": "December 30, 2025",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2025-12-10.txt",
+        "texts/fed/implementation_2025-12-10.txt",
+        "texts/fed/minutes_2025-12-10.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-1/2 to 3-3/4 percent.",
+      "action": "lower",
+      "targetLow": 3.5,
+      "targetHigh": 3.75,
+      "vote": "9-3",
+      "dissents": [
+        "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Susan M. Collins; Lisa D. Cook; Philip N. Jefferson; Alberto G. Musalem; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 3.65,
+        "onrrp": 3.5,
+        "standingRepo": 3.75,
+        "primaryCredit": 3.75
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 20-21 January 2026 - quarterly scope",
+      "date": "2026-01-21",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 4.75,
+      "biRatePrev": 4.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC January 27-28, 2026",
+      "date": "2026-01-28",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260128.htm",
+      "minutesReleased": "February 18, 2026",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2026-01-28.txt",
+        "texts/fed/implementation_2026-01-28.txt",
+        "texts/fed/minutes_2026-01-28.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "action": "hold",
+      "targetLow": 3.5,
+      "targetHigh": 3.75,
+      "vote": "10-2",
+      "dissents": [
+        "Voting against this action were Stephen I. Miran and Christopher J. Waller, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Beth M. Hammack; Philip N. Jefferson; Neel Kashkari; Lorie K. Logan; and Anna Paulson",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 3.65,
+        "onrrp": 3.5,
+        "standingRepo": 3.75,
+        "primaryCredit": 3.75
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 18-19 February 2026",
+      "date": "2026-02-19",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 4.75,
+      "biRatePrev": 4.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 16-17 March 2026",
+      "date": "2026-03-17",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 4.75,
+      "biRatePrev": 4.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC March 17-18, 2026",
+      "date": "2026-03-18",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260318.htm",
+      "minutesReleased": "April 08, 2026",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2026-03-18.txt",
+        "texts/fed/implementation_2026-03-18.txt",
+        "texts/fed/minutes_2026-03-18.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "action": "hold",
+      "targetLow": 3.5,
+      "targetHigh": 3.75,
+      "vote": "11-1",
+      "dissents": [
+        "Voting against this action was Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Beth M. Hammack; Philip N. Jefferson; Neel Kashkari; Lorie K. Logan; Anna Paulson; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 3.65,
+        "onrrp": 3.5,
+        "standingRepo": 3.75,
+        "primaryCredit": 3.75
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 21-22 April 2026 - quarterly scope",
+      "date": "2026-04-22",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 4.75,
+      "biRatePrev": 4.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC April 28-29, 2026",
+      "date": "2026-04-29",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260429.htm",
+      "minutesReleased": "May 20, 2026",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2026-04-29.txt",
+        "texts/fed/implementation_2026-04-29.txt",
+        "texts/fed/minutes_2026-04-29.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "action": "hold",
+      "targetLow": 3.5,
+      "targetHigh": 3.75,
+      "vote": "8-4",
+      "dissents": [
+        "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting; and Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time."
+      ],
+      "votingFor": "Jerome H. Powell, Chair; John C. Williams, Vice Chair; Michael S. Barr; Michelle W. Bowman; Lisa D. Cook; Philip N. Jefferson; Anna Paulson; and Christopher J. Waller",
+      "voteNote": "vote count made by counting the names the Fed lists",
+      "rates": {
+        "iorb": 3.65,
+        "onrrp": 3.5,
+        "standingRepo": 3.75,
+        "primaryCredit": 3.75
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 19-20 May 2026",
+      "date": "2026-05-20",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "raise",
+      "biRate": 5.25,
+      "biRatePrev": 4.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia",
+      "meeting": "BI-Rate change outside the official RDG schedule",
+      "date": "2026-06-09",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data)",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "raise",
+      "biRate": 5.5,
+      "biRatePrev": 5.25,
+      "status": "ok",
+      "note": "the BIS series shows a BI-Rate change on a date that is not in the official RDG schedule (possibly an additional meeting); check news for the announcement"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC June 16-17, 2026",
+      "date": "2026-06-17",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
+      "minutesReleased": "July 08, 2026",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2026-06-17.txt",
+        "texts/fed/implementation_2026-06-17.txt",
+        "texts/fed/minutes_2026-06-17.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "action": "hold",
+      "targetLow": 3.5,
+      "targetHigh": 3.75,
+      "vote": "12-0",
+      "dissents": [],
+      "rates": {
+        "iorb": 3.65,
+        "onrrp": 3.5,
+        "standingRepo": 3.75,
+        "primaryCredit": 3.75
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 17-18 June 2026",
+      "date": "2026-06-18",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "raise",
+      "biRate": 5.75,
+      "biRatePrev": 5.5,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 21-22 July 2026 - quarterly scope",
+      "date": "2026-07-22",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 5.75,
+      "biRatePrev": 5.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC July 28-29, 2026",
+      "date": "2026-07-29",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260729.htm",
+      "minutesReleased": "August 19, 2026",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2026-07-29.txt",
+        "texts/fed/implementation_2026-07-29.txt",
+        "texts/fed/minutes_2026-07-29.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "action": "hold",
+      "targetLow": 3.5,
+      "targetHigh": 3.75,
+      "vote": "9-3",
+      "dissents": [
+        "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      ],
+      "rates": {
+        "iorb": 3.65,
+        "onrrp": 3.5,
+        "standingRepo": 3.75,
+        "primaryCredit": 3.75
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 18-19 August 2026",
+      "date": "2026-08-19",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 5.75,
+      "biRatePrev": 5.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC September 15-16, 2026",
+      "date": "2026-09-16",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+      "minutesReleased": "October 07, 2026",
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2026-09-16.txt",
+        "texts/fed/implementation_2026-09-16.txt",
+        "texts/fed/minutes_2026-09-16.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent.",
+      "action": "raise",
+      "targetLow": 3.75,
+      "targetHigh": 4,
+      "vote": "12-0",
+      "dissents": [],
+      "rates": {
+        "iorb": 3.9,
+        "onrrp": 3.75,
+        "standingRepo": 4.0,
+        "primaryCredit": 4.0
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 22-23 September 2026",
+      "date": "2026-09-23",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 5.75,
+      "biRatePrev": 5.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 20-21 October 2026 - quarterly scope and annual review",
+      "date": "2026-10-21",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "hold",
+      "biRate": 5.75,
+      "biRatePrev": 5.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC October 27-28, 2026",
+      "date": "2026-10-28",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+      "minutesUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+      "minutesReleased": "November 18, 2026",
+      "projections": false,
+      "texts": [
+        "texts/fed/statement_2026-10-28.txt",
+        "texts/fed/implementation_2026-10-28.txt",
+        "texts/fed/minutes_2026-10-28.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent.",
+      "action": "hold",
+      "targetLow": 3.75,
+      "targetHigh": 4,
+      "vote": "10-2",
+      "dissents": [
+        "Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      ],
+      "rates": {
+        "iorb": 3.9,
+        "onrrp": 3.75,
+        "standingRepo": 4.0,
+        "primaryCredit": 4.0
+      }
+    },
+    {
+      "country": "ID",
+      "centralBank": "Bank Indonesia (RDG)",
+      "meeting": "Bank Indonesia Board of Governors Meeting (RDG), 17-18 November 2026",
+      "date": "2026-11-18",
+      "pillars": [
+        "monetary",
+        "policy_governance"
+      ],
+      "source": "BIS policy-rate series (Bank Indonesia data) + official RDG date",
+      "url": "https://data.bis.org/topics/CBPOL",
+      "texts": [],
+      "votes": "not published by Bank Indonesia",
+      "dissents": [],
+      "fallback": "news",
+      "rates": {
+        "depositFacility": null,
+        "lendingFacility": null
+      },
+      "action": "raise",
+      "biRate": 6.0,
+      "biRatePrev": 5.75,
+      "status": "ok",
+      "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "generated": "2026-11-30T05:14:48Z",
+  "sources": [
+    {
+      "source": "us_tic",
+      "country": "US",
+      "status": "ok",
+      "rows": 25,
+      "latest": "2026-09-01",
+      "checked": "2026-11-30T05:14:48Z"
+    },
+    {
+      "source": "djppr_sbn_ownership",
+      "country": "ID",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around",
+      "checked": "2026-11-30T05:14:48Z"
+    },
+    {
+      "source": "idx_foreign_flows",
+      "country": "ID",
+      "status": "failed",
+      "fallback": "news",
+      "note": "idx.co.id returns HTTP 403 (Cloudflare bot protection); not worked around",
+      "checked": "2026-11-30T05:14:48Z"
+    },
+    {
+      "source": "bi_srbi_and_weekly_flows",
+      "country": "ID",
+      "status": "failed",
+      "fallback": "news",
+      "note": "bi.go.id refuses automated access (connection reset); not worked around",
+      "checked": "2026-11-30T05:14:48Z"
+    }
+  ],
+  "rows": [
+    {
+      "id": "us_tic_japan",
+      "country": "US",
+      "holder": "Japan",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Japan",
+      "value": 1063.1,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 1068.3,
+      "prevAsOf": "2026-08-01",
+      "chg": -5.2,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_united_kingdom",
+      "country": "US",
+      "holder": "United Kingdom",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by United Kingdom",
+      "value": 985.8,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 994.5,
+      "prevAsOf": "2026-08-01",
+      "chg": -8.7,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_china__mainland",
+      "country": "US",
+      "holder": "China, Mainland",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by China, Mainland",
+      "value": 563.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 590.7,
+      "prevAsOf": "2026-08-01",
+      "chg": -26.8,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_belgium",
+      "country": "US",
+      "holder": "Belgium",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Belgium",
+      "value": 507.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 490.5,
+      "prevAsOf": "2026-08-01",
+      "chg": 17.4,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_cayman_islands",
+      "country": "US",
+      "holder": "Cayman Islands",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Cayman Islands",
+      "value": 486.8,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 463.0,
+      "prevAsOf": "2026-08-01",
+      "chg": 23.8,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_canada",
+      "country": "US",
+      "holder": "Canada",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Canada",
+      "value": 467.7,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 464.6,
+      "prevAsOf": "2026-08-01",
+      "chg": 3.1,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_luxembourg",
+      "country": "US",
+      "holder": "Luxembourg",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Luxembourg",
+      "value": 445.0,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 448.2,
+      "prevAsOf": "2026-08-01",
+      "chg": -3.2,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_ireland",
+      "country": "US",
+      "holder": "Ireland",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Ireland",
+      "value": 344.8,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 352.1,
+      "prevAsOf": "2026-08-01",
+      "chg": -7.3,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_france",
+      "country": "US",
+      "holder": "France",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by France",
+      "value": 332.0,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 363.4,
+      "prevAsOf": "2026-08-01",
+      "chg": -31.4,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_taiwan",
+      "country": "US",
+      "holder": "Taiwan",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Taiwan",
+      "value": 290.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 298.4,
+      "prevAsOf": "2026-08-01",
+      "chg": -7.5,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_switzerland",
+      "country": "US",
+      "holder": "Switzerland",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Switzerland",
+      "value": 289.0,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 285.8,
+      "prevAsOf": "2026-08-01",
+      "chg": 3.2,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_singapore",
+      "country": "US",
+      "holder": "Singapore",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Singapore",
+      "value": 274.5,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 277.9,
+      "prevAsOf": "2026-08-01",
+      "chg": -3.4,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_hong_kong",
+      "country": "US",
+      "holder": "Hong Kong",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Hong Kong",
+      "value": 249.2,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 261.5,
+      "prevAsOf": "2026-08-01",
+      "chg": -12.3,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_india",
+      "country": "US",
+      "holder": "India",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by India",
+      "value": 228.2,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 219.7,
+      "prevAsOf": "2026-08-01",
+      "chg": 8.5,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_norway",
+      "country": "US",
+      "holder": "Norway",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Norway",
+      "value": 209.4,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 214.0,
+      "prevAsOf": "2026-08-01",
+      "chg": -4.6,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_brazil",
+      "country": "US",
+      "holder": "Brazil",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Brazil",
+      "value": 165.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 168.4,
+      "prevAsOf": "2026-08-01",
+      "chg": -2.5,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_korea__south",
+      "country": "US",
+      "holder": "Korea, South",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Korea, South",
+      "value": 139.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 134.2,
+      "prevAsOf": "2026-08-01",
+      "chg": 5.7,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_saudi_arabia",
+      "country": "US",
+      "holder": "Saudi Arabia",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Saudi Arabia",
+      "value": 135.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 141.2,
+      "prevAsOf": "2026-08-01",
+      "chg": -5.3,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_bermuda",
+      "country": "US",
+      "holder": "Bermuda",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Bermuda",
+      "value": 108.5,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 111.8,
+      "prevAsOf": "2026-08-01",
+      "chg": -3.3,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_united_arab_emirates",
+      "country": "US",
+      "holder": "United Arab Emirates",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by United Arab Emirates",
+      "value": 108.1,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 116.1,
+      "prevAsOf": "2026-08-01",
+      "chg": -8.0,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_all_other",
+      "country": "US",
+      "holder": "All Other",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by All Other",
+      "value": 1844.9,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 1852.3,
+      "prevAsOf": "2026-08-01",
+      "chg": -7.4,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_grand_total",
+      "country": "US",
+      "holder": "Grand Total",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Grand Total",
+      "value": 9241.2,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 9316.7,
+      "prevAsOf": "2026-08-01",
+      "chg": -75.5,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_of_which__foreign_official",
+      "country": "US",
+      "holder": "Of Which: Foreign Official",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Of Which: Foreign Official",
+      "value": 3674.7,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 3755.6,
+      "prevAsOf": "2026-08-01",
+      "chg": -80.9,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_of_which__foreign_official_treasury_bills",
+      "country": "US",
+      "holder": "Of Which: Foreign Official Treasury Bills",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Of Which: Foreign Official Treasury Bills",
+      "value": 288.5,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 312.2,
+      "prevAsOf": "2026-08-01",
+      "chg": -23.7,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "us_tic_of_which__foreign_official_t_bonds___notes",
+      "country": "US",
+      "holder": "Of Which: Foreign Official T-Bonds & Notes",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "US Treasury securities held by Of Which: Foreign Official T-Bonds & Notes",
+      "value": 3386.1,
+      "unit": "USD bn, end of month",
+      "asOf": "2026-09-01",
+      "prev": 3443.4,
+      "prevAsOf": "2026-08-01",
+      "chg": -57.3,
+      "chgPeriod": "m/m",
+      "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
+      "status": "ok",
+      "note": "asOf is the month-end the holdings refer to"
+    },
+    {
+      "id": "id_sbn_own_foreign",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Tradable SBN held by foreign investors",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_sbn_own_foreign_share",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Foreign share of tradable SBN",
+      "value": null,
+      "unit": "%",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_sbn_own_bi",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Tradable SBN held by Bank Indonesia",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_sbn_own_banks",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Tradable SBN held by banks",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_sbn_own_insurance_pension",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Tradable SBN held by insurance and pension funds",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_sbn_own_mutual_funds",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Tradable SBN held by mutual funds",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_sbn_own_individuals",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "Tradable SBN held by individuals",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "DJPPR",
+      "url": "https://djppr.kemenkeu.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around"
+    },
+    {
+      "id": "id_idx_foreign_net",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "markets_flows"
+      ],
+      "name": "IDX foreign net buy/sell (equities)",
+      "value": null,
+      "unit": "IDR billion",
+      "asOf": null,
+      "source": "IDX",
+      "url": "https://www.idx.co.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "idx.co.id returns HTTP 403 (Cloudflare bot protection); not worked around"
+    },
+    {
+      "id": "id_srbi_foreign",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "rates_bonds"
+      ],
+      "name": "SRBI held by foreign investors",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "Bank Indonesia",
+      "url": "https://www.bi.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "bi.go.id refuses automated access (connection reset); not worked around"
+    },
+    {
+      "id": "id_bi_weekly_foreign_flows",
+      "country": "ID",
+      "pillars": [
+        "markets_flows",
+        "markets_flows"
+      ],
+      "name": "Weekly foreign net flows: SBN, equities, SRBI (BI release)",
+      "value": null,
+      "unit": "IDR trillion",
+      "asOf": null,
+      "source": "Bank Indonesia",
+      "url": "https://www.bi.go.id/",
+      "status": "failed",
+      "fallback": "news",
+      "note": "bi.go.id refuses automated access (connection reset); not worked around"
+    }
+  ]
+}
