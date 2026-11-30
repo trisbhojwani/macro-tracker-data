@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T05:15:56Z",
+  "generated": "2026-11-30T09:11:02Z",
   "rows": [
     {
       "id": "cmd_coal_newcastle_m",
@@ -948,6 +948,28 @@
       "lastChecked": "2026-11-30T05:13:04Z"
     },
     {
+      "id": "us_corecpi_mom",
+      "country": "US",
+      "pillars": [
+        "growth_inflation"
+      ],
+      "name": "Core CPI month-on-month change (ex food and energy)",
+      "value": 0.29626,
+      "unit": "% m/m",
+      "asOf": "2026-10-01",
+      "prev": 0.33485,
+      "prevAsOf": "2026-09-01",
+      "chg": -0.03859,
+      "chgPeriod": "m/m",
+      "source": "BLS via FRED",
+      "url": "https://fred.stlouisfed.org/series/CPILFESL",
+      "note": "month-on-month % change computed by FRED from the BLS seasonally adjusted index (BLS rounds its own figure to 1 decimal)",
+      "status": "ok",
+      "fallback": null,
+      "frequency": "monthly",
+      "lastChecked": "2026-11-30T09:11:00Z"
+    },
+    {
       "id": "us_corecpi_yoy",
       "country": "US",
       "pillars": [
@@ -963,11 +985,33 @@
       "chgPeriod": "m/m",
       "source": "BLS via FRED",
       "url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "note": "year-on-year % change computed by FRED from the BLS seasonally adjusted index | latest available data is for 2026-09-01",
-      "status": "stale",
+      "note": "year-on-year % change computed by FRED from the BLS seasonally adjusted index | no figure published for 2026-10-01: BLS did not publish a 12-month change for October 2026 because October 2025 prices were never collected (2025 lapse in federal appropriations); see us_corecpi_mom; 2026-09-01 is the latest official value",
+      "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-11-30T05:13:10Z"
+      "lastChecked": "2026-11-30T09:10:59Z"
+    },
+    {
+      "id": "us_cpi_mom",
+      "country": "US",
+      "pillars": [
+        "growth_inflation"
+      ],
+      "name": "CPI month-on-month change, all items",
+      "value": 0.35028,
+      "unit": "% m/m",
+      "asOf": "2026-10-01",
+      "prev": 0.64855,
+      "prevAsOf": "2026-09-01",
+      "chg": -0.29827,
+      "chgPeriod": "m/m",
+      "source": "BLS via FRED",
+      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "note": "month-on-month % change computed by FRED from the BLS seasonally adjusted index (BLS rounds its own figure to 1 decimal)",
+      "status": "ok",
+      "fallback": null,
+      "frequency": "monthly",
+      "lastChecked": "2026-11-30T09:10:57Z"
     },
     {
       "id": "us_cpi_yoy",
@@ -985,11 +1029,11 @@
       "chgPeriod": "m/m",
       "source": "BLS via FRED",
       "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "note": "year-on-year % change computed by FRED from the BLS seasonally adjusted index | latest available data is for 2026-09-01",
-      "status": "stale",
+      "note": "year-on-year % change computed by FRED from the BLS seasonally adjusted index | no figure published for 2026-10-01: BLS did not publish a 12-month change for October 2026 because October 2025 prices were never collected (2025 lapse in federal appropriations); see us_cpi_mom; 2026-09-01 is the latest official value",
+      "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-11-30T05:13:08Z"
+      "lastChecked": "2026-11-30T09:10:56Z"
     },
     {
       "id": "us_dxy",

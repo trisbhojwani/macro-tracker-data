@@ -213,6 +213,10 @@
       "upload": {
         "result": "skipped",
         "reason": "disabled in settings"
+      },
+      "manual_upload": {
+        "at": "2026-11-30T09:11:08Z",
+        "why": "upload was switched off during this run; uploaded by hand after switching it on (CPI rows refreshed first)"
       }
     }
   ]
