@@ -1,32 +1,32 @@
 {
   "latest": {
-    "started": "2026-11-30T05:11:21Z",
+    "started": "2026-12-01T00:00:01Z",
     "modules": {
       "indicators": {
         "result": "ran",
         "summary": {
-          "ok": 29,
-          "stale": 6,
+          "ok": 33,
+          "stale": 4,
           "failed": 22
         },
-        "seconds": 118.5
+        "seconds": 8827.8
       },
       "calendar": {
         "result": "ran",
         "summary": {
-          "events": 37,
+          "events": 35,
           "sources_ok": 5,
           "sources_failed": 3
         },
-        "seconds": 14.2
+        "seconds": 2017.4
       },
       "auctions": {
         "result": "ran",
         "summary": {
-          "auctions": 1278,
+          "auctions": 1280,
           "sources_failed": 2
         },
-        "seconds": 5.6
+        "seconds": 432.5
       },
       "decisions": {
         "result": "ran",
@@ -34,7 +34,7 @@
           "meetings": 28,
           "failed": 0
         },
-        "seconds": 64.8
+        "seconds": 96.0
       },
       "fiscal": {
         "result": "ran",
@@ -42,7 +42,7 @@
           "rows": 21,
           "failed": 6
         },
-        "seconds": 0.7
+        "seconds": 51.4
       },
       "flows": {
         "result": "ran",
@@ -50,22 +50,18 @@
           "rows": 35,
           "failed": 10
         },
-        "seconds": 2.5
+        "seconds": 2.1
       },
       "news": {
         "result": "ran",
         "summary": {
-          "headlines": 352,
+          "headlines": 597,
           "sources_failed": 3
         },
-        "seconds": 5.8
+        "seconds": 5.4
       }
     },
-    "finished": "2026-11-30T05:14:54Z",
-    "upload": {
-      "result": "skipped",
-      "reason": "disabled in settings"
-    }
+    "finished": "2026-12-01T03:10:34Z"
   },
   "runs": [
     {
@@ -218,6 +214,70 @@
         "at": "2026-11-30T09:11:08Z",
         "why": "upload was switched off during this run; uploaded by hand after switching it on (CPI rows refreshed first)"
       }
+    },
+    {
+      "started": "2026-12-01T00:00:01Z",
+      "modules": {
+        "indicators": {
+          "result": "ran",
+          "summary": {
+            "ok": 33,
+            "stale": 4,
+            "failed": 22
+          },
+          "seconds": 8827.8
+        },
+        "calendar": {
+          "result": "ran",
+          "summary": {
+            "events": 35,
+            "sources_ok": 5,
+            "sources_failed": 3
+          },
+          "seconds": 2017.4
+        },
+        "auctions": {
+          "result": "ran",
+          "summary": {
+            "auctions": 1280,
+            "sources_failed": 2
+          },
+          "seconds": 432.5
+        },
+        "decisions": {
+          "result": "ran",
+          "summary": {
+            "meetings": 28,
+            "failed": 0
+          },
+          "seconds": 96.0
+        },
+        "fiscal": {
+          "result": "ran",
+          "summary": {
+            "rows": 21,
+            "failed": 6
+          },
+          "seconds": 51.4
+        },
+        "flows": {
+          "result": "ran",
+          "summary": {
+            "rows": 35,
+            "failed": 10
+          },
+          "seconds": 2.1
+        },
+        "news": {
+          "result": "ran",
+          "summary": {
+            "headlines": 597,
+            "sources_failed": 3
+          },
+          "seconds": 5.4
+        }
+      },
+      "finished": "2026-12-01T03:10:34Z"
     }
   ]
 }
