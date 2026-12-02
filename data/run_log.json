@@ -1,32 +1,32 @@
 {
   "latest": {
-    "started": "2026-12-01T00:00:01Z",
+    "started": "2026-12-02T00:00:44Z",
     "modules": {
       "indicators": {
         "result": "ran",
         "summary": {
-          "ok": 33,
-          "stale": 4,
-          "failed": 22
+          "ok": 32,
+          "stale": 1,
+          "failed": 26
         },
-        "seconds": 8827.8
+        "seconds": 13686.1
       },
       "calendar": {
         "result": "ran",
         "summary": {
-          "events": 35,
+          "events": 37,
           "sources_ok": 5,
           "sources_failed": 3
         },
-        "seconds": 2017.4
+        "seconds": 14.1
       },
       "auctions": {
         "result": "ran",
         "summary": {
-          "auctions": 1280,
+          "auctions": 1281,
           "sources_failed": 2
         },
-        "seconds": 432.5
+        "seconds": 6.8
       },
       "decisions": {
         "result": "ran",
@@ -34,7 +34,7 @@
           "meetings": 28,
           "failed": 0
         },
-        "seconds": 96.0
+        "seconds": 62.3
       },
       "fiscal": {
         "result": "ran",
@@ -42,7 +42,7 @@
           "rows": 21,
           "failed": 6
         },
-        "seconds": 51.4
+        "seconds": 0.5
       },
       "flows": {
         "result": "ran",
@@ -50,18 +50,18 @@
           "rows": 35,
           "failed": 10
         },
-        "seconds": 2.1
+        "seconds": 2.8
       },
       "news": {
         "result": "ran",
         "summary": {
-          "headlines": 597,
+          "headlines": 850,
           "sources_failed": 3
         },
-        "seconds": 5.4
+        "seconds": 5.7
       }
     },
-    "finished": "2026-12-01T03:10:34Z"
+    "finished": "2026-12-02T03:50:22Z"
   },
   "runs": [
     {
@@ -277,7 +277,76 @@
           "seconds": 5.4
         }
       },
-      "finished": "2026-12-01T03:10:34Z"
+      "finished": "2026-12-01T03:10:34Z",
+      "upload": {
+        "result": "uploaded",
+        "repo": "trisbhojwani/macro-tracker-data",
+        "branch": "main"
+      }
+    },
+    {
+      "started": "2026-12-02T00:00:44Z",
+      "modules": {
+        "indicators": {
+          "result": "ran",
+          "summary": {
+            "ok": 32,
+            "stale": 1,
+            "failed": 26
+          },
+          "seconds": 13686.1
+        },
+        "calendar": {
+          "result": "ran",
+          "summary": {
+            "events": 37,
+            "sources_ok": 5,
+            "sources_failed": 3
+          },
+          "seconds": 14.1
+        },
+        "auctions": {
+          "result": "ran",
+          "summary": {
+            "auctions": 1281,
+            "sources_failed": 2
+          },
+          "seconds": 6.8
+        },
+        "decisions": {
+          "result": "ran",
+          "summary": {
+            "meetings": 28,
+            "failed": 0
+          },
+          "seconds": 62.3
+        },
+        "fiscal": {
+          "result": "ran",
+          "summary": {
+            "rows": 21,
+            "failed": 6
+          },
+          "seconds": 0.5
+        },
+        "flows": {
+          "result": "ran",
+          "summary": {
+            "rows": 35,
+            "failed": 10
+          },
+          "seconds": 2.8
+        },
+        "news": {
+          "result": "ran",
+          "summary": {
+            "headlines": 850,
+            "sources_failed": 3
+          },
+          "seconds": 5.7
+        }
+      },
+      "finished": "2026-12-02T03:50:22Z"
     }
   ]
 }

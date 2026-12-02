@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-01T03:07:59Z",
+  "generated": "2026-12-02T03:49:11Z",
   "sources": [
     {
       "source": "us_treasury",
       "country": "US",
-      "checked": "2026-12-01T03:00:47Z",
+      "checked": "2026-12-02T03:49:04Z",
       "status": "ok",
-      "rows": 1280,
-      "latest": "2026-11-30",
+      "rows": 1281,
+      "latest": "2026-12-01",
       "note": null,
       "method": "bidder shares = each group's competitive award / total of indirect+direct+primary dealer competitive awards"
     },
@@ -19,7 +19,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified yet; the 'www.' address also fails a security-certificate check. Not worked around.",
-      "checked": "2026-12-01T03:07:59Z",
+      "checked": "2026-12-02T03:49:11Z",
       "rows": 0
     },
     {
@@ -30,7 +30,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-01T03:07:59Z",
+      "checked": "2026-12-02T03:49:11Z",
       "rows": 0
     }
   ],
@@ -36250,7 +36250,7 @@
       "primaryDealerShare": 33.94,
       "competitiveAccepted": 71308202000.0,
       "source": "US Treasury",
-      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
       "pillars": [
         "rates_bonds",
         "fiscal",
@@ -38746,7 +38746,7 @@
       "primaryDealerShare": 36.13,
       "competitiveAccepted": 91906742500.0,
       "source": "US Treasury",
-      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
       "pillars": [
         "rates_bonds",
         "fiscal",
@@ -40985,6 +40985,38 @@
       "directShare": 11.61,
       "primaryDealerShare": 30.3,
       "competitiveAccepted": 80286495800.0,
+      "source": "US Treasury",
+      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "pillars": [
+        "rates_bonds",
+        "fiscal",
+        "markets_flows"
+      ],
+      "status": "ok",
+      "note": null
+    },
+    {
+      "country": "US",
+      "issuer": "US Treasury",
+      "auction": "Treasury marketable securities",
+      "date": "2026-12-01",
+      "security": "6-Week Bill",
+      "securityType": "Bill",
+      "term": "6-Week",
+      "cusip": "912797VT1",
+      "reopening": true,
+      "size": 90000000000.0,
+      "sizeUnit": "USD",
+      "highYield": null,
+      "highDiscountRate": 4.14,
+      "highDiscountMargin": null,
+      "bidToCover": 2.79,
+      "inflationIndexed": false,
+      "floatingRate": false,
+      "indirectShare": 69.32,
+      "directShare": 5.34,
+      "primaryDealerShare": 25.34,
+      "competitiveAccepted": 86637259400.0,
       "source": "US Treasury",
       "url": "https://www.treasurydirect.gov/auctions/auction-query/",
       "pillars": [
