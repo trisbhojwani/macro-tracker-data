@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-03T04:15:40Z",
+  "generated": "2026-12-04T03:20:22Z",
   "window": {
-    "from": "2026-11-19",
-    "to": "2027-01-14"
+    "from": "2026-11-20",
+    "to": "2027-01-15"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-03T04:15:24Z",
+      "checked": "2026-12-04T02:40:37Z",
       "status": "ok",
       "events": 1,
       "note": null
@@ -16,7 +16,7 @@
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-03T04:15:26Z",
+      "checked": "2026-12-04T02:40:39Z",
       "status": "ok",
       "events": 6,
       "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
@@ -24,23 +24,23 @@
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-03T04:15:29Z",
+      "checked": "2026-12-04T02:41:11Z",
       "status": "ok",
-      "events": 21,
+      "events": 23,
       "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
     },
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-03T04:15:33Z",
-      "status": "ok",
+      "checked": "2026-12-04T03:18:30Z",
+      "status": "failed",
       "events": 4,
-      "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
+      "note": "fetch failed; kept 4 events from the last good run: ConnectionError: api.stlouisfed.org returned HTTP 400"
     },
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-03T04:15:40Z",
+      "checked": "2026-12-04T03:20:22Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-03T04:15:40Z",
+      "checked": "2026-12-04T03:20:22Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-03T04:15:40Z",
+      "checked": "2026-12-04T03:20:22Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,73 +73,13 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-03T04:15:40Z",
+      "checked": "2026-12-04T03:20:22Z",
       "status": "ok",
       "events": 2,
       "note": null
     }
   ],
   "rows": [
-    {
-      "date": "2026-11-19",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "4-Week Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.05,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 115 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-19",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "8-Week Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.11,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 110 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-19",
-      "time": "13:00 ET",
-      "country": "US",
-      "event": "9-Day Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 3.91,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 15 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-19",
-      "time": "13:00 ET",
-      "country": "US",
-      "event": "9-Year 8-Month Note auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 2.903,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 19 bn; actual = high yield (%)",
-      "_src": "us_treasury_auctions"
-    },
     {
       "date": "2026-11-23",
       "time": "11:30 ET",
@@ -417,12 +357,12 @@
       "event": "4-Week Bill auction (reopening)",
       "type": "auction",
       "previous": null,
-      "actual": null,
+      "actual": 4.1,
       "consensus": null,
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 100 bn",
+      "note": "offering USD 100 bn; actual = high discount rate (%)",
       "_src": "us_treasury_auctions"
     },
     {
@@ -432,12 +372,12 @@
       "event": "8-Week Bill auction (reopening)",
       "type": "auction",
       "previous": null,
-      "actual": null,
+      "actual": 4.16,
       "consensus": null,
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 95 bn",
+      "note": "offering USD 95 bn; actual = high discount rate (%)",
       "_src": "us_treasury_auctions"
     },
     {
@@ -456,6 +396,51 @@
       "_src": "bls_via_fred"
     },
     {
+      "date": "2026-12-07",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "13-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 95 bn",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "26-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 82 bn",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "13:00 ET",
+      "country": "US",
+      "event": "3-Year Note auction",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 58 bn",
+      "_src": "us_treasury_auctions"
+    },
+    {
       "date": "2026-12-08",
       "time": "08:30 ET",
       "country": "US",
@@ -469,6 +454,36 @@
       "url": "https://www.bea.gov/news/schedule",
       "note": null,
       "_src": "bea"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "6-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 90 bn",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "13:00 ET",
+      "country": "US",
+      "event": "9-Year 11-Month Note auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 39 bn",
+      "_src": "us_treasury_auctions"
     },
     {
       "date": "2026-12-09",
@@ -514,6 +529,21 @@
       "url": "https://www.bea.gov/news/schedule",
       "note": null,
       "_src": "bea"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:00 ET",
+      "country": "US",
+      "event": "29-Year 11-Month Bond auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 22 bn",
+      "_src": "us_treasury_auctions"
     },
     {
       "date": "2026-12-15",

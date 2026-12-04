@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-03T04:15:49Z",
+  "generated": "2026-12-04T03:20:55Z",
   "sources": [
     {
       "source": "us_treasury",
       "country": "US",
-      "checked": "2026-12-03T04:15:40Z",
+      "checked": "2026-12-04T03:20:22Z",
       "status": "ok",
-      "rows": 1282,
-      "latest": "2026-12-02",
+      "rows": 1284,
+      "latest": "2026-12-03",
       "note": null,
       "method": "bidder shares = each group's competitive award / total of indirect+direct+primary dealer competitive awards"
     },
@@ -19,7 +19,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified yet; the 'www.' address also fails a security-certificate check. Not worked around.",
-      "checked": "2026-12-03T04:15:49Z",
+      "checked": "2026-12-04T03:20:55Z",
       "rows": 0
     },
     {
@@ -30,7 +30,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-03T04:15:49Z",
+      "checked": "2026-12-04T03:20:55Z",
       "rows": 0
     }
   ],
@@ -25786,7 +25786,7 @@
       "primaryDealerShare": 13.14,
       "competitiveAccepted": 43954857700.0,
       "source": "US Treasury",
-      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
       "pillars": [
         "rates_bonds",
         "fiscal",
@@ -34042,7 +34042,7 @@
       "primaryDealerShare": 33.96,
       "competitiveAccepted": 75278439000.0,
       "source": "US Treasury",
-      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
       "pillars": [
         "rates_bonds",
         "fiscal",
@@ -37466,7 +37466,7 @@
       "primaryDealerShare": 40.5,
       "competitiveAccepted": 89426898300.0,
       "source": "US Treasury",
-      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
       "pillars": [
         "rates_bonds",
         "fiscal",
@@ -41049,6 +41049,70 @@
       "directShare": 6.51,
       "primaryDealerShare": 35.24,
       "competitiveAccepted": 74298710000.0,
+      "source": "US Treasury",
+      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "pillars": [
+        "rates_bonds",
+        "fiscal",
+        "markets_flows"
+      ],
+      "status": "ok",
+      "note": null
+    },
+    {
+      "country": "US",
+      "issuer": "US Treasury",
+      "auction": "Treasury marketable securities",
+      "date": "2026-12-03",
+      "security": "4-Week Bill",
+      "securityType": "Bill",
+      "term": "4-Week",
+      "cusip": "912797WN3",
+      "reopening": true,
+      "size": 100000000000.0,
+      "sizeUnit": "USD",
+      "highYield": null,
+      "highDiscountRate": 4.1,
+      "highDiscountMargin": null,
+      "bidToCover": 2.96,
+      "inflationIndexed": false,
+      "floatingRate": false,
+      "indirectShare": 66.34,
+      "directShare": 4.07,
+      "primaryDealerShare": 29.59,
+      "competitiveAccepted": 92408359500.0,
+      "source": "US Treasury",
+      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "pillars": [
+        "rates_bonds",
+        "fiscal",
+        "markets_flows"
+      ],
+      "status": "ok",
+      "note": null
+    },
+    {
+      "country": "US",
+      "issuer": "US Treasury",
+      "auction": "Treasury marketable securities",
+      "date": "2026-12-03",
+      "security": "8-Week Bill",
+      "securityType": "Bill",
+      "term": "8-Week",
+      "cusip": "912797WS2",
+      "reopening": true,
+      "size": 95000000000.0,
+      "sizeUnit": "USD",
+      "highYield": null,
+      "highDiscountRate": 4.16,
+      "highDiscountMargin": null,
+      "bidToCover": 2.79,
+      "inflationIndexed": false,
+      "floatingRate": false,
+      "indirectShare": 65.0,
+      "directShare": 4.13,
+      "primaryDealerShare": 30.87,
+      "competitiveAccepted": 91999684000.0,
       "source": "US Treasury",
       "url": "https://www.treasurydirect.gov/auctions/auction-query/",
       "pillars": [
