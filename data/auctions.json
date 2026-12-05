@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T03:20:55Z",
+  "generated": "2026-12-05T04:26:43Z",
   "sources": [
     {
       "source": "us_treasury",
       "country": "US",
-      "checked": "2026-12-04T03:20:22Z",
+      "checked": "2026-12-05T03:45:06Z",
       "status": "ok",
       "rows": 1284,
       "latest": "2026-12-03",
@@ -19,7 +19,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified yet; the 'www.' address also fails a security-certificate check. Not worked around.",
-      "checked": "2026-12-04T03:20:55Z",
+      "checked": "2026-12-05T04:26:43Z",
       "rows": 0
     },
     {
@@ -30,7 +30,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-04T03:20:55Z",
+      "checked": "2026-12-05T04:26:43Z",
       "rows": 0
     }
   ],
@@ -25850,7 +25850,7 @@
       "primaryDealerShare": 34.86,
       "competitiveAccepted": 29989880000.0,
       "source": "US Treasury",
-      "url": "https://www.treasurydirect.gov/auctions/auction-query/",
+      "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/",
       "pillars": [
         "rates_bonds",
         "fiscal",
