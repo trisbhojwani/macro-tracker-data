@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T03:23:42Z",
+  "generated": "2026-12-07T04:04:43Z",
   "rows": [
     {
       "id": "cmd_coal_newcastle_m",
@@ -22,7 +22,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T00:04:00Z"
+      "lastChecked": "2026-12-07T00:10:43Z"
     },
     {
       "id": "cmd_cpo_m",
@@ -45,7 +45,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T00:04:06Z"
+      "lastChecked": "2026-12-07T00:11:16Z"
     },
     {
       "id": "cmd_gold_m",
@@ -68,7 +68,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T00:04:06Z"
+      "lastChecked": "2026-12-07T00:11:16Z"
     },
     {
       "id": "cmd_nickel_m",
@@ -91,7 +91,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T00:04:06Z"
+      "lastChecked": "2026-12-07T00:11:16Z"
     },
     {
       "id": "id_bi_deposit_facility",
@@ -113,7 +113,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:03:19Z"
+      "lastChecked": "2026-12-07T00:54:58Z"
     },
     {
       "id": "id_bi_lending_facility",
@@ -135,7 +135,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:03:19Z"
+      "lastChecked": "2026-12-07T00:54:58Z"
     },
     {
       "id": "id_birate",
@@ -153,11 +153,11 @@
       "chgPeriod": "m/m",
       "source": "BIS Data Portal",
       "url": "https://data.bis.org/topics/CBPOL",
-      "note": "BI-Rate as collected by the BIS from Bank Indonesia (bi.go.id refuses automated access) | BIS series: Central bank policy rates - Indonesia - Daily - End of period; original source: Bank Indonesia",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to stats.bis.org: ConnectionError: HTTPSConnectionPool(host='stats.bis.org', port=443): Max retries exceeded with url: /api/v1/data/WS_CBPOL/D.ID/all?format=csv&startPeriod=2023-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='stats.bis.org', port=443): Failed to resolve 'stats.bis.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:03:18Z"
+      "lastChecked": "2026-12-07T00:54:52Z"
     },
     {
       "id": "id_car_sales",
@@ -180,7 +180,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:59Z"
+      "lastChecked": "2026-12-07T04:04:02Z"
     },
     {
       "id": "id_cds5y",
@@ -203,7 +203,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:30Z"
+      "lastChecked": "2026-12-07T01:54:40Z"
     },
     {
       "id": "id_consumer_confidence",
@@ -226,7 +226,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:59Z"
+      "lastChecked": "2026-12-07T04:04:02Z"
     },
     {
       "id": "id_corecpi_yoy",
@@ -243,12 +243,12 @@
       "chg": -0.15,
       "chgPeriod": "m/m",
       "source": "BPS (Statistics Indonesia) official press release",
-      "url": "https://webapi.bps.go.id/download.php?f=AQADX393I9WR-7eytRy63jEc17BlbLs8ek_smC_Cfk3BzORS3cTko-3-rB5XV_Gk0di93L7qITa2S-SaIBRO3mPafaDd4B7oImE3Rb6QdNi4Q-LBJ42dbh1WYWeNIGGWc0mW2FzrobGTBj8Emddshv8HTIWzrvizvootBO2Y58Eg1cx9p0GYSS1Z3LmHV4H6Adss2H2zw74P6mqgXui4Wv87STKW5oHG0d-VHRiEuF5zA9HcSTTWH5UOkSOVa2FrmUwtbrJ1sRMtbF72tXGc5q89CGxmgMw_ZF6ETg",
+      "url": "https://webapi.bps.go.id/download.php?f=AQADv3G55N1v-TwYhdmR-GCUVUkg3cMQqnEL6pm0Uq7amvxTqB4fnyi2tO80GdfNAiubN8XGRrj4lQgEPQpkmRpFQ69pNiy964NL-sy_INqxe_8ok1cdCjHodCE2MezAS9k86qGqr7DhGrkyMFNX-6dWc7cpQ153-hi6KBGUyEsSbdVYfCGyK5GIDDlFi2eTgMTIx4uuiPUPpjAOvpu7hRu08MjHFOR_F3YjXOTpKuqepI-eW31kIBkuklseJ8UtzueOoXdI6pSqHp9Y4W6R0TaNvNKP5mmlNZDFTA",
       "note": "value as stated in the BPS press-release summary",
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:14Z"
+      "lastChecked": "2026-12-07T04:03:46Z"
     },
     {
       "id": "id_cpi_yoy",
@@ -271,7 +271,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:27:35Z"
+      "lastChecked": "2026-12-07T04:03:36Z"
     },
     {
       "id": "id_credit_yoy",
@@ -294,7 +294,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "id_current_account",
@@ -312,11 +312,11 @@
       "chgPeriod": "q/q",
       "source": "IMF Data (reported by Bank Indonesia)",
       "url": "https://data.imf.org/",
-      "note": "reported by Bank Indonesia to the IMF; appears later than BI's own release",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.imf.org: ConnectionError: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.STA/BOP/+/IDN.NETCD_T.CAB.USD.Q?c%5BTIME_PERIOD%5D=ge%3A2022&attributes=none&measures=all (Caused by NameResolutionError(\"HTTPSConnection(host='api.imf.org', port=443): Failed to resolve 'api.imf.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-05T01:03:31Z"
+      "lastChecked": "2026-12-07T01:56:09Z"
     },
     {
       "id": "id_deposit_yoy",
@@ -338,7 +338,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "id_external_debt",
@@ -360,7 +360,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:26:59Z"
+      "lastChecked": "2026-12-07T04:01:23Z"
     },
     {
       "id": "id_fx_reserves",
@@ -382,7 +382,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:03:31Z"
+      "lastChecked": "2026-12-07T01:56:09Z"
     },
     {
       "id": "id_gdp_yoy",
@@ -404,7 +404,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-05T01:26:59Z"
+      "lastChecked": "2026-12-07T04:01:23Z"
     },
     {
       "id": "id_hba_coal",
@@ -423,11 +423,11 @@
       "chgPeriod": null,
       "source": "Kementerian ESDM",
       "url": "https://www.esdm.go.id/",
-      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: site says it is under maintenance | https://www.esdm.go.id/id/media-center/arsip-berita: www.esdm.go.id refused the request (HTTP 403)",
+      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: could not connect to minerba.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='minerba.esdm.go.id', port=443): Max retries exceeded with url: /harga_acuan (Caused by NameResolutionError(\"HTTPSConnection(host='minerba.esdm.go.id', port=443): Failed to resolve 'minerba.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\")) | https://www.esdm.go.id/id/media-center/arsip-berita: could not connect to www.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='www.esdm.go.id', port=443): Max retries exceeded with url: /id/media-center/arsip-berita (Caused by NameResolutionError(\"HTTPSConnection(host='www.esdm.go.id', port=443): Failed to resolve 'www.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:01:37Z"
+      "lastChecked": "2026-12-07T00:49:12Z"
     },
     {
       "id": "id_hma_nickel",
@@ -446,11 +446,11 @@
       "chgPeriod": null,
       "source": "Kementerian ESDM",
       "url": "https://www.esdm.go.id/",
-      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: site says it is under maintenance | https://www.esdm.go.id/id/media-center/arsip-berita: www.esdm.go.id refused the request (HTTP 403)",
+      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: could not connect to minerba.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='minerba.esdm.go.id', port=443): Max retries exceeded with url: /harga_acuan (Caused by NameResolutionError(\"HTTPSConnection(host='minerba.esdm.go.id', port=443): Failed to resolve 'minerba.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\")) | https://www.esdm.go.id/id/media-center/arsip-berita: could not connect to www.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='www.esdm.go.id', port=443): Max retries exceeded with url: /id/media-center/arsip-berita (Caused by NameResolutionError(\"HTTPSConnection(host='www.esdm.go.id', port=443): Failed to resolve 'www.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:01:38Z"
+      "lastChecked": "2026-12-07T00:49:23Z"
     },
     {
       "id": "id_hr_cpo",
@@ -470,11 +470,11 @@
       "chgPeriod": null,
       "source": "Kementerian Perdagangan (Kemendag) press release",
       "url": "https://www.kemendag.go.id/berita/siaran-pers/periode-november-2026-hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-komoditas-lainnya-bervariasi",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.kemendag.go.id: ReadTimeout: HTTPSConnectionPool(host='www.kemendag.go.id', port=443): Read timed out. (read timeout=45)",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.kemendag.go.id: ConnectionError: HTTPSConnectionPool(host='www.kemendag.go.id', port=443): Max retries exceeded with url: /berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi (Caused by NameResolutionError(\"HTTPSConnection(host='www.kemendag.go.id', port=443): Failed to resolve 'www.kemendag.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T00:04:06Z"
+      "lastChecked": "2026-12-07T00:11:16Z"
     },
     {
       "id": "id_idx_sectors",
@@ -496,7 +496,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "id_ihsg",
@@ -518,7 +518,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "id_indonia",
@@ -541,7 +541,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:19Z"
+      "lastChecked": "2026-12-07T00:54:58Z"
     },
     {
       "id": "id_ldr",
@@ -563,7 +563,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "id_m2_yoy",
@@ -582,11 +582,11 @@
       "chgPeriod": "m/m",
       "source": "IMF Data (reported by Bank Indonesia)",
       "url": "https://data.imf.org/",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.imf.org: ReadTimeout: HTTPSConnectionPool(host='api.imf.org', port=443): Read timed out. (read timeout=180)",
-      "status": "failed",
+      "note": "reported by Bank Indonesia to the IMF; appears later than BI's own release; % y/y computed from the IMF-published levels | latest available data is for 2026-06-01",
+      "status": "stale",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:59Z"
+      "lastChecked": "2026-12-07T04:04:02Z"
     },
     {
       "id": "id_motorbike_sales",
@@ -609,7 +609,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:59Z"
+      "lastChecked": "2026-12-07T04:04:02Z"
     },
     {
       "id": "id_npl",
@@ -631,7 +631,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "id_oilgas_balance",
@@ -650,11 +650,11 @@
       "chgPeriod": "m/m",
       "source": "BPS (Statistics Indonesia) Web API",
       "url": "https://www.bps.go.id/id/statistics-table/2/MTc1MyMy/x.html",
-      "note": "computed as exports minus imports, both published by BPS; BPS table last updated 2026-12-01 12:42:53",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to webapi.bps.go.id: ConnectionError: HTTPSConnectionPool(host='webapi.bps.go.id', port=443): Max retries exceeded with url: /v1/api/list/model/data/lang/ind/domain/0000/var/1753/th/126/key/***/ (Caused by NameResolutionError(\"HTTPSConnection(host='webapi.bps.go.id', port=443): Failed to resolve 'webapi.bps.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:03:38Z"
+      "lastChecked": "2026-12-07T03:15:29Z"
     },
     {
       "id": "id_pmi",
@@ -676,7 +676,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:59Z"
+      "lastChecked": "2026-12-07T04:04:02Z"
     },
     {
       "id": "id_retail_sales",
@@ -699,7 +699,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:28:59Z"
+      "lastChecked": "2026-12-07T04:04:02Z"
     },
     {
       "id": "id_sbn10y",
@@ -717,11 +717,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '4-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.phei.co.id: ConnectionError: HTTPSConnectionPool(host='www.phei.co.id', port=443): Max retries exceeded with url: /Data/HPW-dan-Imbal-Hasil (Caused by NameResolutionError(\"HTTPSConnection(host='www.phei.co.id', port=443): Failed to resolve 'www.phei.co.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:24Z"
+      "lastChecked": "2026-12-07T01:26:41Z"
     },
     {
       "id": "id_sbn1y",
@@ -739,11 +739,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '4-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.phei.co.id: ConnectionError: HTTPSConnectionPool(host='www.phei.co.id', port=443): Max retries exceeded with url: /Data/HPW-dan-Imbal-Hasil (Caused by NameResolutionError(\"HTTPSConnection(host='www.phei.co.id', port=443): Failed to resolve 'www.phei.co.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:19Z"
+      "lastChecked": "2026-12-07T00:54:58Z"
     },
     {
       "id": "id_sbn20y",
@@ -761,11 +761,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '4-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.phei.co.id: ConnectionError: HTTPSConnectionPool(host='www.phei.co.id', port=443): Max retries exceeded with url: /Data/HPW-dan-Imbal-Hasil (Caused by NameResolutionError(\"HTTPSConnection(host='www.phei.co.id', port=443): Failed to resolve 'www.phei.co.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:27Z"
+      "lastChecked": "2026-12-07T01:42:57Z"
     },
     {
       "id": "id_sbn5y",
@@ -783,11 +783,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '4-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.phei.co.id: ConnectionError: HTTPSConnectionPool(host='www.phei.co.id', port=443): Max retries exceeded with url: /Data/HPW-dan-Imbal-Hasil (Caused by NameResolutionError(\"HTTPSConnection(host='www.phei.co.id', port=443): Failed to resolve 'www.phei.co.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:21Z"
+      "lastChecked": "2026-12-07T01:12:20Z"
     },
     {
       "id": "id_trade_balance",
@@ -805,11 +805,11 @@
       "chgPeriod": "m/m",
       "source": "BPS (Statistics Indonesia) Web API",
       "url": "https://www.bps.go.id/id/statistics-table/2/NDk4IzI=/x.html",
-      "note": "BPS table last updated 2026-12-01 14:03:38",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to webapi.bps.go.id: ConnectionError: HTTPSConnectionPool(host='webapi.bps.go.id', port=443): Max retries exceeded with url: /v1/api/list/model/data/lang/ind/domain/0000/var/498/th/126/key/***/ (Caused by NameResolutionError(\"HTTPSConnection(host='webapi.bps.go.id', port=443): Failed to resolve 'webapi.bps.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T01:03:33Z"
+      "lastChecked": "2026-12-07T01:56:14Z"
     },
     {
       "id": "id_usdidr_bis",
@@ -827,11 +827,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "BIS Data Portal",
       "url": "https://data.bis.org/topics/XRU",
-      "note": "BIS daily exchange rate; not the JISDOR fixing itself | BIS series: Exchange rates against USD Indonesia - Rupiah - Daily - Average of observations through period",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to stats.bis.org: ConnectionError: HTTPSConnectionPool(host='stats.bis.org', port=443): Max retries exceeded with url: /api/v1/data/WS_XRU/D.ID.IDR.A/all?format=csv&startPeriod=2023-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='stats.bis.org', port=443): Failed to resolve 'stats.bis.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:30Z"
+      "lastChecked": "2026-12-07T01:54:40Z"
     },
     {
       "id": "id_usdidr_jisdor",
@@ -853,7 +853,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-05T01:03:30Z"
+      "lastChecked": "2026-12-07T01:54:40Z"
     },
     {
       "id": "us_5y5y",
@@ -876,7 +876,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:26Z"
+      "lastChecked": "2026-12-07T04:04:19Z"
     },
     {
       "id": "us_breakeven10y",
@@ -899,7 +899,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:24Z"
+      "lastChecked": "2026-12-07T04:04:17Z"
     },
     {
       "id": "us_brent",
@@ -922,7 +922,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T03:23:40Z"
+      "lastChecked": "2026-12-07T04:04:41Z"
     },
     {
       "id": "us_broad_dollar",
@@ -945,7 +945,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:30Z"
+      "lastChecked": "2026-12-07T04:04:23Z"
     },
     {
       "id": "us_corecpi_mom",
@@ -967,7 +967,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:45:20Z"
+      "lastChecked": "2026-12-07T04:04:33Z"
     },
     {
       "id": "us_corecpi_yoy",
@@ -989,7 +989,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:45:18Z"
+      "lastChecked": "2026-12-07T04:04:31Z"
     },
     {
       "id": "us_cpi_mom",
@@ -1011,7 +1011,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:45:16Z"
+      "lastChecked": "2026-12-07T04:04:29Z"
     },
     {
       "id": "us_cpi_yoy",
@@ -1033,7 +1033,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T02:44:48Z"
+      "lastChecked": "2026-12-07T04:04:27Z"
     },
     {
       "id": "us_dxy",
@@ -1056,7 +1056,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:30Z"
+      "lastChecked": "2026-12-07T04:04:23Z"
     },
     {
       "id": "us_effr",
@@ -1079,7 +1079,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:14Z"
+      "lastChecked": "2026-12-07T04:04:07Z"
     },
     {
       "id": "us_fedfunds_lower",
@@ -1091,9 +1091,9 @@
       "name": "Fed funds target range, lower limit",
       "value": 3.75,
       "unit": "%",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-06",
       "prev": 3.75,
-      "prevAsOf": "2026-12-03",
+      "prevAsOf": "2026-12-05",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
@@ -1102,7 +1102,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:12Z"
+      "lastChecked": "2026-12-07T04:04:05Z"
     },
     {
       "id": "us_fedfunds_upper",
@@ -1114,9 +1114,9 @@
       "name": "Fed funds target range, upper limit",
       "value": 4.0,
       "unit": "%",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-06",
       "prev": 4.0,
-      "prevAsOf": "2026-12-03",
+      "prevAsOf": "2026-12-05",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
@@ -1125,7 +1125,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:11Z"
+      "lastChecked": "2026-12-07T04:04:04Z"
     },
     {
       "id": "us_gdpnow",
@@ -1148,7 +1148,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-05T03:23:13Z"
+      "lastChecked": "2026-12-07T04:04:39Z"
     },
     {
       "id": "us_nfci",
@@ -1171,7 +1171,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "weekly",
-      "lastChecked": "2026-12-05T02:44:46Z"
+      "lastChecked": "2026-12-07T04:04:25Z"
     },
     {
       "id": "us_payrolls_chg",
@@ -1194,7 +1194,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T03:23:09Z"
+      "lastChecked": "2026-12-07T04:04:35Z"
     },
     {
       "id": "us_real10y",
@@ -1217,7 +1217,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:22Z"
+      "lastChecked": "2026-12-07T04:04:15Z"
     },
     {
       "id": "us_termpremium10y",
@@ -1240,7 +1240,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:28Z"
+      "lastChecked": "2026-12-07T04:04:21Z"
     },
     {
       "id": "us_unemployment",
@@ -1263,7 +1263,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-05T03:23:11Z"
+      "lastChecked": "2026-12-07T04:04:37Z"
     },
     {
       "id": "us_ust10y",
@@ -1286,7 +1286,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:18Z"
+      "lastChecked": "2026-12-07T04:04:11Z"
     },
     {
       "id": "us_ust2y",
@@ -1309,7 +1309,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:16Z"
+      "lastChecked": "2026-12-07T04:04:09Z"
     },
     {
       "id": "us_ust30y",
@@ -1332,7 +1332,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-05T02:27:20Z"
+      "lastChecked": "2026-12-07T04:04:13Z"
     }
   ]
 }

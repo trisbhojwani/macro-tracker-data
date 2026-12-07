@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-05T05:09:08Z",
+  "generated": "2026-12-07T04:06:14Z",
   "sources": [
     {
       "source": "federal_reserve",
       "country": "US",
       "status": "ok",
       "rows": 16,
-      "checked": "2026-12-05T05:09:08Z"
+      "checked": "2026-12-07T04:06:14Z"
     },
     {
       "source": "bank_indonesia",
@@ -15,7 +15,7 @@
       "rows": 12,
       "fallback": "news",
       "note": "bi.go.id refuses automated access (not worked around): press releases, statement text, facility rates and votes are unavailable; rows give the BI-Rate change from BIS data only",
-      "checked": "2026-12-05T05:09:08Z"
+      "checked": "2026-12-07T04:06:14Z"
     }
   ],
   "rows": [
