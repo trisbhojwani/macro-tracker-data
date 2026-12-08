@@ -1,12 +1,13 @@
 {
-  "generated": "2026-12-07T04:06:14Z",
+  "generated": "2026-12-08T01:43:13Z",
   "sources": [
     {
       "source": "federal_reserve",
       "country": "US",
-      "status": "ok",
+      "status": "failed",
       "rows": 16,
-      "checked": "2026-12-07T04:06:14Z"
+      "note": "FOMC calendar not read; kept last good records: could not connect to www.federalreserve.gov: ConnectionError: HTTPSConnectionPool(host='www.federalreserve.gov', port=443): Max retries exceeded with url: /monetarypolicy/fomccalendars.htm (Caused by NameResolutionError(\"HTTPSConnection(host='www.federalreserve.gov', port=443): Failed to resolve 'www.federalreserve.gov' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "checked": "2026-12-08T01:43:13Z"
     },
     {
       "source": "bank_indonesia",
@@ -15,7 +16,7 @@
       "rows": 12,
       "fallback": "news",
       "note": "bi.go.id refuses automated access (not worked around): press releases, statement text, facility rates and votes are unavailable; rows give the BI-Rate change from BIS data only",
-      "checked": "2026-12-07T04:06:14Z"
+      "checked": "2026-12-08T01:43:13Z"
     }
   ],
   "rows": [

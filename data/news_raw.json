@@ -1,51 +1,51 @@
 {
-  "generated": "2026-12-07T04:06:23Z",
+  "generated": "2026-12-08T03:07:15Z",
   "keep_days": 14,
   "sources": [
     {
       "outlet": "Federal Reserve",
       "country": "US",
-      "checked": "2026-12-07T04:06:17Z",
-      "status": "ok",
-      "headlines": 20,
-      "note": null
+      "checked": "2026-12-08T02:01:10Z",
+      "status": "failed",
+      "headlines": 0,
+      "note": "https://www.federalreserve.gov/feeds/press_all.xml: could not connect to www.federalreserve.gov: ConnectionError: HTTPSConnectionPool(host='www.federalreserve.gov', port=443): Max retries exceeded with url: /feeds/press_all.xml (Caused by NameResolutionError(\"HTTPSConnection(host='www.federalreserve.gov', port=443): Failed to resolve 'www.federalreserve.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "outlet": "US Treasury",
       "country": "US",
-      "checked": "2026-12-07T04:06:17Z",
-      "status": "ok",
-      "headlines": 10,
-      "note": null
+      "checked": "2026-12-08T02:18:39Z",
+      "status": "failed",
+      "headlines": 0,
+      "note": "Treasury offers no RSS feed for press releases; headlines are read from the official press-release page; https://home.treasury.gov/news/press-releases: could not connect to home.treasury.gov: ConnectionError: HTTPSConnectionPool(host='home.treasury.gov', port=443): Max retries exceeded with url: /news/press-releases (Caused by NameResolutionError(\"HTTPSConnection(host='home.treasury.gov', port=443): Failed to resolve 'home.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "outlet": "Kontan",
       "country": "ID",
-      "checked": "2026-12-07T04:06:18Z",
-      "status": "ok",
-      "headlines": 100,
-      "note": null
+      "checked": "2026-12-08T02:34:18Z",
+      "status": "failed",
+      "headlines": 0,
+      "note": "https://keuangan.kontan.co.id/rss: could not connect to keuangan.kontan.co.id: ConnectionError: HTTPSConnectionPool(host='keuangan.kontan.co.id', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"HTTPSConnection(host='keuangan.kontan.co.id', port=443): Failed to resolve 'keuangan.kontan.co.id' ([Errno 8] nodename nor servname provided, or not known)\")); https://investasi.kontan.co.id/rss: could not connect to investasi.kontan.co.id: ConnectionError: HTTPSConnectionPool(host='investasi.kontan.co.id', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"HTTPSConnection(host='investasi.kontan.co.id', port=443): Failed to resolve 'investasi.kontan.co.id' ([Errno 8] nodename nor servname provided, or not known)\")); https://nasional.kontan.co.id/rss: could not connect to nasional.kontan.co.id: ConnectionError: HTTPSConnectionPool(host='nasional.kontan.co.id', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"HTTPSConnection(host='nasional.kontan.co.id', port=443): Failed to resolve 'nasional.kontan.co.id' ([Errno 8] nodename nor servname provided, or not known)\")); https://industri.kontan.co.id/rss: could not connect to industri.kontan.co.id: ConnectionError: HTTPSConnectionPool(host='industri.kontan.co.id', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"HTTPSConnection(host='industri.kontan.co.id', port=443): Failed to resolve 'industri.kontan.co.id' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "outlet": "CNBC Indonesia",
       "country": "ID",
-      "checked": "2026-12-07T04:06:20Z",
-      "status": "ok",
-      "headlines": 200,
-      "note": null
+      "checked": "2026-12-08T03:06:57Z",
+      "status": "failed",
+      "headlines": 0,
+      "note": "https://www.cnbcindonesia.com/market/rss: could not connect to www.cnbcindonesia.com: ConnectionError: HTTPSConnectionPool(host='www.cnbcindonesia.com', port=443): Max retries exceeded with url: /market/rss (Caused by NameResolutionError(\"HTTPSConnection(host='www.cnbcindonesia.com', port=443): Failed to resolve 'www.cnbcindonesia.com' ([Errno 8] nodename nor servname provided, or not known)\")); https://www.cnbcindonesia.com/news/rss: could not connect to www.cnbcindonesia.com: ConnectionError: HTTPSConnectionPool(host='www.cnbcindonesia.com', port=443): Max retries exceeded with url: /news/rss (Caused by NameResolutionError(\"HTTPSConnection(host='www.cnbcindonesia.com', port=443): Failed to resolve 'www.cnbcindonesia.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "outlet": "Bisnis",
       "country": "ID",
-      "checked": "2026-12-07T04:06:23Z",
+      "checked": "2026-12-08T03:07:09Z",
       "status": "failed",
       "headlines": 0,
-      "note": "bisnis.com refused the request (HTTP 403) when this was set up; retried every run, not worked around; https://ekonomi.bisnis.com/rss: ekonomi.bisnis.com refused the request (HTTP 403)"
+      "note": "bisnis.com refused the request (HTTP 403) when this was set up; retried every run, not worked around; https://ekonomi.bisnis.com/rss: could not connect to ekonomi.bisnis.com: ConnectionError: HTTPSConnectionPool(host='ekonomi.bisnis.com', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"HTTPSConnection(host='ekonomi.bisnis.com', port=443): Failed to resolve 'ekonomi.bisnis.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "outlet": "Bank Indonesia",
       "country": "ID",
-      "checked": "2026-12-07T04:06:23Z",
+      "checked": "2026-12-08T03:07:15Z",
       "status": "failed",
       "headlines": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
@@ -55,7 +55,7 @@
     {
       "outlet": "Kemenkeu",
       "country": "ID",
-      "checked": "2026-12-07T04:06:23Z",
+      "checked": "2026-12-08T03:07:15Z",
       "status": "failed",
       "headlines": 0,
       "note": "kemenkeu.go.id has no RSS feed and its news pages are a JavaScript app with no readable links; not worked around",
@@ -14927,22 +14927,6 @@
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "fetched": "2026-12-07T04:06:17Z"
-    },
-    {
-      "time": "2026-11-23T18:00:00Z",
-      "outlet": "US Treasury",
-      "country": "US",
-      "title": "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
-      "url": "https://home.treasury.gov/news/press-releases/sb0699/",
-      "fetched": "2026-12-07T04:06:18Z"
-    },
-    {
-      "time": "2026-11-23T18:00:00Z",
-      "outlet": "US Treasury",
-      "country": "US",
-      "title": "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking",
-      "url": "https://home.treasury.gov/news/press-releases/sb0698/",
-      "fetched": "2026-12-07T04:06:18Z"
     }
   ]
 }

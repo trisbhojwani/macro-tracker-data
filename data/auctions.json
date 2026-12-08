@@ -1,15 +1,13 @@
 {
-  "generated": "2026-12-07T04:05:12Z",
+  "generated": "2026-12-08T01:43:08Z",
   "sources": [
     {
       "source": "us_treasury",
       "country": "US",
-      "checked": "2026-12-07T04:05:06Z",
-      "status": "ok",
+      "checked": "2026-12-08T01:42:57Z",
+      "status": "failed",
       "rows": 1284,
-      "latest": "2026-12-03",
-      "note": null,
-      "method": "bidder shares = each group's competitive award / total of indirect+direct+primary dealer competitive awards"
+      "note": "fetch failed; kept last good data: could not connect to www.treasurydirect.gov: ConnectionError: HTTPSConnectionPool(host='www.treasurydirect.gov', port=443): Max retries exceeded with url: /TA_WS/securities/auctioned?format=json&days=400 (Caused by NameResolutionError(\"HTTPSConnection(host='www.treasurydirect.gov', port=443): Failed to resolve 'www.treasurydirect.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "source": "djppr_sun_sbsn",
@@ -19,7 +17,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified yet; the 'www.' address also fails a security-certificate check. Not worked around.",
-      "checked": "2026-12-07T04:05:12Z",
+      "checked": "2026-12-08T01:43:08Z",
       "rows": 0
     },
     {
@@ -30,7 +28,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-07T04:05:12Z",
+      "checked": "2026-12-08T01:43:08Z",
       "rows": 0
     }
   ],

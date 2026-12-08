@@ -1,46 +1,46 @@
 {
-  "generated": "2026-12-07T04:05:05Z",
+  "generated": "2026-12-08T01:42:57Z",
   "window": {
-    "from": "2026-11-23",
-    "to": "2027-01-18"
+    "from": "2026-11-24",
+    "to": "2027-01-19"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-07T04:04:43Z",
-      "status": "ok",
+      "checked": "2026-12-08T01:42:36Z",
+      "status": "failed",
       "events": 1,
-      "note": null
+      "note": "fetch failed; kept 1 events from the last good run: ConnectionError: could not connect to www.federalreserve.gov: ConnectionError: HTTPSConnectionPool(host='www.federalreserve.gov', port=443): Max retries exceeded with url: /monetarypolicy/fomccalendars.htm (Caused by NameResolutionError(\"HTTPSConnection(host='www.federalreserve.gov', port=443): Failed to resolve 'www.federalreserve.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-07T04:04:45Z",
-      "status": "ok",
+      "checked": "2026-12-08T01:42:42Z",
+      "status": "failed",
       "events": 6,
-      "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
+      "note": "fetch failed; kept 6 events from the last good run: ConnectionError: could not connect to www.bea.gov: ConnectionError: HTTPSConnectionPool(host='www.bea.gov', port=443): Max retries exceeded with url: /news/schedule (Caused by NameResolutionError(\"HTTPSConnection(host='www.bea.gov', port=443): Failed to resolve 'www.bea.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-07T04:04:47Z",
-      "status": "ok",
-      "events": 23,
-      "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
+      "checked": "2026-12-08T01:42:47Z",
+      "status": "failed",
+      "events": 20,
+      "note": "fetch failed; kept 20 events from the last good run: ConnectionError: could not connect to www.treasurydirect.gov: ConnectionError: HTTPSConnectionPool(host='www.treasurydirect.gov', port=443): Max retries exceeded with url: /TA_WS/securities/announced?format=json&pagesize=100 (Caused by NameResolutionError(\"HTTPSConnection(host='www.treasurydirect.gov', port=443): Failed to resolve 'www.treasurydirect.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-07T04:04:51Z",
-      "status": "ok",
+      "checked": "2026-12-08T01:42:52Z",
+      "status": "failed",
       "events": 6,
-      "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
+      "note": "fetch failed; kept 6 events from the last good run: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/release/dates?release_id=10&api_key=***&file_type=json&realtime_start=2026-11-24&realtime_end=2027-01-19&include_release_dates_with_no_data=true&sort_order=asc&limit=100 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-07T04:05:05Z",
+      "checked": "2026-12-08T01:42:57Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-07T04:05:05Z",
+      "checked": "2026-12-08T01:42:57Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-07T04:05:05Z",
+      "checked": "2026-12-08T01:42:57Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,58 +73,13 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-07T04:05:05Z",
+      "checked": "2026-12-08T01:42:57Z",
       "status": "ok",
       "events": 2,
       "note": null
     }
   ],
   "rows": [
-    {
-      "date": "2026-11-23",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "13-Week Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.18,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 95 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-23",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "26-Week Bill auction",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.34,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 82 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-23",
-      "time": "13:00 ET",
-      "country": "US",
-      "event": "2-Year Note auction",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.7,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 69 bn; actual = high yield (%)",
-      "_src": "us_treasury_auctions"
-    },
     {
       "date": "2026-11-24",
       "time": "11:30 ET",

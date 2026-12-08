@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-07T04:06:17Z",
+  "generated": "2026-12-08T02:01:10Z",
   "sources": [
     {
       "source": "us_tic",
       "country": "US",
-      "status": "ok",
+      "status": "failed",
       "rows": 25,
-      "latest": "2026-09-01",
-      "checked": "2026-12-07T04:06:17Z"
+      "note": "could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "checked": "2026-12-08T02:01:10Z"
     },
     {
       "source": "djppr_sbn_ownership",
@@ -15,7 +15,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around",
-      "checked": "2026-12-07T04:06:17Z"
+      "checked": "2026-12-08T02:01:10Z"
     },
     {
       "source": "idx_foreign_flows",
@@ -23,7 +23,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "idx.co.id returns HTTP 403 (Cloudflare bot protection); not worked around",
-      "checked": "2026-12-07T04:06:17Z"
+      "checked": "2026-12-08T02:01:10Z"
     },
     {
       "source": "bi_srbi_and_weekly_flows",
@@ -31,7 +31,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-07T04:06:17Z"
+      "checked": "2026-12-08T02:01:10Z"
     }
   ],
   "rows": [
@@ -54,8 +54,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_united_kingdom",
@@ -76,8 +76,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_china__mainland",
@@ -98,8 +98,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_belgium",
@@ -120,8 +120,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_cayman_islands",
@@ -142,8 +142,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_canada",
@@ -164,8 +164,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_luxembourg",
@@ -186,8 +186,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_ireland",
@@ -208,8 +208,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_france",
@@ -230,8 +230,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_taiwan",
@@ -252,8 +252,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_switzerland",
@@ -274,8 +274,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_singapore",
@@ -296,8 +296,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_hong_kong",
@@ -318,8 +318,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_india",
@@ -340,8 +340,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_norway",
@@ -362,8 +362,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_brazil",
@@ -384,8 +384,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_korea__south",
@@ -406,8 +406,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_saudi_arabia",
@@ -428,8 +428,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_bermuda",
@@ -450,8 +450,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_united_arab_emirates",
@@ -472,8 +472,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_all_other",
@@ -494,8 +494,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_grand_total",
@@ -516,8 +516,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_of_which__foreign_official",
@@ -538,8 +538,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_of_which__foreign_official_treasury_bills",
@@ -560,8 +560,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "us_tic_of_which__foreign_official_t_bonds___notes",
@@ -582,8 +582,8 @@
       "chgPeriod": "m/m",
       "source": "US Treasury, TIC Table 5 (Major Foreign Holders)",
       "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt",
-      "status": "ok",
-      "note": "asOf is the month-end the holdings refer to"
+      "status": "failed",
+      "note": "fetch failed, showing last good value: could not connect to ticdata.treasury.gov: ConnectionError: HTTPSConnectionPool(host='ticdata.treasury.gov', port=443): Max retries exceeded with url: /resource-center/data-chart-center/tic/Documents/slt_table5.txt (Caused by NameResolutionError(\"HTTPSConnection(host='ticdata.treasury.gov', port=443): Failed to resolve 'ticdata.treasury.gov' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     {
       "id": "id_sbn_own_foreign",
