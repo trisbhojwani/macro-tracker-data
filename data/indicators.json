@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T01:42:36Z",
+  "generated": "2026-12-09T04:24:50Z",
   "rows": [
     {
       "id": "cmd_coal_newcastle_m",
@@ -22,7 +22,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:11:15Z"
+      "lastChecked": "2026-12-09T00:10:41Z"
     },
     {
       "id": "cmd_cpo_m",
@@ -45,7 +45,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:11:22Z"
+      "lastChecked": "2026-12-09T00:11:14Z"
     },
     {
       "id": "cmd_gold_m",
@@ -68,7 +68,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:11:22Z"
+      "lastChecked": "2026-12-09T00:11:14Z"
     },
     {
       "id": "cmd_nickel_m",
@@ -91,7 +91,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:11:22Z"
+      "lastChecked": "2026-12-09T00:11:14Z"
     },
     {
       "id": "id_bi_deposit_facility",
@@ -113,7 +113,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:44:17Z"
+      "lastChecked": "2026-12-09T00:50:25Z"
     },
     {
       "id": "id_bi_lending_facility",
@@ -135,7 +135,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:44:17Z"
+      "lastChecked": "2026-12-09T00:50:25Z"
     },
     {
       "id": "id_birate",
@@ -157,7 +157,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:44:16Z"
+      "lastChecked": "2026-12-09T00:50:23Z"
     },
     {
       "id": "id_car_sales",
@@ -180,7 +180,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:28Z"
+      "lastChecked": "2026-12-09T03:20:24Z"
     },
     {
       "id": "id_cds5y",
@@ -203,7 +203,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:00:22Z"
+      "lastChecked": "2026-12-09T01:27:04Z"
     },
     {
       "id": "id_consumer_confidence",
@@ -226,7 +226,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:28Z"
+      "lastChecked": "2026-12-09T03:20:24Z"
     },
     {
       "id": "id_corecpi_yoy",
@@ -243,12 +243,12 @@
       "chg": -0.15,
       "chgPeriod": "m/m",
       "source": "BPS (Statistics Indonesia) official press release",
-      "url": "https://webapi.bps.go.id/download.php?f=AQAD8uBTAFp2MiTtj4Yhjlzc5q9mCRiFtBU_smo0zNFybbX-KoymB_bExotO-fARDeY9eAwMfZzO93TQLrzmXJcMz0Z-ZB7XpdbJnTQddFnAeUG1GCHoxRuMuk5w24Tcw1P7I0V9fLUuWBm32uTKxcGQk2NwB2s19kBjp3mq6YT-BK3ufOoV8jpKrhjcv7V8KrvQKlAi9bM1QVomuGUsoZNWPsN7hPKQDq8SI0R2528_fqnK_uOfHyhAG_E5BxY238q5eUDPgbKON1NdWbxz-plFAWflaqRcqors-w",
+      "url": "https://webapi.bps.go.id/download.php?f=AQAD6-dKKZKenhRGneU4iBV1PAvKfbiJl2QhDEel7pM6shvHAEcHvR_hRUY-IRN2oKkivEAPt1q8aTJAOn0FTH8nwDuQbRexFLT_pygADUNaf2lUE63TxGtpMwgOiNML7eKOCxpnJdkaYaP3lJi2ulA78Fzk4n1-xhp64YGyobtZ7T2JZydltRp2yhz--f_-jtS_fKcNoKpGWTBSP33FjlqSkxHwubJxl4uLKavNqd7eZEsUVRGc0SyQ9TP40jke7nS5F1KOL6QKGsHYgTMlUWsXQ68SxlPJHDjfAw",
       "note": "value as stated in the BPS press-release summary",
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:12Z"
+      "lastChecked": "2026-12-09T02:46:21Z"
     },
     {
       "id": "id_cpi_yoy",
@@ -271,7 +271,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:25:33Z"
+      "lastChecked": "2026-12-09T02:45:45Z"
     },
     {
       "id": "id_credit_yoy",
@@ -294,7 +294,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "id_current_account",
@@ -316,7 +316,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-08T01:16:15Z"
+      "lastChecked": "2026-12-09T02:04:12Z"
     },
     {
       "id": "id_deposit_yoy",
@@ -338,7 +338,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "id_external_debt",
@@ -360,7 +360,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:16:44Z"
+      "lastChecked": "2026-12-09T02:28:21Z"
     },
     {
       "id": "id_fx_reserves",
@@ -382,7 +382,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:16:15Z"
+      "lastChecked": "2026-12-09T02:04:12Z"
     },
     {
       "id": "id_gdp_yoy",
@@ -404,7 +404,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-08T01:16:44Z"
+      "lastChecked": "2026-12-09T02:28:21Z"
     },
     {
       "id": "id_hba_coal",
@@ -427,7 +427,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:44:14Z"
+      "lastChecked": "2026-12-09T00:50:21Z"
     },
     {
       "id": "id_hma_nickel",
@@ -450,7 +450,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:44:14Z"
+      "lastChecked": "2026-12-09T00:50:22Z"
     },
     {
       "id": "id_hr_cpo",
@@ -470,11 +470,11 @@
       "chgPeriod": null,
       "source": "Kementerian Perdagangan (Kemendag) press release",
       "url": "https://www.kemendag.go.id/berita/siaran-pers/periode-november-2026-hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-komoditas-lainnya-bervariasi",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.kemendag.go.id: ReadTimeout: HTTPSConnectionPool(host='www.kemendag.go.id', port=443): Read timed out. (read timeout=45)",
-      "status": "failed",
+      "note": "official monthly reference price for CPO export duty; asOf is the month it applies to",
+      "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T00:11:22Z"
+      "lastChecked": "2026-12-09T00:11:14Z"
     },
     {
       "id": "id_idx_sectors",
@@ -496,7 +496,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "id_ihsg",
@@ -518,7 +518,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "id_indonia",
@@ -541,7 +541,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-08T00:44:17Z"
+      "lastChecked": "2026-12-09T00:50:25Z"
     },
     {
       "id": "id_ldr",
@@ -563,7 +563,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "id_m2_yoy",
@@ -582,11 +582,11 @@
       "chgPeriod": "m/m",
       "source": "IMF Data (reported by Bank Indonesia)",
       "url": "https://data.imf.org/",
-      "note": "reported by Bank Indonesia to the IMF; appears later than BI's own release; % y/y computed from the IMF-published levels | latest available data is for 2026-06-01",
-      "status": "stale",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.imf.org: ConnectionError: HTTPSConnectionPool(host='api.imf.org', port=443): Max retries exceeded with url: /external/sdmx/3.0/data/dataflow/IMF.STA/MFS_MA/+/IDN.BM_MAI.XDC.M?c%5BTIME_PERIOD%5D=ge%3A2022&attributes=none&measures=all (Caused by NameResolutionError(\"HTTPSConnection(host='api.imf.org', port=443): Failed to resolve 'api.imf.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:28Z"
+      "lastChecked": "2026-12-09T03:20:24Z"
     },
     {
       "id": "id_motorbike_sales",
@@ -609,7 +609,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:28Z"
+      "lastChecked": "2026-12-09T03:20:24Z"
     },
     {
       "id": "id_npl",
@@ -631,7 +631,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "id_oilgas_balance",
@@ -654,7 +654,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:16:23Z"
+      "lastChecked": "2026-12-09T02:05:14Z"
     },
     {
       "id": "id_pmi",
@@ -676,7 +676,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:28Z"
+      "lastChecked": "2026-12-09T03:20:24Z"
     },
     {
       "id": "id_retail_sales",
@@ -699,7 +699,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:26:28Z"
+      "lastChecked": "2026-12-09T03:20:24Z"
     },
     {
       "id": "id_sbn10y",
@@ -717,11 +717,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '7-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '8-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T00:44:22Z"
+      "lastChecked": "2026-12-09T01:00:39Z"
     },
     {
       "id": "id_sbn1y",
@@ -739,11 +739,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '7-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '8-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T00:44:17Z"
+      "lastChecked": "2026-12-09T00:50:25Z"
     },
     {
       "id": "id_sbn20y",
@@ -761,11 +761,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '7-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '8-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:00:19Z"
+      "lastChecked": "2026-12-09T01:27:01Z"
     },
     {
       "id": "id_sbn5y",
@@ -783,11 +783,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '7-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '8-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T00:44:19Z"
+      "lastChecked": "2026-12-09T01:00:35Z"
     },
     {
       "id": "id_trade_balance",
@@ -809,7 +809,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:16:18Z"
+      "lastChecked": "2026-12-09T02:04:14Z"
     },
     {
       "id": "id_usdidr_bis",
@@ -831,7 +831,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:00:22Z"
+      "lastChecked": "2026-12-09T01:27:04Z"
     },
     {
       "id": "id_usdidr_jisdor",
@@ -853,7 +853,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:00:22Z"
+      "lastChecked": "2026-12-09T01:27:04Z"
     },
     {
       "id": "us_5y5y",
@@ -865,10 +865,10 @@
       "name": "5-year, 5-year forward inflation expectation",
       "value": 2.13,
       "unit": "%",
-      "asOf": "2026-12-07",
-      "prev": 2.1,
-      "prevAsOf": "2026-12-04",
-      "chg": 0.03,
+      "asOf": "2026-12-08",
+      "prev": 2.13,
+      "prevAsOf": "2026-12-07",
+      "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve Bank of St. Louis (FRED)",
       "url": "https://fred.stlouisfed.org/series/T5YIFR",
@@ -876,7 +876,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:09Z"
+      "lastChecked": "2026-12-09T04:24:26Z"
     },
     {
       "id": "us_breakeven10y",
@@ -886,11 +886,11 @@
         "growth_inflation"
       ],
       "name": "10-year breakeven inflation",
-      "value": 2.12,
+      "value": 2.13,
       "unit": "%",
-      "asOf": "2026-12-07",
-      "prev": 2.11,
-      "prevAsOf": "2026-12-04",
+      "asOf": "2026-12-08",
+      "prev": 2.12,
+      "prevAsOf": "2026-12-07",
       "chg": 0.01,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve Bank of St. Louis (FRED)",
@@ -899,7 +899,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:07Z"
+      "lastChecked": "2026-12-09T04:24:24Z"
     },
     {
       "id": "us_brent",
@@ -918,11 +918,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US EIA via FRED",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=DCOILBRENTEU&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
-      "status": "failed",
+      "note": null,
+      "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:40:40Z"
+      "lastChecked": "2026-12-09T04:24:48Z"
     },
     {
       "id": "us_broad_dollar",
@@ -945,7 +945,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:13Z"
+      "lastChecked": "2026-12-09T04:24:30Z"
     },
     {
       "id": "us_corecpi_mom",
@@ -967,7 +967,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:39:58Z"
+      "lastChecked": "2026-12-09T04:24:40Z"
     },
     {
       "id": "us_corecpi_yoy",
@@ -989,7 +989,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:38:21Z"
+      "lastChecked": "2026-12-09T04:24:38Z"
     },
     {
       "id": "us_cpi_mom",
@@ -1011,7 +1011,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:38:19Z"
+      "lastChecked": "2026-12-09T04:24:36Z"
     },
     {
       "id": "us_cpi_yoy",
@@ -1033,7 +1033,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:38:17Z"
+      "lastChecked": "2026-12-09T04:24:34Z"
     },
     {
       "id": "us_dxy",
@@ -1056,7 +1056,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:13Z"
+      "lastChecked": "2026-12-09T04:24:30Z"
     },
     {
       "id": "us_effr",
@@ -1075,11 +1075,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "New York Fed via FRED",
       "url": "https://fred.stlouisfed.org/series/EFFR",
-      "note": null,
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=EFFR&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:37:56Z"
+      "lastChecked": "2026-12-09T03:57:10Z"
     },
     {
       "id": "us_fedfunds_lower",
@@ -1098,11 +1098,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARL",
-      "note": null,
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=DFEDTARL&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:37:54Z"
+      "lastChecked": "2026-12-09T03:45:47Z"
     },
     {
       "id": "us_fedfunds_upper",
@@ -1121,11 +1121,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "note": null,
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=DFEDTARU&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:37:53Z"
+      "lastChecked": "2026-12-09T03:43:03Z"
     },
     {
       "id": "us_gdpnow",
@@ -1135,20 +1135,20 @@
         "global_drivers"
       ],
       "name": "Atlanta Fed GDPNow (current-quarter nowcast)",
-      "value": 3.1036,
+      "value": 1.6079,
       "unit": "% q/q annualised",
       "asOf": "2026-10-01",
       "prev": 3.2721,
       "prevAsOf": "2026-07-01",
-      "chg": -0.1685,
+      "chg": -1.6642,
       "chgPeriod": "q/q",
       "source": "Federal Reserve Bank of Atlanta via FRED",
       "url": "https://fred.stlouisfed.org/series/GDPNOW",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=GDPNOW&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
-      "status": "failed",
+      "note": "asOf is the quarter being nowcast; the model updates several times a month",
+      "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-08T01:40:33Z"
+      "lastChecked": "2026-12-09T04:24:46Z"
     },
     {
       "id": "us_nfci",
@@ -1171,7 +1171,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "weekly",
-      "lastChecked": "2026-12-08T01:38:15Z"
+      "lastChecked": "2026-12-09T04:24:32Z"
     },
     {
       "id": "us_payrolls_chg",
@@ -1190,11 +1190,11 @@
       "chgPeriod": "m/m",
       "source": "BLS via FRED",
       "url": "https://fred.stlouisfed.org/series/PAYEMS",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=PAYEMS&api_key=***&file_type=json&observation_start=2015-01-01&units=chg (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
-      "status": "failed",
+      "note": "monthly change computed by FRED from the BLS level",
+      "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:40:01Z"
+      "lastChecked": "2026-12-09T04:24:42Z"
     },
     {
       "id": "us_real10y",
@@ -1204,12 +1204,12 @@
         "global_drivers"
       ],
       "name": "10-year real yield (TIPS)",
-      "value": 2.9,
+      "value": 2.89,
       "unit": "%",
-      "asOf": "2026-12-04",
-      "prev": 2.95,
-      "prevAsOf": "2026-12-03",
-      "chg": -0.05,
+      "asOf": "2026-12-07",
+      "prev": 2.9,
+      "prevAsOf": "2026-12-04",
+      "chg": -0.01,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve H.15 via FRED",
       "url": "https://fred.stlouisfed.org/series/DFII10",
@@ -1217,7 +1217,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:05Z"
+      "lastChecked": "2026-12-09T04:24:22Z"
     },
     {
       "id": "us_termpremium10y",
@@ -1240,7 +1240,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:11Z"
+      "lastChecked": "2026-12-09T04:24:28Z"
     },
     {
       "id": "us_unemployment",
@@ -1259,11 +1259,11 @@
       "chgPeriod": "m/m",
       "source": "BLS via FRED",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=UNRATE&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
-      "status": "failed",
+      "note": null,
+      "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-08T01:40:26Z"
+      "lastChecked": "2026-12-09T04:24:44Z"
     },
     {
       "id": "us_ust10y",
@@ -1282,11 +1282,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US Treasury / Federal Reserve H.15 via FRED",
       "url": "https://fred.stlouisfed.org/series/DGS10",
-      "note": null,
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=DGS10&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:01Z"
+      "lastChecked": "2026-12-09T04:23:50Z"
     },
     {
       "id": "us_ust2y",
@@ -1305,11 +1305,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US Treasury / Federal Reserve H.15 via FRED",
       "url": "https://fred.stlouisfed.org/series/DGS2",
-      "note": null,
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to api.stlouisfed.org: ConnectionError: HTTPSConnectionPool(host='api.stlouisfed.org', port=443): Max retries exceeded with url: /fred/series/observations?series_id=DGS2&api_key=***&file_type=json&observation_start=2015-01-01 (Caused by NameResolutionError(\"HTTPSConnection(host='api.stlouisfed.org', port=443): Failed to resolve 'api.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:37:58Z"
+      "lastChecked": "2026-12-09T04:14:11Z"
     },
     {
       "id": "us_ust30y",
@@ -1321,10 +1321,10 @@
       "name": "US Treasury 30-year yield",
       "value": 5.37,
       "unit": "%",
-      "asOf": "2026-12-04",
-      "prev": 5.42,
-      "prevAsOf": "2026-12-03",
-      "chg": -0.05,
+      "asOf": "2026-12-07",
+      "prev": 5.37,
+      "prevAsOf": "2026-12-04",
+      "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US Treasury / Federal Reserve H.15 via FRED",
       "url": "https://fred.stlouisfed.org/series/DGS30",
@@ -1332,7 +1332,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-08T01:38:03Z"
+      "lastChecked": "2026-12-09T04:23:57Z"
     }
   ]
 }

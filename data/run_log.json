@@ -1,32 +1,32 @@
 {
   "latest": {
-    "started": "2026-12-08T00:11:15Z",
+    "started": "2026-12-09T00:10:41Z",
     "modules": {
       "indicators": {
         "result": "ran",
         "summary": {
           "ok": 28,
-          "stale": 1,
-          "failed": 30
+          "stale": 0,
+          "failed": 31
         },
-        "seconds": 5481.4
+        "seconds": 15249.2
       },
       "calendar": {
         "result": "ran",
         "summary": {
-          "events": 35,
-          "sources_ok": 1,
-          "sources_failed": 7
+          "events": 34,
+          "sources_ok": 5,
+          "sources_failed": 3
         },
-        "seconds": 20.8
+        "seconds": 24.0
       },
       "auctions": {
         "result": "ran",
         "summary": {
-          "auctions": 1284,
-          "sources_failed": 3
+          "auctions": 1289,
+          "sources_failed": 2
         },
-        "seconds": 10.5
+        "seconds": 8.4
       },
       "decisions": {
         "result": "ran",
@@ -34,34 +34,34 @@
           "meetings": 28,
           "failed": 0
         },
-        "seconds": 5.2
+        "seconds": 66.2
       },
       "fiscal": {
         "result": "ran",
         "summary": {
           "rows": 21,
-          "failed": 21
+          "failed": 6
         },
-        "seconds": 5.2
+        "seconds": 0.6
       },
       "flows": {
         "result": "ran",
         "summary": {
           "rows": 35,
-          "failed": 35
+          "failed": 10
         },
-        "seconds": 1071.7
+        "seconds": 1.1
       },
       "news": {
         "result": "ran",
         "summary": {
-          "headlines": 1858,
-          "sources_failed": 7
+          "headlines": 2160,
+          "sources_failed": 3
         },
-        "seconds": 3964.8
+        "seconds": 5.7
       }
     },
-    "finished": "2026-12-08T03:07:15Z"
+    "finished": "2026-12-09T04:26:36Z"
   },
   "runs": [
     {
@@ -759,7 +759,75 @@
           "seconds": 3964.8
         }
       },
-      "finished": "2026-12-08T03:07:15Z"
+      "finished": "2026-12-08T03:07:15Z",
+      "upload": {
+        "result": "failed",
+        "error": "RuntimeError: git push failed: fatal: unable to access 'https://github.com/trisbhojwani/macro-tracker-data.git/': Could not resolve host: github.com"
+      }
+    },
+    {
+      "started": "2026-12-09T00:10:41Z",
+      "modules": {
+        "indicators": {
+          "result": "ran",
+          "summary": {
+            "ok": 28,
+            "stale": 0,
+            "failed": 31
+          },
+          "seconds": 15249.2
+        },
+        "calendar": {
+          "result": "ran",
+          "summary": {
+            "events": 34,
+            "sources_ok": 5,
+            "sources_failed": 3
+          },
+          "seconds": 24.0
+        },
+        "auctions": {
+          "result": "ran",
+          "summary": {
+            "auctions": 1289,
+            "sources_failed": 2
+          },
+          "seconds": 8.4
+        },
+        "decisions": {
+          "result": "ran",
+          "summary": {
+            "meetings": 28,
+            "failed": 0
+          },
+          "seconds": 66.2
+        },
+        "fiscal": {
+          "result": "ran",
+          "summary": {
+            "rows": 21,
+            "failed": 6
+          },
+          "seconds": 0.6
+        },
+        "flows": {
+          "result": "ran",
+          "summary": {
+            "rows": 35,
+            "failed": 10
+          },
+          "seconds": 1.1
+        },
+        "news": {
+          "result": "ran",
+          "summary": {
+            "headlines": 2160,
+            "sources_failed": 3
+          },
+          "seconds": 5.7
+        }
+      },
+      "finished": "2026-12-09T04:26:36Z"
     }
   ]
 }
