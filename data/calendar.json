@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-09T04:25:14Z",
+  "generated": "2026-12-10T03:12:10Z",
   "window": {
-    "from": "2026-11-25",
-    "to": "2027-01-20"
+    "from": "2026-11-26",
+    "to": "2027-01-21"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-09T04:24:50Z",
+      "checked": "2026-12-10T03:11:56Z",
       "status": "ok",
       "events": 1,
       "note": null
@@ -16,7 +16,7 @@
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-09T04:24:52Z",
+      "checked": "2026-12-10T03:11:57Z",
       "status": "ok",
       "events": 6,
       "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
@@ -24,23 +24,23 @@
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-09T04:24:54Z",
+      "checked": "2026-12-10T03:12:00Z",
       "status": "ok",
-      "events": 19,
+      "events": 15,
       "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
     },
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-09T04:24:59Z",
-      "status": "ok",
+      "checked": "2026-12-10T03:12:06Z",
+      "status": "failed",
       "events": 6,
-      "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
+      "note": "fetch failed; kept 6 events from the last good run: ConnectionError: api.stlouisfed.org returned HTTP 400"
     },
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-09T04:25:14Z",
+      "checked": "2026-12-10T03:12:10Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-09T04:25:14Z",
+      "checked": "2026-12-10T03:12:10Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-09T04:25:14Z",
+      "checked": "2026-12-10T03:12:10Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,73 +73,13 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-09T04:25:14Z",
+      "checked": "2026-12-10T03:12:10Z",
       "status": "ok",
       "events": 2,
       "note": null
     }
   ],
   "rows": [
-    {
-      "date": "2026-11-25",
-      "time": "10:00 ET",
-      "country": "US",
-      "event": "4-Week Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.115,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 105 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "10:00 ET",
-      "country": "US",
-      "event": "8-Week Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.12,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 100 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "17-Week Bill auction",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.25,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 75 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
-    {
-      "date": "2026-11-25",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "7-Year Note auction",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.708,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 44 bn; actual = high yield (%)",
-      "_src": "us_treasury_auctions"
-    },
     {
       "date": "2026-11-30",
       "time": "11:30 ET",
@@ -432,12 +372,12 @@
       "event": "17-Week Bill auction",
       "type": "auction",
       "previous": null,
-      "actual": null,
+      "actual": 4.335,
       "consensus": null,
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 75 bn",
+      "note": "offering USD 75 bn; actual = high discount rate (%)",
       "_src": "us_treasury_auctions"
     },
     {

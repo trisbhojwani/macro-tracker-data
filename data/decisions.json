@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-09T04:26:29Z",
+  "generated": "2026-12-10T03:13:25Z",
   "sources": [
     {
       "source": "federal_reserve",
       "country": "US",
       "status": "ok",
-      "rows": 16,
-      "checked": "2026-12-09T04:26:29Z"
+      "rows": 17,
+      "checked": "2026-12-10T03:13:25Z"
     },
     {
       "source": "bank_indonesia",
@@ -15,7 +15,7 @@
       "rows": 12,
       "fallback": "news",
       "note": "bi.go.id refuses automated access (not worked around): press releases, statement text, facility rates and votes are unavailable; rows give the BI-Rate change from BIS data only",
-      "checked": "2026-12-09T04:26:29Z"
+      "checked": "2026-12-10T03:13:25Z"
     }
   ],
   "rows": [
@@ -929,6 +929,41 @@
       "biRatePrev": 5.75,
       "status": "ok",
       "note": "decision inferred only from the BI-Rate before vs after the meeting date (BIS data); statement text and facility rates unavailable because bi.go.id refuses automated access"
+    },
+    {
+      "country": "US",
+      "centralBank": "Federal Reserve (FOMC)",
+      "meeting": "FOMC December 8-9, 2026",
+      "date": "2026-12-09",
+      "pillars": [
+        "monetary",
+        "policy_governance",
+        "global_drivers"
+      ],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "implementationUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "minutesUrl": null,
+      "minutesReleased": null,
+      "projections": true,
+      "texts": [
+        "texts/fed/statement_2026-12-09.txt",
+        "texts/fed/implementation_2026-12-09.txt"
+      ],
+      "status": "ok",
+      "note": null,
+      "decisionSentence": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+      "action": "raise",
+      "targetLow": 4,
+      "targetHigh": 4.25,
+      "vote": "12-0",
+      "dissents": [],
+      "rates": {
+        "iorb": 4.15,
+        "onrrp": 4.0,
+        "standingRepo": 4.25,
+        "primaryCredit": 4.25
+      }
     }
   ]
 }
