@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-10T03:13:26Z",
+  "generated": "2026-12-11T02:22:47Z",
   "sources": [
     {
       "source": "us_mts",
       "country": "US",
       "status": "ok",
-      "rows": 15,
-      "latest": "2026-10-01",
-      "checked": "2026-12-10T03:13:26Z"
+      "rows": 16,
+      "latest": "2026-11-01",
+      "checked": "2026-12-11T02:22:47Z"
     },
     {
       "source": "apbn_kita",
@@ -16,7 +16,7 @@
       "rows": 6,
       "fallback": "news",
       "note": "Kemenkeu publication page is a JavaScript app; not worked around",
-      "checked": "2026-12-10T03:13:26Z"
+      "checked": "2026-12-11T02:22:47Z"
     }
   ],
   "rows": [
@@ -140,7 +140,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -162,7 +162,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -184,7 +184,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -206,7 +206,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -228,7 +228,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -250,7 +250,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -272,7 +272,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -294,7 +294,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -316,7 +316,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -338,7 +338,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -360,7 +360,7 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -377,12 +377,12 @@
       "asOf": "2026-09-01",
       "fiscalYear": 2026,
       "receipts": 557.9,
-      "outlays": 584.9,
-      "deficit": 27.0,
+      "outlays": 580.6,
+      "deficit": 22.8,
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -399,12 +399,12 @@
       "asOf": "2026-09-01",
       "fiscalYear": 2026,
       "receipts": 5403.3,
-      "outlays": 7395.9,
-      "deficit": 1992.6,
+      "outlays": 7391.7,
+      "deficit": 1988.3,
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": "fiscal year to date through the latest month shown"
     },
@@ -426,7 +426,29 @@
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
+      "status": "ok",
+      "note": null
+    },
+    {
+      "id": "us_mts_2026_11",
+      "country": "US",
+      "pillars": [
+        "fiscal",
+        "rates_bonds",
+        "global_drivers"
+      ],
+      "name": "Federal budget, November 2026 (FY2027)",
+      "period": "month",
+      "asOf": "2026-11-01",
+      "fiscalYear": 2027,
+      "receipts": 357.1,
+      "outlays": 539.7,
+      "deficit": 182.6,
+      "unit": "USD bn; deficit positive, surplus negative",
+      "source": "US Treasury, Monthly Treasury Statement (Table 1)",
+      "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": null
     },
@@ -440,15 +462,15 @@
       ],
       "name": "Federal budget, fiscal year 2027 to date",
       "period": "fiscal year to date",
-      "asOf": "2026-10-01",
+      "asOf": "2026-11-01",
       "fiscalYear": 2027,
-      "receipts": 368.9,
-      "outlays": 773.0,
-      "deficit": 404.1,
+      "receipts": 726.0,
+      "outlays": 1312.7,
+      "deficit": 586.6,
       "unit": "USD bn; deficit positive, surplus negative",
       "source": "US Treasury, Monthly Treasury Statement (Table 1)",
       "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government",
-      "publication": "2026-10-31",
+      "publication": "2026-11-30",
       "status": "ok",
       "note": "fiscal year to date through the latest month shown"
     }

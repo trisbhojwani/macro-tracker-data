@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-10T03:12:10Z",
+  "generated": "2026-12-11T01:49:43Z",
   "window": {
-    "from": "2026-11-26",
-    "to": "2027-01-21"
+    "from": "2026-11-27",
+    "to": "2027-01-22"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-10T03:11:56Z",
+      "checked": "2026-12-11T01:49:13Z",
       "status": "ok",
       "events": 1,
       "note": null
@@ -16,31 +16,31 @@
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-10T03:11:57Z",
+      "checked": "2026-12-11T01:49:14Z",
       "status": "ok",
-      "events": 6,
+      "events": 7,
       "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
     },
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-10T03:12:00Z",
+      "checked": "2026-12-11T01:49:16Z",
       "status": "ok",
-      "events": 15,
+      "events": 18,
       "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
     },
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-10T03:12:06Z",
-      "status": "failed",
-      "events": 6,
-      "note": "fetch failed; kept 6 events from the last good run: ConnectionError: api.stlouisfed.org returned HTTP 400"
+      "checked": "2026-12-11T01:49:21Z",
+      "status": "ok",
+      "events": 8,
+      "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
     },
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-10T03:12:10Z",
+      "checked": "2026-12-11T01:49:43Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-10T03:12:10Z",
+      "checked": "2026-12-11T01:49:43Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-10T03:12:10Z",
+      "checked": "2026-12-11T01:49:43Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,7 +73,7 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-10T03:12:10Z",
+      "checked": "2026-12-11T01:49:43Z",
       "status": "ok",
       "events": 2,
       "note": null
@@ -397,6 +397,36 @@
     },
     {
       "date": "2026-12-10",
+      "time": null,
+      "country": "US",
+      "event": "Consumer Price Index (CPI): CPI % y/y",
+      "type": "release",
+      "previous": 3.71725,
+      "actual": 3.73251,
+      "consensus": null,
+      "confirmed": false,
+      "source": "BLS (schedule via FRED)",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "note": "CPI % y/y; as first published (period 2026-11-01)",
+      "_src": "bls_via_fred"
+    },
+    {
+      "date": "2026-12-10",
+      "time": null,
+      "country": "US",
+      "event": "Consumer Price Index (CPI): Core CPI % y/y",
+      "type": "release",
+      "previous": 2.56584,
+      "actual": 2.92681,
+      "consensus": null,
+      "confirmed": false,
+      "source": "BLS (schedule via FRED)",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "note": "Core CPI % y/y; as first published (period 2026-11-01)",
+      "_src": "bls_via_fred"
+    },
+    {
+      "date": "2026-12-10",
       "time": "08:30 ET",
       "country": "US",
       "event": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
@@ -417,12 +447,12 @@
       "event": "4-Week Bill auction (reopening)",
       "type": "auction",
       "previous": null,
-      "actual": null,
+      "actual": 4.105,
       "consensus": null,
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 100 bn",
+      "note": "offering USD 100 bn; actual = high discount rate (%)",
       "_src": "us_treasury_auctions"
     },
     {
@@ -430,6 +460,36 @@
       "time": "11:30 ET",
       "country": "US",
       "event": "8-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": 4.2,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 95 bn; actual = high discount rate (%)",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:00 ET",
+      "country": "US",
+      "event": "29-Year 11-Month Bond auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": 5.3,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 22 bn; actual = high yield (%)",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "13-Week Bill auction (reopening)",
       "type": "auction",
       "previous": null,
       "actual": null,
@@ -441,10 +501,10 @@
       "_src": "us_treasury_auctions"
     },
     {
-      "date": "2026-12-10",
-      "time": "13:00 ET",
+      "date": "2026-12-14",
+      "time": "11:30 ET",
       "country": "US",
-      "event": "29-Year 11-Month Bond auction (reopening)",
+      "event": "26-Week Bill auction",
       "type": "auction",
       "previous": null,
       "actual": null,
@@ -452,7 +512,7 @@
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 22 bn",
+      "note": "offering USD 82 bn",
       "_src": "us_treasury_auctions"
     },
     {
@@ -469,6 +529,21 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule",
       "_src": "bls_via_fred"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "6-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 90 bn",
+      "_src": "us_treasury_auctions"
     },
     {
       "date": "2026-12-16",
@@ -490,6 +565,21 @@
       "time": "08:30 ET",
       "country": "US",
       "event": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "type": "release",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "note": null,
+      "_src": "bea"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "10:00 ET",
+      "country": "US",
+      "event": "Experimental Quarterly Consumer Spending by State",
       "type": "release",
       "previous": null,
       "actual": null,

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T03:13:28Z",
+  "generated": "2026-12-11T02:22:49Z",
   "sources": [
     {
       "source": "us_tic",
@@ -7,7 +7,7 @@
       "status": "ok",
       "rows": 25,
       "latest": "2026-09-01",
-      "checked": "2026-12-10T03:13:28Z"
+      "checked": "2026-12-11T02:22:49Z"
     },
     {
       "source": "djppr_sbn_ownership",
@@ -15,7 +15,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; not worked around",
-      "checked": "2026-12-10T03:13:28Z"
+      "checked": "2026-12-11T02:22:49Z"
     },
     {
       "source": "idx_foreign_flows",
@@ -23,7 +23,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "idx.co.id returns HTTP 403 (Cloudflare bot protection); not worked around",
-      "checked": "2026-12-10T03:13:28Z"
+      "checked": "2026-12-11T02:22:49Z"
     },
     {
       "source": "bi_srbi_and_weekly_flows",
@@ -31,7 +31,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-10T03:13:28Z"
+      "checked": "2026-12-11T02:22:49Z"
     }
   ],
   "rows": [
