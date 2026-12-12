@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-11T01:49:43Z",
+  "generated": "2026-12-12T02:36:40Z",
   "window": {
-    "from": "2026-11-27",
-    "to": "2027-01-22"
+    "from": "2026-11-28",
+    "to": "2027-01-23"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-11T01:49:13Z",
+      "checked": "2026-12-12T02:04:28Z",
       "status": "ok",
       "events": 1,
       "note": null
@@ -16,7 +16,7 @@
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-11T01:49:14Z",
+      "checked": "2026-12-12T02:04:29Z",
       "status": "ok",
       "events": 7,
       "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
@@ -24,7 +24,7 @@
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-11T01:49:16Z",
+      "checked": "2026-12-12T02:04:31Z",
       "status": "ok",
       "events": 18,
       "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
@@ -32,7 +32,7 @@
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-11T01:49:21Z",
+      "checked": "2026-12-12T02:04:35Z",
       "status": "ok",
       "events": 8,
       "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
@@ -40,7 +40,7 @@
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-11T01:49:43Z",
+      "checked": "2026-12-12T02:36:40Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-11T01:49:43Z",
+      "checked": "2026-12-12T02:36:40Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-11T01:49:43Z",
+      "checked": "2026-12-12T02:36:40Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,7 +73,7 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-11T01:49:43Z",
+      "checked": "2026-12-12T02:36:40Z",
       "status": "ok",
       "events": 2,
       "note": null
@@ -356,13 +356,13 @@
       "country": "US",
       "event": "FOMC meeting (8-9 December 2026)",
       "type": "meeting",
-      "previous": null,
-      "actual": null,
+      "previous": 4.0,
+      "actual": 4.25,
       "consensus": null,
       "confirmed": true,
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "note": "decision announced on the last day of the meeting; includes Summary of Economic Projections",
+      "note": "decision announced on the last day of the meeting; includes Summary of Economic Projections; previous/actual = Fed funds target, upper limit (%) before/after the meeting",
       "_src": "fomc"
     },
     {

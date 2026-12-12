@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T02:22:47Z",
+  "generated": "2026-12-12T05:14:02Z",
   "sources": [
     {
       "source": "us_mts",
@@ -7,7 +7,7 @@
       "status": "ok",
       "rows": 16,
       "latest": "2026-11-01",
-      "checked": "2026-12-11T02:22:47Z"
+      "checked": "2026-12-12T05:14:02Z"
     },
     {
       "source": "apbn_kita",
@@ -16,7 +16,7 @@
       "rows": 6,
       "fallback": "news",
       "note": "Kemenkeu publication page is a JavaScript app; not worked around",
-      "checked": "2026-12-11T02:22:47Z"
+      "checked": "2026-12-12T05:14:02Z"
     }
   ],
   "rows": [
