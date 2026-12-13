@@ -1,13 +1,15 @@
 {
-  "generated": "2026-12-12T03:30:41Z",
+  "generated": "2026-12-13T03:28:51Z",
   "sources": [
     {
       "source": "us_treasury",
       "country": "US",
-      "checked": "2026-12-12T02:36:40Z",
-      "status": "failed",
+      "checked": "2026-12-13T02:27:58Z",
+      "status": "ok",
       "rows": 1293,
-      "note": "fetch failed; kept last good data: could not connect to www.treasurydirect.gov: ConnectionError: HTTPSConnectionPool(host='www.treasurydirect.gov', port=443): Read timed out."
+      "latest": "2026-12-10",
+      "note": null,
+      "method": "bidder shares = each group's competitive award / total of indirect+direct+primary dealer competitive awards"
     },
     {
       "source": "djppr_sun_sbsn",
@@ -17,7 +19,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified yet; the 'www.' address also fails a security-certificate check. Not worked around.",
-      "checked": "2026-12-12T03:30:41Z",
+      "checked": "2026-12-13T03:28:51Z",
       "rows": 0
     },
     {
@@ -28,7 +30,7 @@
       "status": "failed",
       "fallback": "news",
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
-      "checked": "2026-12-12T03:30:41Z",
+      "checked": "2026-12-13T03:28:51Z",
       "rows": 0
     }
   ],

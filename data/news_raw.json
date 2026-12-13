@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T05:14:10Z",
+  "generated": "2026-12-13T04:01:28Z",
   "keep_days": 14,
   "sources": [
     {
       "outlet": "Federal Reserve",
       "country": "US",
-      "checked": "2026-12-12T05:14:04Z",
+      "checked": "2026-12-13T04:01:22Z",
       "status": "ok",
       "headlines": 20,
       "note": null
@@ -13,7 +13,7 @@
     {
       "outlet": "US Treasury",
       "country": "US",
-      "checked": "2026-12-12T05:14:04Z",
+      "checked": "2026-12-13T04:01:22Z",
       "status": "ok",
       "headlines": 10,
       "note": null
@@ -21,7 +21,7 @@
     {
       "outlet": "Kontan",
       "country": "ID",
-      "checked": "2026-12-12T05:14:07Z",
+      "checked": "2026-12-13T04:01:24Z",
       "status": "ok",
       "headlines": 100,
       "note": null
@@ -29,7 +29,7 @@
     {
       "outlet": "CNBC Indonesia",
       "country": "ID",
-      "checked": "2026-12-12T05:14:08Z",
+      "checked": "2026-12-13T04:01:25Z",
       "status": "ok",
       "headlines": 200,
       "note": null
@@ -37,7 +37,7 @@
     {
       "outlet": "Bisnis",
       "country": "ID",
-      "checked": "2026-12-12T05:14:10Z",
+      "checked": "2026-12-13T04:01:27Z",
       "status": "failed",
       "headlines": 0,
       "note": "bisnis.com refused the request (HTTP 403) when this was set up; retried every run, not worked around; https://ekonomi.bisnis.com/rss: ekonomi.bisnis.com refused the request (HTTP 403)"
@@ -45,7 +45,7 @@
     {
       "outlet": "Bank Indonesia",
       "country": "ID",
-      "checked": "2026-12-12T05:14:10Z",
+      "checked": "2026-12-13T04:01:28Z",
       "status": "failed",
       "headlines": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around",
@@ -55,7 +55,7 @@
     {
       "outlet": "Kemenkeu",
       "country": "ID",
-      "checked": "2026-12-12T05:14:10Z",
+      "checked": "2026-12-13T04:01:28Z",
       "status": "failed",
       "headlines": 0,
       "note": "kemenkeu.go.id has no RSS feed and its news pages are a JavaScript app with no readable links; not worked around",
@@ -65,12 +65,836 @@
   ],
   "rows": [
     {
+      "time": "2026-12-13T03:55:41Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Kementerian ESDM Tak Persoalkan Impor Bijih Nikel, Ini Alasannya",
+      "url": "https://industri.kontan.co.id/news/kementerian-esdm-tak-persoalkan-impor-bijih-nikel-ini-alasannya",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T03:45:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Bos BI dan Menkeu Blak-blakan Alasan Dolar AS Sempat Rp18.400",
+      "url": "https://www.cnbcindonesia.com/market/20261213090324-17-793683/bos-bi-menkeu-blak-blakan-alasan-dolar-as-sempat-rp18400",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T03:44:09Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Perkuat Keamanan Aset Kripto, Bitget Luncurkan Omnibus Custody",
+      "url": "https://investasi.kontan.co.id/news/perkuat-keamanan-aset-kripto-bitget-luncurkan-omnibus-custody",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T03:15:20Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Tak Terima Kalah, Pendukung Netanyahu Ricuh-Blokir Jalan Tel Aviv",
+      "url": "https://www.cnbcindonesia.com/news/20261213064608-7-793657/tak-terima-kalah-pendukung-netanyahu-ricuh-blokir-jalan-tel-aviv",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T02:52:27Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "The Fed Masih Hawkish, Harga Emas Berpotensi Melemah Pekan Depan",
+      "url": "https://investasi.kontan.co.id/news/the-fed-masih-hawkish-harga-emas-berpotensi-melemah-pekan-depan",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T02:45:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Daftar Perusahaan Besar yang Mulai PHK Karyawan di Akhir 2026",
+      "url": "https://www.cnbcindonesia.com/market/20261213084150-17-793682/daftar-perusahaan-besar-yang-mulai-phk-karyawan-di-akhir-2026",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T02:31:48Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "OJK Perbarui Peta Jalan IAKD 2027-2031, Ini Alasannya",
+      "url": "https://investasi.kontan.co.id/news/ojk-perbarui-peta-jalan-iakd-2027-2031-ini-alasannya",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T02:30:17Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Resmi Jadi Wapres, Amran Langsung Kunjungi ke Papua",
+      "url": "https://www.cnbcindonesia.com/news/20261213083717-4-793681/resmi-jadi-wapres-amran-langsung-kunjungi-ke-papua",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T02:00:27Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Kemenkeu Buka 1.915 Formasi CPNS 2026, Bea Cukai dan Pajak Paling Banyak",
+      "url": "https://www.cnbcindonesia.com/news/20261213070427-4-793665/kemenkeu-buka-1915-formasi-cpns-2026-bea-cukai-pajak-paling-banyak",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T01:58:15Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Summarecon Crown Gading Hadirkan SPKLU Ultra Fast",
+      "url": "https://industri.kontan.co.id/news/summarecon-crown-gading-hadirkan-spklu-ultra-fast",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T01:54:33Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Mencermati Pentingnya Disiplin Fiskal di Tengah Ketidakpastian Global",
+      "url": "https://nasional.kontan.co.id/news/mencermati-pentingnya-disiplin-fiskal-di-tengah-ketidakpastian-global",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T01:49:08Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "OJK Targetkan Pemanfaatan Stablecoin Rupiah Bisa Terealisasi pada Kuartal I-2027",
+      "url": "https://investasi.kontan.co.id/news/ojk-targetkan-pemanfaatan-stablecoin-rupiah-bisa-terealisasi-pada-kuartal-i-2027",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T01:45:29Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ledakan Dahsyat Guncang Pabrik Bahan Peledak di Serbia, 11 Orang Tewas",
+      "url": "https://www.cnbcindonesia.com/news/20261212212732-7-793640/ledakan-dahsyat-guncang-pabrik-bahan-peledak-di-serbia-11-orang-tewas",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T01:30:35Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Kadin Soroti Dampak Penyelewengan BBM Subsidi untuk Kebutuhan Industri",
+      "url": "https://industri.kontan.co.id/news/kadin-soroti-dampak-penyelewengan-bbm-subsidi-untuk-kebutuhan-industri-1",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T01:30:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ini Cara Ikut Penghapusan Sanksi Pajak, Bisa Dapat 100% di Akhir 2026",
+      "url": "https://www.cnbcindonesia.com/news/20261213064458-4-793656/ini-cara-ikut-penghapusan-sanksi-pajak-bisa-dapat-100-di-akhir-2026",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T00:41:40Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Harga Emas Antam Hari Ini Tetap di Level Rp 2.495.000 Per Gram, Minggu (13/12)",
+      "url": "https://investasi.kontan.co.id/news/harga-emas-antam-hari-ini-tetap-di-level-rp-2495000-per-gram-minggu-1312",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T00:40:30Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Netanyahu Melawan! Serukan Demo Besar-besaran Gulingkan PM Baru",
+      "url": "https://www.cnbcindonesia.com/news/20261213062949-4-793653/netanyahu-melawan-serukan-demo-besar-besaran-gulingkan-pm-baru",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T00:31:27Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Bukan Sekedar Limbah, Sampah Disulap Jadi Energi Listrik dan Bahan Bakar",
+      "url": "https://www.cnbcindonesia.com/news/20261212191327-4-793635/bukan-sekedar-limbah-sampah-disulap-jadi-energi-listrik-bahan-bakar",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-13T00:31:00Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "DJP Catat Penerimaan dari Program Penghapusan Sanksi Pajak Sebesar Rp 2,23 Triliun",
+      "url": "https://nasional.kontan.co.id/news/djp-catat-penerimaan-dari-program-penghapusan-sanksi-pajak-sebesar-rp-223-triliun",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T00:15:02Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Suku Bunga Naik, Bank Jaga Likuiditas Valas dan Selektif Kerek Bunga Deposito",
+      "url": "https://keuangan.kontan.co.id/news/suku-bunga-naik-bank-jaga-likuiditas-valas-dan-selektif-kerek-bunga-deposito",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-13T00:00:25Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Prabowo Mau Subsidi BBM hingga Pendidikan Masuk Sistem Bansos Digital",
+      "url": "https://www.cnbcindonesia.com/news/20261213061725-4-793652/prabowo-mau-subsidi-bbm-hingga-pendidikan-masuk-sistem-bansos-digital",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T23:50:30Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Minat Liburan Nataru Naik, Masyarakat Pilih Paket Perjalanan Murah",
+      "url": "https://nasional.kontan.co.id/news/minat-liburan-nataru-naik-masyarakat-pilih-paket-perjalanan-murah",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T23:40:34Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Netflix Rebut Hak Siar Piala Dunia 2030-2034, Nilainya Rp60 Triliun!",
+      "url": "https://www.cnbcindonesia.com/news/20261213055934-4-793650/netflix-rebut-hak-siar-piala-dunia-2030-2034-nilainya-rp60-triliun",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T23:30:03Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Wapres Amran Akan Kunjungi Wamena, Fokus Dorong Ekonomi dan Kesejahteraan Papua",
+      "url": "https://nasional.kontan.co.id/news/wapres-amran-akan-kunjungi-wamena-fokus-dorong-ekonomi-dan-kesejahteraan-papua",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T23:20:52Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Prabowo ke KTT G20 AS, Indonesia Bidik Investasi dan Akses Pasar",
+      "url": "https://www.cnbcindonesia.com/news/20261213054952-4-793649/prabowo-ke-ktt-g20-as-indonesia-bidik-investasi-akses-pasar",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T23:00:48Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "KTT G20 Jadi Panggung Trump, Siap Teken Kesepakatan Dagang Baru",
+      "url": "https://www.cnbcindonesia.com/news/20261213054048-4-793648/ktt-g20-jadi-panggung-trump-siap-teken-kesepakatan-dagang-baru",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T23:00:34Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "IHSG Masih Rawan Koreksi pada Senin (14/12), Simak Rekomendasi Saham Berikut",
+      "url": "https://investasi.kontan.co.id/news/ihsg-masih-rawan-koreksi-pada-senin-1412-simak-rekomendasi-saham-berikut",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T22:55:28Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Harga Minyak Diprediksi Bertahan US$ 80 per Barel, APBN 2027 Berpotensi Tertekan",
+      "url": "https://nasional.kontan.co.id/news/harga-minyak-diprediksi-bertahan-us-80-per-barel-apbn-2027-berpotensi-tertekan",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T22:51:24Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Tabel Harga Emas Batangan Antam (12 Desember 2026), Cek Semua Ukuran",
+      "url": "https://investasi.kontan.co.id/news/tabel-harga-emas-batangan-antam-12-desember-2026-cek-semua-ukuran",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T21:35:56Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Harta Otto Toto Sugiri, Sang Bill Gates Indonesia, Susut Rp121 Triliun pada 2026",
+      "url": "https://nasional.kontan.co.id/news/harta-otto-toto-sugiri-sang-bill-gates-indonesia-susut-rp121-triliun-pada-2026",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T21:00:19Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "&#8203;Pelamar CPNS Polisi Hutan Tembus 191.741 Orang, Lampaui Kuota, Cek PNS Gaji Polhut?",
+      "url": "https://nasional.kontan.co.id/news/pelamar-cpns-polisi-hutan-tembus-191741-orang-lampaui-kuota-cek-pns-gaji-polhut",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T15:36:50Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Ini Destinasi Asia Timur yang Dicari Wisatawan Indonesia Untuk Libur Akhir Tahun",
+      "url": "https://industri.kontan.co.id/news/libur-akhir-tahun-ini-destinasi-asia-timur-yang-banyak-dicari-wisatawan-indonesia",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T15:13:20Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Libur Akhir Tahun, Waspadai Modus Phishing yang Mengincar Rekening Bank",
+      "url": "https://keuangan.kontan.co.id/news/libur-akhir-tahun-waspadai-modus-phishing-yang-mengincar-rekening-bank",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T14:56:59Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Paramount Land Perkuat Bisnis Komersial, Raih Pengakuan Asia",
+      "url": "https://industri.kontan.co.id/news/paramount-land-perkuat-bisnis-komersial-raih-pengakuan-asia",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T14:45:36Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Cek Dompet! Ini Daftar Uang Rupiah yang Dicabut Peredarannya oleh BI",
+      "url": "https://www.cnbcindonesia.com/market/20261212170126-17-793616/cek-dompet-ini-daftar-uang-rupiah-yang-dicabut-peredarannya-oleh-bi",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T14:45:04Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Potret Horor Usai Penembakan Milwaukee Islamic Center, Dua Tewas",
+      "url": "https://www.cnbcindonesia.com/news/20261212175238-7-793620/potret-horor-usai-penembakan-milwaukee-islamic-center-dua-tewas",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T14:36:25Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Kasus Robot Trading NET89 Masuk Meja Hijau, Aset Rp1,5 T Diamankan",
+      "url": "https://www.cnbcindonesia.com/market/20261212211831-17-793639/kasus-robot-trading-net89-masuk-meja-hijau-aset-rp15-t-diamankan",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T14:08:24Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Patra Jasa Perkuat Sinergi dan Tata Kelola Bisnis",
+      "url": "https://industri.kontan.co.id/news/patra-jasa-perkuat-sinergi-dan-tata-kelola-bisnis",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T14:06:22Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Upaya Pemerintah Lindungi Masyarakat dari Risiko Iklim dan Bencana",
+      "url": "https://www.cnbcindonesia.com/news/20261212185621-4-793633/upaya-pemerintah-lindungi-masyarakat-dari-risiko-iklim-dan-bencana",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T14:04:03Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "PDI-P Kritik Pemilihan Amran sebagai Wapres Lewat Musyawarah Mufakat",
+      "url": "https://nasional.kontan.co.id/news/pdi-p-kritik-pemilihan-amran-sebagai-wapres-lewat-musyawarah-mufakat",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T14:00:09Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ribuan Orang Kepung MK Korsel, Protes Pemakzulan Ketua MA",
+      "url": "https://www.cnbcindonesia.com/news/20261211210949-7-793521/ribuan-orang-kepung-mk-korsel-protes-pemakzulan-ketua-ma",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T13:45:45Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Jelang Tutup Tahun 7 Perusahaan Antre IPO, Mayoritas Beraset Jumbo",
+      "url": "https://www.cnbcindonesia.com/market/20261212180443-17-793629/jelang-tutup-tahun-7-perusahaan-antre-ipo-mayoritas-beraset-jumbo",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T13:42:49Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Investasi Hilirisasi Dibidik US$ 618 Miliar hingga 2040, Ini Tantangannya",
+      "url": "https://industri.kontan.co.id/news/investasi-hilirisasi-dibidik-us-618-miliar-hingga-2040-ini-tantangannya",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T13:30:54Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Penampakan Bus Penumpang Ukraina Usai Dihantam Drone Rusia, 25 Tewas",
+      "url": "https://www.cnbcindonesia.com/news/20261212063248-7-793545/penampakan-bus-penumpang-ukraina-usai-dihantam-drone-rusia-25-tewas",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T13:25:16Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "5 Proyek Tol Baru Jakarta Telan Rp74,6 T, Target Operasi mulai 2028",
+      "url": "https://www.cnbcindonesia.com/news/20261212150146-4-793597/5-proyek-tol-baru-jakarta-telan-rp746-t-target-operasi-mulai-2028",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T13:22:40Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Impor Penuhi 80% Kebutuhan BBM, Subsidi Energi 2026 Berpotensi Rp 827 Triliun",
+      "url": "https://nasional.kontan.co.id/news/impor-penuhi-80-kebutuhan-bbm-subsidi-energi-2026-berpotensi-rp-827-triliun",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T13:01:45Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Kopdes Gerakkan Ekonomi Desa Melalui Layanan dan Aktivitas Usaha",
+      "url": "https://www.cnbcindonesia.com/news/20261212185143-4-793632/kopdes-gerakkan-ekonomi-desa-melalui-layanan-dan-aktivitas-usaha",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T13:00:20Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ledakan Dahsyat Pabrik Peledak Serbia, Muncul Awan Jamur-700 Luka",
+      "url": "https://www.cnbcindonesia.com/news/20261212193000-4-793636/ledakan-dahsyat-pabrik-peledak-serbia-muncul-awan-jamur-700-luka",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T12:45:08Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Deretan Emiten Mau Delisting, Siapkan Buyback hingga Ratusan M",
+      "url": "https://www.cnbcindonesia.com/market/20261212173008-17-793618/deretan-emiten-mau-delisting-siapkan-buyback-hingga-ratusan-m",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T12:33:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Infrastruktur Transportasi Siap Hadapi Lonjakan Arus Nataru",
+      "url": "https://www.cnbcindonesia.com/news/20261212190800-4-793634/infrastruktur-transportasi-siap-hadapi-lonjakan-arus-nataru",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T12:30:28Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "El Nino Mengamuk! Peternak Lebah Chile Kehilangan 20% Sarang",
+      "url": "https://www.cnbcindonesia.com/news/20261211135205-7-793316/el-nino-mengamuk-peternak-lebah-chile-kehilangan-20-sarang",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T12:26:29Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Harga Tepung Tapioka Naik, Kemendag Soroti Penurunan Pasokan Ubi Kayu",
+      "url": "https://industri.kontan.co.id/news/harga-tepung-tapioka-naik-kemendag-soroti-penurunan-pasokan-ubi-kayu",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T12:14:23Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "KPK Minta Tata Kelola Dana Haji Diperkuat, Ini Sejumlah Catatannya",
+      "url": "https://nasional.kontan.co.id/news/kpk-minta-tata-kelola-dana-haji-diperkuat-ini-sejumlah-catatannya",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T12:14:03Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Pecahkan Rekor MURI, Agung Beri Tiga Ayah Hebat Pekanbaru Hadiah Umra",
+      "url": "https://www.cnbcindonesia.com/news/20261212180403-4-793628/pecahkan-rekor-muri-agung-beri-tiga-ayah-hebat-pekanbaru-hadiah-umra",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T11:45:54Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Penampakan Warga Paraguay Bangun Rumah Tripleks Usai Badai Maut",
+      "url": "https://www.cnbcindonesia.com/news/20261210170520-7-793008/penampakan-warga-paraguay-bangun-rumah-tripleks-usai-badai-maut",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T11:38:50Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Cek Status Penerima BSU Bisa Mandiri Mulai 12 Desember, Ini Caranya",
+      "url": "https://www.cnbcindonesia.com/news/20261212182748-4-793631/cek-status-penerima-bsu-bisa-mandiri-mulai-12-desember-ini-caranya",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T11:30:48Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Sekolah Rakyat Buka Peluang Masyarakat Raih Masa Depan Cerah",
+      "url": "https://www.cnbcindonesia.com/news/20261212182626-4-793630/sekolah-rakyat-buka-peluang-masyarakat-raih-masa-depan-cerah",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T11:30:33Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "5 Modus Tipu-Tipu 'Kekinian', Loker Palsu hingga Incar Limit Paylater",
+      "url": "https://www.cnbcindonesia.com/market/20261212144632-17-793594/5-modus-tipu-tipu-kekinian-loker-palsu-hingga-incar-limit-paylater",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T11:26:22Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Mendagri Ungkap Kunci Negara Bertahan, Soroti Birokrasi yang Melayani",
+      "url": "https://www.cnbcindonesia.com/news/20261212175821-4-793627/mendagri-ungkap-kunci-negara-bertahan-soroti-birokrasi-yang-melayani",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T11:15:34Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Terpilih jadi Wapres, Intip Isi Garasi Amran Sulaiman",
+      "url": "https://www.cnbcindonesia.com/news/20261212143634-4-793593/terpilih-jadi-wapres-intip-isi-garasi-amran-sulaiman",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T10:57:34Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Pertamina Perkuat Industri Lokal, Belanja PDN 2026 Diproyeksi Rp533 T",
+      "url": "https://www.cnbcindonesia.com/news/20261212175207-4-793619/pertamina-perkuat-industri-lokal-belanja-pdn-2026-diproyeksi-rp533-t",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T10:45:29Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Simak Strategi Pamapersada Nusantara Kelola Air di Operasional Pertambangan",
+      "url": "https://industri.kontan.co.id/news/simak-strategi-pamapersada-nusantara-kelola-air-di-operasional-pertambangan",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T10:45:21Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Harta Orang Terkaya RI Menguap Rp2.354 T Imbas IHSG Rontok",
+      "url": "https://www.cnbcindonesia.com/market/20261212135206-17-793589/harta-orang-terkaya-ri-menguap-rp2354-t-imbas-ihsg-rontok",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T10:30:46Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Transaksi Harian Bursa Anjlok 38% Sepekan saat IHSG Longsor 4%",
+      "url": "https://www.cnbcindonesia.com/market/20261212133145-17-793587/transaksi-harian-bursa-anjlok-38-sepekan-saat-ihsg-longsor-4",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T10:24:22Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Apresiasi Jurnalistik Pertamina 2026, Menghargai Karya Jurnalistik",
+      "url": "https://www.cnbcindonesia.com/news/20261212170740-4-793617/apresiasi-jurnalistik-pertamina-2026-menghargai-karya-jurnalistik",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T10:10:14Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "IHSG Anjlok 4% Sepekan, Kapitalisasi Pasar Menguap Rp313 T",
+      "url": "https://www.cnbcindonesia.com/market/20261212132814-17-793586/ihsg-anjlok-4-sepekan-kapitalisasi-pasar-menguap-rp313-t",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T10:00:14Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Harga Bitcoin Berpotensi Anjlok ke US$ 30.000, Ini Peringatan Anthony Scaramucci",
+      "url": "https://investasi.kontan.co.id/news/harga-bitcoin-berpotensi-anjlok-ke-us-30000-ini-peringatan-anthony-scaramucci",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T10:00:11Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Video: Kulik Strategi Investasi MI Hadapi Sentimen MSCI hingga SdanP DJI",
+      "url": "https://www.cnbcindonesia.com/market/20261204143743-19-791195/video-kulik-strategi-investasi-mi-hadapi-sentimen-msci-hingga-sp-dji",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:51:18Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Pemerintah Jamin Rasa Aman Perempuan dan Anak Lewat Layanan SAPA 129",
+      "url": "https://www.cnbcindonesia.com/news/20261212153554-4-793599/pemerintah-jamin-rasa-aman-perempuan-dan-anak-lewat-layanan-sapa-129",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:45:23Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Asing Buang Saham Rp2,85 T, Ada Transaksi Jumbo di Pasar Nego",
+      "url": "https://www.cnbcindonesia.com/market/20261212130523-17-793585/asing-buang-saham-rp285-t-ada-transaksi-jumbo-di-pasar-nego",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:42:36Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Danantara Mulai Buka Laporan Keuangan, Seberapa Cepat Dibandingkan SWF Global?",
+      "url": "https://nasional.kontan.co.id/news/danantara-mulai-buka-laporan-keuangan-seberapa-cepat-dibandingkan-swf-global",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T09:35:58Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ngeri! Negara Ini Dijuluki Kuburan Maskapai Penerbangan, Kok Bisa?",
+      "url": "https://www.cnbcindonesia.com/news/20261212140858-4-793591/ngeri-negara-ini-dijuluki-kuburan-maskapai-penerbangan-kok-bisa",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:34:01Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Gelar Parade Akbar Barongan, Pemkab Blora Bidik Pengakuan UNESCO",
+      "url": "https://www.cnbcindonesia.com/news/20261212162933-4-793610/gelar-parade-akbar-barongan-pemkab-blora-bidik-pengakuan-unesco",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:25:14Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ketua MA 2020-2024 M. Syarifuddin Meninggal Dunia, Berikut Profilnya",
+      "url": "https://www.cnbcindonesia.com/news/20261212160538-4-793603/ketua-ma-2020-2024-m-syarifuddin-meninggal-dunia-berikut-profilnya",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:23:35Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "bank bjb Gelar Anugerah Guru Linuhung Provinsi Jawa Barat 2026",
+      "url": "https://www.cnbcindonesia.com/news/20261212162029-4-793607/bank-bjb-gelar-anugerah-guru-linuhung-provinsi-jawa-barat-2026",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T09:22:49Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Polri Bidik Peredaran Narkoba di Tempat Hiburan Malam, Pengelola Jadi Sasaran",
+      "url": "https://nasional.kontan.co.id/news/polri-bidik-peredaran-narkoba-di-tempat-hiburan-malam-pengelola-jadi-sasaran",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T09:05:57Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Jaga Tata Kelola dan Integritas Bisnis, TBS Energi Utama (TOBA) Raih Penghargaan",
+      "url": "https://industri.kontan.co.id/news/jaga-tata-kelola-dan-integritas-bisnis-tbs-energi-utama-toba-raih-penghargaan",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T09:05:24Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "BRIN Gandeng Yayasan Buka Pendanaan Alternatif Riset Biodiversitas Lewat Lelang Hijau",
+      "url": "https://nasional.kontan.co.id/news/brin-gandeng-yayasan-buka-pendanaan-alternatif-riset-biodiversitas-lewat-lelang-hijau",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T09:00:17Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Video: Cara AI Bantu Perusahaan Tambang Kelola Fasilitas dan Energi",
+      "url": "https://www.cnbcindonesia.com/market/20261203144459-19-790888/video-cara-ai-bantu-perusahaan-tambang-kelola-fasilitas-energi",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T08:52:42Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "IPA Dorong Perbaikan Iklim Investasi Hulu Migas, 68 Cekungan Belum Dieksplorasi",
+      "url": "https://industri.kontan.co.id/news/ipa-dorong-perbaikan-iklim-investasi-hulu-migas-68-cekungan-belum-dieksplorasi",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T08:43:42Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "67% Pengusaha Tahan Ekspansi, Apindo Soroti Prospek Investasi 2027",
+      "url": "https://nasional.kontan.co.id/news/67-pengusaha-tahan-ekspansi-apindo-soroti-prospek-investasi-2027",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T08:34:49Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Cek Kesehatan Gratis, Wujud Negara Hadir Beri Akses Layanan Kesehatan",
+      "url": "https://www.cnbcindonesia.com/news/20261212152838-4-793598/cek-kesehatan-gratis-wujud-negara-hadir-beri-akses-layanan-kesehatan",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T08:31:32Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "WIKA Kantongi Kontrak Rp 574,74 Miliar untuk Bangun Pabrik Pupuk Petrokimia Gresik",
+      "url": "https://industri.kontan.co.id/news/wika-kantongi-kontrak-rp-57474-miliar-untuk-bangun-pabrik-pupuk-petrokimia-gresik",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T08:27:04Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Generali Indonesia Perkuat Jaringan Keagenan dan Perluas Jangkauan Perlindungan",
+      "url": "https://keuangan.kontan.co.id/news/generali-indonesia-perkuat-jaringan-keagenan-dan-perluas-jangkauan-perlindungan",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T08:15:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Penemuan Harta Karun Emas Raksasa, Potensinya Bisa Sampai 62.000 Kg",
+      "url": "https://www.cnbcindonesia.com/news/20261212112345-4-793573/penemuan-harta-karun-emas-raksasa-potensinya-bisa-sampai-62000-kg",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T08:07:30Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Jamkrindo Perkuat Program Pemberdayaan Inklusif",
+      "url": "https://keuangan.kontan.co.id/news/jamkrindo-perkuat-program-pemberdayaan-inklusif",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T08:02:20Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "BUMA Jaga Komitmen Utang, Bidik Penguatan Kinerja pada 2027",
+      "url": "https://industri.kontan.co.id/news/buma-jaga-komitmen-utang-bidik-penguatan-kinerja-pada-2027",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T08:00:01Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Video: RI Bangun Listrik Nuklir, Persoalan Biaya - SDM Jadi Tantangan!",
+      "url": "https://www.cnbcindonesia.com/news/20261204143720-8-791191/video-ri-bangun-listrik-nuklir-persoalan-biaya--sdm-jadi-tantangan",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T07:48:24Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Pipa Baja SPINDO Kawal Ekspansi Data Center dan Jaringan Fiber Optik RI",
+      "url": "https://www.cnbcindonesia.com/news/20261212143524-4-793592/pipa-baja-spindo-kawal-ekspansi-data-center-jaringan-fiber-optik-ri",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T07:20:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Jangan Simpan Uang Banyak di Bank, Begini Nasihat Ahli Keuangan",
+      "url": "https://www.cnbcindonesia.com/market/20261212113513-17-793574/jangan-simpan-uang-banyak-di-bank-begini-nasihat-ahli-keuangan",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T07:00:17Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Video: KNMP Bantu Ekonomi Nelayan: Kembangkan Bengkel Kapal -Pabrik Es",
+      "url": "https://www.cnbcindonesia.com/news/20261203102241-8-790740/video-knmp-bantu-ekonomi-nelayan-kembangkan-bengkel-kapal-pabrik-es",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T07:00:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Prabowo Mau Bangun 10 Kota Pintar Baru di 2027, Cek Lokasinya",
+      "url": "https://www.cnbcindonesia.com/news/20261212100936-4-793567/prabowo-mau-bangun-10-kota-pintar-baru-di-2027-cek-lokasinya",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T06:58:15Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "MRT Jakarta dan Lippo Malls Bangun Akses Bawah Tanah Stasiun Sawah Besar-Lippo Icon",
+      "url": "https://industri.kontan.co.id/news/mrt-jakarta-dan-lippo-malls-bangun-akses-bawah-tanah-stasiun-sawah-besar-lippo-icon",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T06:30:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Krisis Guncang Amerika, Trump Cuma Punya Waktu Sedikit",
+      "url": "https://www.cnbcindonesia.com/news/20261212110859-4-793571/krisis-guncang-amerika-trump-cuma-punya-waktu-sedikit",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T06:06:51Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Dwi Rahmad Toto Andalkan Properti dan Strategi Buy and Hold untuk Investasi",
+      "url": "https://investasi.kontan.co.id/news/dwi-rahmad-toto-andalkan-properti-dan-strategi-buy-and-hold-untuk-investasi",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T06:00:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Wujud Mobil Tiba-Tiba Meledak dan Kebakaran, Jenderal Militer Tewas",
+      "url": "https://www.cnbcindonesia.com/news/20261212061444-7-793538/wujud-mobil-tiba-tiba-meledak-dan-kebakaran-jenderal-militer-tewas",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T05:47:42Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Donggi Senoro Catat Efisiensi Energi 755.448 Gigajoule & Rasio Penurunan Emisi 12,12%",
+      "url": "https://industri.kontan.co.id/news/donggi-senoro-catat-efisiensi-energi-755448-gigajoule-rasio-penurunan-emisi-1212",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T05:41:43Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Berburu Dividen Interim di Akhir Tahun 2026, Ini Sejumlah Saham Pilihan Analis",
+      "url": "https://investasi.kontan.co.id/news/berburu-dividen-interim-di-akhir-tahun-2026-ini-sejumlah-saham-pilihan-analis",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T05:36:09Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Serangan Siber Berbasis AI Buka Peluang Bisnis Keamanan Digital Terintegrasi",
+      "url": "https://industri.kontan.co.id/news/serangan-siber-berbasis-ai-buka-peluang-bisnis-keamanan-digital-terintegrasi",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-12T05:35:02Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Berdampak Nyata Bagi Masyarakat, AHY Apresiasi Tim Ekspedisi Patriot",
+      "url": "https://www.cnbcindonesia.com/news/20261212122809-4-793580/berdampak-nyata-bagi-masyarakat-ahy-apresiasi-tim-ekspedisi-patriot",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T05:29:34Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Ekonomi Tak Bisa Sepenuhnya Diserahkan ke Pasar, Negara Jaga Keadilan",
+      "url": "https://www.cnbcindonesia.com/news/20261212121158-4-793579/ekonomi-tak-bisa-sepenuhnya-diserahkan-ke-pasar-negara-jaga-keadilan",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T05:20:00Z",
+      "outlet": "CNBC Indonesia",
+      "country": "ID",
+      "title": "Krisis Makin Parah, Sekolah Sampai Kantor Pemerintah Lumpuh Total",
+      "url": "https://www.cnbcindonesia.com/news/20261212095534-4-793565/krisis-makin-parah-sekolah-sampai-kantor-pemerintah-lumpuh-total",
+      "fetched": "2026-12-13T04:01:27Z"
+    },
+    {
+      "time": "2026-12-12T05:15:52Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "BBCA dan TLKM Teratas, Cek Saham Net Buy Terbesar Asing Pekan ke-2 Desember 2026",
+      "url": "https://investasi.kontan.co.id/news/bbca-dan-tlkm-teratas-cek-saham-net-buy-terbesar-asing-pekan-ke-2-desember-2026",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
       "time": "2026-12-12T05:11:22Z",
       "outlet": "CNBC Indonesia",
       "country": "ID",
       "title": "Menkop-TNI AD Sinergi Percepat Operasional KDKMP, Perkuat Ekonomi Desa",
       "url": "https://www.cnbcindonesia.com/news/20261212120430-4-793578/menkop-tni-ad-sinergi-percepat-operasional-kdkmp-perkuat-ekonomi-desa",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T05:10:00Z",
@@ -78,7 +902,7 @@
       "country": "ID",
       "title": "Respons PAN Setelah Amran Resmi Menjadi Wapres RI Dampingi Prabowo",
       "url": "https://www.cnbcindonesia.com/news/20261212111520-4-793572/respons-pan-setelah-amran-resmi-menjadi-wapres-ri-dampingi-prabowo",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T05:01:18Z",
@@ -86,7 +910,7 @@
       "country": "ID",
       "title": "Pengembangan PLTN di Indonesia Butuh Kepastian Regulasi Hingga Kesiapan Ekosistem",
       "url": "https://industri.kontan.co.id/news/pengembangan-pltn-di-indonesia-butuh-kepastian-regulasi-hingga-kesiapan-ekosistem",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T05:00:00Z",
@@ -94,7 +918,7 @@
       "country": "ID",
       "title": "Waspada Joki Galbay Pinjol Menjamur, Risiko Ini Bisa Mengintai Anda",
       "url": "https://www.cnbcindonesia.com/market/20261212093027-17-793564/waspada-joki-galbay-pinjol-menjamur-risiko-ini-bisa-mengintai-anda",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T04:49:41Z",
@@ -102,7 +926,7 @@
       "country": "ID",
       "title": "IKAPPI Sambut Amran Sulaiman Jadi Wapres, Titip Persoalan Harga Pangan",
       "url": "https://industri.kontan.co.id/news/ikappi-sambut-amran-sulaiman-jadi-wapres-titip-persoalan-harga-pangan",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T04:01:30Z",
@@ -110,7 +934,7 @@
       "country": "ID",
       "title": "Berikut Aplikasi Saham dan Investasi Legal yang Terdaftar di OJK 2026",
       "url": "https://investasi.kontan.co.id/news/berikut-aplikasi-saham-dan-investasi-legal-yang-terdaftar-di-ojk-2026",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T04:00:00Z",
@@ -118,7 +942,7 @@
       "country": "ID",
       "title": "Heboh Emas 30.000 Ton Ditemukan di Banten, Berakhir Dirampok Asing",
       "url": "https://www.cnbcindonesia.com/market/20261212082053-17-793557/heboh-emas-30000-ton-ditemukan-di-banten-berakhir-dirampok-asing",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T03:41:38Z",
@@ -126,7 +950,7 @@
       "country": "ID",
       "title": "Kemnaker Minta Perusahaan Swasta Terapkan WFA Saat Nataru, Hak Cuti dan Upah Utuh",
       "url": "https://nasional.kontan.co.id/news/kemnaker-minta-perusahaan-swasta-terapkan-wfa-saat-nataru-hak-cuti-dan-upah-utuh",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T03:31:48Z",
@@ -134,7 +958,7 @@
       "country": "ID",
       "title": "IHSG Merosot 4% ke 5.194, Cermati Saham Net Sell Terbesar Asing Sepekan Terakhir",
       "url": "https://investasi.kontan.co.id/news/ihsg-merosot-4-ke-5194-cermati-saham-net-sell-terbesar-asing-sepekan-terakhir",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T03:20:48Z",
@@ -142,7 +966,7 @@
       "country": "ID",
       "title": "BREN Bidik Kapasitas Terpasang 1GW pada 2026, Cermati Rekomendasi Analis",
       "url": "https://investasi.kontan.co.id/news/bren-bidik-kapasitas-terpasang-1006-w-pada-2026-cermati-rekomendasi-analis",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T03:00:00Z",
@@ -150,7 +974,7 @@
       "country": "ID",
       "title": "Terungkap Alasan Sugiono Persilakan Amran Menjadi Wapres RI",
       "url": "https://www.cnbcindonesia.com/news/20261212071134-4-793554/terungkap-alasan-sugiono-persilakan-amran-menjadi-wapres-ri",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T02:50:02Z",
@@ -158,7 +982,7 @@
       "country": "ID",
       "title": "Pelindo Sinergi Lokaseva Kembangkan Kawasan Berikat 25 Ha di Tanjung Emas",
       "url": "https://industri.kontan.co.id/news/pelindo-sinergi-lokaseva-kembangkan-kawasan-berikat-25-ha-di-tanjung-emas",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T02:30:00Z",
@@ -166,7 +990,7 @@
       "country": "ID",
       "title": "Penembakan Maut Hantam Pusat Dakwah, 2 Tewas-Pelaku Bocah 19 Tahun",
       "url": "https://www.cnbcindonesia.com/news/20261212065435-4-793552/penembakan-maut-hantam-pusat-dakwah-2-tewas-pelaku-bocah-19-tahun",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T02:15:00Z",
@@ -174,7 +998,7 @@
       "country": "ID",
       "title": "Jurus Anak Presiden Selamatkan Rupiah, Ajak Warga Kompak Buang Dolar",
       "url": "https://www.cnbcindonesia.com/market/20261211221423-17-793529/jurus-anak-presiden-selamatkan-rupiah-ajak-warga-kompak-buang-dolar",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T02:12:39Z",
@@ -182,7 +1006,7 @@
       "country": "ID",
       "title": "Amran Langsung Kunjungi Makassar dan Wamena Usai Dilantik Jadi Wapres",
       "url": "https://nasional.kontan.co.id/news/amran-langsung-kunjungi-makassar-dan-wamena-usai-dilantik-jadi-wapres",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T02:05:38Z",
@@ -190,7 +1014,7 @@
       "country": "ID",
       "title": "Kemenperin Tambah Tiga Layanan Verifikasi untuk Industri",
       "url": "https://industri.kontan.co.id/news/kemenperin-tambah-tiga-layanan-verifikasi-untuk-industri",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T02:01:53Z",
@@ -198,7 +1022,7 @@
       "country": "ID",
       "title": "Lewat Mandiri Mikro Fest 2026, Bank Mandiri Dampingi UMKM Naik Kelas di 5 Kota Besar",
       "url": "https://keuangan.kontan.co.id/news/lewat-mandiri-mikro-fest-2026-bank-mandiri-dampingi-umkm-naik-kelas-di-5-kota-besar",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T01:55:41Z",
@@ -206,7 +1030,7 @@
       "country": "ID",
       "title": "Streamlining, Kunci PT Telkom Indonesia Tbk (TLKM) Menghadapi Persaingan Digital",
       "url": "https://investasi.kontan.co.id/news/streamlining-kunci-pt-telkom-indonesia-tbk-tlkm-menghadapi-persaingan-digital",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T01:47:55Z",
@@ -214,7 +1038,7 @@
       "country": "ID",
       "title": "Kekayaan 50 Orang Terkaya Indonesia Anjlok 42%, Keluarga Hartono Masih Teratas",
       "url": "https://industri.kontan.co.id/news/kekayaan-50-orang-terkaya-indonesia-anjlok-42-keluarga-hartono-masih-teratas",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T01:29:13Z",
@@ -222,7 +1046,7 @@
       "country": "ID",
       "title": "Harga Emas Antam Naik Rp 10.000 Jadi Rp 2.495.000 Per Gram, Sabtu (12/12)",
       "url": "https://investasi.kontan.co.id/news/harga-emas-antam-naik-rp-10000-jadi-rp-2495000-per-gram-sabtu-1212",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T01:01:59Z",
@@ -230,7 +1054,7 @@
       "country": "ID",
       "title": "IHSG Tertekan 4% Sepekan, Bayang-Bayang Suku Bunga The Fed Kian Panjang",
       "url": "https://investasi.kontan.co.id/news/ihsg-tertekan-4-sepekan-bayang-bayang-suku-bunga-the-fed-kian-panjang",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T01:00:00Z",
@@ -238,7 +1062,7 @@
       "country": "ID",
       "title": "12 Keturunan Kaya Raya Berkat Punya Tanaman yang Disebut di Al-Quran",
       "url": "https://www.cnbcindonesia.com/market/20261211220425-17-793528/12-keturunan-kaya-raya-berkat-punya-tanaman-yang-disebut-di-al-quran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T00:37:48Z",
@@ -246,7 +1070,7 @@
       "country": "ID",
       "title": "Prabowo Hadiri KTT G20 di AS, Indonesia Perkuat Diplomasi Ekonomi Global",
       "url": "https://nasional.kontan.co.id/news/prabowo-hadiri-ktt-g20-di-as-indonesia-perkuat-diplomasi-ekonomi-global",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T00:30:00Z",
@@ -254,7 +1078,7 @@
       "country": "ID",
       "title": "Penghasilan BUMN Rp 260 T, Prabowo Bandingkan Danantara dan Temasek",
       "url": "https://www.cnbcindonesia.com/news/20261211232200-4-793537/penghasilan-bumn-rp-260-t-prabowo-bandingkan-danantara-dan-temasek",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-12T00:24:54Z",
@@ -262,7 +1086,7 @@
       "country": "ID",
       "title": "Kredit UMKM Baru Tumbuh 3,19%, Target Perbankan 2026 Terancam Meleset",
       "url": "https://keuangan.kontan.co.id/news/kredit-umkm-baru-tumbuh-319-target-perbankan-2026-terancam-meleset",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T00:12:46Z",
@@ -270,7 +1094,7 @@
       "country": "ID",
       "title": "Amran Jabat Wapres, Siapa Pengisi Kursi Menteri Pertanian?",
       "url": "https://nasional.kontan.co.id/news/amran-jabat-wapres-siapa-pengisi-kursi-menteri-pertanian",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T00:01:43Z",
@@ -278,7 +1102,7 @@
       "country": "ID",
       "title": "Ditjen Pajak Integrasikan Data Rekening ke Coretax, Pengawasan Pajak Makin Ketat",
       "url": "https://nasional.kontan.co.id/news/ditjen-pajak-integrasikan-data-rekening-ke-coretax-pengawasan-pajak-makin-ketat",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-12T00:00:00Z",
@@ -286,7 +1110,7 @@
       "country": "ID",
       "title": "Didik Rachbini Soroti Risiko Rupiah Tembus Rp 22.000, Minta Pemerintah Perkuat Devisa",
       "url": "https://nasional.kontan.co.id/news/didik-rachbini-soroti-risiko-rupiah-tembus-rp-22000-minta-pemerintah-perkuat-devisa",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T23:45:58Z",
@@ -294,7 +1118,7 @@
       "country": "ID",
       "title": "Kadin Desak Pemerintah Benahi Pasokan Energi dan Kepastian Investasi Industri",
       "url": "https://industri.kontan.co.id/news/kadin-desak-pemerintah-benahi-pasokan-energi-dan-kepastian-investasi-industri",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T23:31:58Z",
@@ -302,7 +1126,7 @@
       "country": "ID",
       "title": "Amran Jadi Wapres, Kadin Sampaikan Tiga Usulan untuk Perkuat Industri Nasional",
       "url": "https://industri.kontan.co.id/news/amran-jadi-wapres-kadin-sampaikan-tiga-usulan-untuk-perkuat-industri-nasional",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T23:23:47Z",
@@ -310,7 +1134,7 @@
       "country": "ID",
       "title": "Medco Energi (MEDC) Kunci Penjualan 120 TBTU Gas Sakakemang hingga 2037",
       "url": "https://industri.kontan.co.id/news/medco-energi-medc-kunci-penjualan-120-tbtu-gas-sakakemang-hingga-2037",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T23:20:00Z",
@@ -318,7 +1142,7 @@
       "country": "ID",
       "title": "Reaksi Pengusaha Usai Amran Resmi Jadi Wapres RI Gantikan Gibran",
       "url": "https://www.cnbcindonesia.com/news/20261211225441-4-793534/reaksi-pengusaha-usai-amran-resmi-jadi-wapres-ri-gantikan-gibran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T23:15:12Z",
@@ -326,7 +1150,7 @@
       "country": "ID",
       "title": "Harga Emas Dunia Menguat, Meski Dibayangi Prospek Kenaikan Suku Bunga The Fed",
       "url": "https://investasi.kontan.co.id/news/harga-emas-dunia-menguat-meski-dibayangi-prospek-kenaikan-suku-bunga-the-fed",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T23:00:41Z",
@@ -334,7 +1158,7 @@
       "country": "ID",
       "title": "Berburu Dividen Akhir Tahun? Cek Tujuh Saham dengan Cum Date Pekan Depan",
       "url": "https://investasi.kontan.co.id/news/berburu-dividen-akhir-tahun-cek-tujuh-saham-dengan-cum-date-pekan-depan",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T23:00:00Z",
@@ -342,7 +1166,7 @@
       "country": "ID",
       "title": "Bom Mobil Meledak, Jenderal dan 2 Perwira Tinggi Tewas di Tempat",
       "url": "https://www.cnbcindonesia.com/news/20261211231014-4-793536/bom-mobil-meledak-jenderal-dan-2-perwira-tinggi-tewas-di-tempat",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T22:55:32Z",
@@ -350,7 +1174,7 @@
       "country": "ID",
       "title": "Wall Street Rebound, Saham Teknologi Bangkit Usai Tekanan Jual Mereda",
       "url": "https://investasi.kontan.co.id/news/wall-street-rebound-saham-teknologi-bangkit-usai-tekanan-jual-mereda",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T22:15:31Z",
@@ -358,7 +1182,7 @@
       "country": "ID",
       "title": "IHSG Ambles 4% Sepekan, Simak Sentimen dan Rekomendasi Saham untuk Senin (14/12)",
       "url": "https://investasi.kontan.co.id/news/ihsg-ambles-4-sepekan-simak-sentimen-dan-rekomendasi-saham-untuk-senin-1412",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T21:20:53Z",
@@ -366,7 +1190,23 @@
       "country": "ID",
       "title": "Media Asing Soroti Amran Sulaiman Jadi Wapres RI, Kekayaan hingga Swasembada Beras",
       "url": "https://nasional.kontan.co.id/news/media-asing-soroti-amran-sulaiman-jadi-wapres-ri-kekayaan-hingga-swasembada-beras",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-11T16:29:52Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Prabowo Tegaskan Tak Anti-Mekanisme Pasar, Soroti Kartel dan Oligopoli",
+      "url": "https://nasional.kontan.co.id/news/prabowo-tegaskan-tak-anti-mekanisme-pasar-soroti-kartel-dan-oligopoli",
+      "fetched": "2026-12-13T04:01:25Z"
+    },
+    {
+      "time": "2026-12-11T16:02:21Z",
+      "outlet": "Kontan",
+      "country": "ID",
+      "title": "Asing Banyak Borong Saham-Saham Ini Saat IHSG Ambruk 2,22% ke 5.194 di Akhir Pekan",
+      "url": "https://investasi.kontan.co.id/news/asing-banyak-borong-saham-saham-ini-saat-ihsg-ambruk-222-ke-5194-di-akhir-pekan",
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T16:00:00Z",
@@ -374,7 +1214,7 @@
       "country": "US",
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "fetched": "2026-12-12T05:14:04Z"
+      "fetched": "2026-12-13T04:01:22Z"
     },
     {
       "time": "2026-12-11T15:00:00Z",
@@ -382,7 +1222,7 @@
       "country": "ID",
       "title": "Negeri Raja Gandum Kena Krisis Pangan: Produksi Kurang-Warga Kelaparan",
       "url": "https://www.cnbcindonesia.com/news/20261211145023-4-793351/negeri-raja-gandum-kena-krisis-pangan-produksi-kurang-warga-kelaparan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:57:40Z",
@@ -390,7 +1230,7 @@
       "country": "ID",
       "title": "Wall Street Dibuka Variatif, Saham Chip Pulih di Tengah Kekhawatiran Pendanaan AI",
       "url": "https://investasi.kontan.co.id/news/wall-street-dibuka-variatif-saham-chip-pulih-di-tengah-kekhawatiran-pendanaan-ai",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T14:55:15Z",
@@ -398,7 +1238,7 @@
       "country": "ID",
       "title": "Asing Net Sell Rp 2,85 Triliun Saat IHSG Turun ke 5.194, Cek Saham Banyak yang Dijual",
       "url": "https://investasi.kontan.co.id/news/asing-net-sell-rp-285-triliun-saat-ihsg-turun-ke-5194-cek-saham-banyak-yang-dijual",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T14:55:00Z",
@@ -406,7 +1246,7 @@
       "country": "ID",
       "title": "Prabowo Geram Desa Teriak Tak Punya Jembatan Meski Terima Rp1 M/Tahun",
       "url": "https://www.cnbcindonesia.com/news/20261211214021-4-793527/prabowo-geram-desa-teriak-tak-punya-jembatan-meski-terima-rp1-m-tahun",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:50:00Z",
@@ -414,7 +1254,7 @@
       "country": "ID",
       "title": "Ngeri Perang Geng, Warga Lari Takut Dirudal dan Dipalak",
       "url": "https://www.cnbcindonesia.com/news/20261211144838-4-793350/ngeri-perang-geng-warga-lari-takut-dirudal-dipalak",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:40:00Z",
@@ -422,7 +1262,7 @@
       "country": "ID",
       "title": "Badai Dahsyat Lumpuhkan Negara, Listrik Mati sampai Internet Putus",
       "url": "https://www.cnbcindonesia.com/news/20261211133749-7-793304/badai-dahsyat-lumpuhkan-negara-listrik-mati-sampai-internet-putus",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:26:44Z",
@@ -430,7 +1270,7 @@
       "country": "ID",
       "title": "Alam Sutera (ASRI) Kembangkan Escala 20 Ha, Bidik Pertumbuhan Bisnis Komersial",
       "url": "https://industri.kontan.co.id/news/alam-sutera-asri-kembangkan-escala-20-ha-bidik-pertumbuhan-bisnis-komersial",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T14:23:05Z",
@@ -438,7 +1278,7 @@
       "country": "ID",
       "title": "Ekonom Paramadina: Wapres Baru Tak Otomatis Dongkrak Ekonomi, Rupiah Jadi PR",
       "url": "https://nasional.kontan.co.id/news/ekonom-paramadina-wapres-baru-tak-otomatis-dongkrak-ekonomi-rupiah-jadi-pr",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T14:12:14Z",
@@ -454,7 +1294,7 @@
       "country": "ID",
       "title": "Video: Ekspedisi Patriot Dorong Ekonomi Kawasan Transmigrasi",
       "url": "https://www.cnbcindonesia.com/news/20261211171239-8-793426/video-ekspedisi-patriot-dorong-ekonomi-kawasan-transmigrasi",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:10:00Z",
@@ -462,7 +1302,7 @@
       "country": "ID",
       "title": "Tok! DPR AS Loloskan Keputusan Pulangkan Tentara dari Perang Iran",
       "url": "https://www.cnbcindonesia.com/news/20261211170620-4-793422/tok-dpr-as-loloskan-keputusan-pulangkan-tentara-dari-perang-iran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:06:11Z",
@@ -478,7 +1318,7 @@
       "country": "ID",
       "title": "Pengusaha Impor Nikel dari Filipina-Solomon, Ini Reaksi Kantor Bahlil",
       "url": "https://www.cnbcindonesia.com/news/20261211201745-4-793510/pengusaha-impor-nikel-dari-filipina-solomon-ini-reaksi-kantor-bahlil",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T14:03:16Z",
@@ -486,7 +1326,7 @@
       "country": "ID",
       "title": "Amran Wapres, Celios Sorot Risiko Konflik Kepentingan hingga Ketidakpastian Investasi",
       "url": "https://nasional.kontan.co.id/news/amran-wapres-celios-sorot-risiko-konflik-kepentingan-hingga-ketidakpastian-investasi",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T13:57:29Z",
@@ -494,7 +1334,7 @@
       "country": "ID",
       "title": "Prabowo Malam Ini Bertolak ke AS Hadiri KTT G20, Amran Jalankan Roda Pemerintahan",
       "url": "https://nasional.kontan.co.id/news/prabowo-malam-ini-bertolak-ke-as-hadiri-ktt-g20-amran-jalankan-roda-pemerintahan",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T13:55:25Z",
@@ -502,7 +1342,7 @@
       "country": "ID",
       "title": "Video: Prabowo Gandeng Wapres Baru, Amran Sulaiman di Rapat Kabinet",
       "url": "https://www.cnbcindonesia.com/news/20261211202506-8-793512/video-prabowo-gandeng-wapres-baru-amran-sulaiman-di-rapat-kabinet",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:55:05Z",
@@ -510,7 +1350,7 @@
       "country": "ID",
       "title": "Produksi Batu Bara RI Turun 50 Juta Ton Per Oktober 2026",
       "url": "https://www.cnbcindonesia.com/news/20261211200654-4-793508/produksi-batu-bara-ri-turun-50-juta-ton-per-oktober-2026",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:51:18Z",
@@ -526,7 +1366,7 @@
       "country": "ID",
       "title": "Video: Ajak Sugiono, Prabowo Beri Isyarat Peluk Amran Usai Pelantikan",
       "url": "https://www.cnbcindonesia.com/news/20261211192609-8-793486/video-ajak-sugiono-prabowo-beri-isyarat-peluk-amran-usai-pelantikan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:50:02Z",
@@ -534,7 +1374,7 @@
       "country": "ID",
       "title": "Sudah Resmi Beroperasi, Mayoritas Baterai EV Karawang Berjenis Lithium",
       "url": "https://www.cnbcindonesia.com/news/20261211165518-4-793411/sudah-resmi-beroperasi-mayoritas-baterai-ev-karawang-berjenis-lithium",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:47:03Z",
@@ -550,7 +1390,7 @@
       "country": "ID",
       "title": "Video: Jejak Amran di Dunia Usaha Hingga ke Lingkaran Pemerintahan",
       "url": "https://www.cnbcindonesia.com/news/20261211192337-8-793482/video-jejak-amran-di-dunia-usaha-hingga-ke-lingkaran-pemerintahan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:38:43Z",
@@ -558,7 +1398,7 @@
       "country": "ID",
       "title": "Terpilih Secara Musyawarah, Tugas Baru Menanti Wapres Amran",
       "url": "https://www.cnbcindonesia.com/news/20261211203552-4-793514/terpilih-secara-musyawarah-tugas-baru-menanti-wapres-amran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:34:24Z",
@@ -566,7 +1406,7 @@
       "country": "ID",
       "title": "Bos OJK, LPS, Hingga Bahlil Kasih Harapan Ini ke Wapres Amran",
       "url": "https://www.cnbcindonesia.com/market/20261211203045-17-793513/bos-ojk-lps-hingga-bahlil-kasih-harapan-ini-ke-wapres-amran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:29:20Z",
@@ -574,7 +1414,7 @@
       "country": "ID",
       "title": "Ekspansi Pembayaran Digital Harus Diimbangi Mitigasi Risiko",
       "url": "https://keuangan.kontan.co.id/news/ekspansi-pembayaran-digital-harus-diimbangi-mitigasi-risiko",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T13:25:00Z",
@@ -582,7 +1422,7 @@
       "country": "ID",
       "title": "Momen Kemunculan Gibran di MPR, Hadir di Pelantikan Wapres Amran",
       "url": "https://www.cnbcindonesia.com/news/20261211165703-7-793410/momen-kemunculan-gibran-di-mpr-hadir-di-pelantikan-wapres-amran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:21:52Z",
@@ -590,7 +1430,7 @@
       "country": "ID",
       "title": "Video:Wapres Berganti, Tantangan Ekonomi-Industri Diharap Bisa Selesai",
       "url": "https://www.cnbcindonesia.com/news/20261211200807-8-793507/videowapres-berganti-tantangan-ekonomi-industri-diharap-bisa-selesai",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:17:58Z",
@@ -598,7 +1438,7 @@
       "country": "ID",
       "title": "Wamentan Saleh: Pesan Wapres Jelas, Swasembada Harus Berkelanjutan",
       "url": "https://www.cnbcindonesia.com/news/20261211201528-4-793509/wamentan-saleh-pesan-wapres-jelas-swasembada-harus-berkelanjutan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:15:00Z",
@@ -606,7 +1446,7 @@
       "country": "ID",
       "title": "Senyum Prabowo Gandeng Amran dan Sugiono di Gedung MPR",
       "url": "https://www.cnbcindonesia.com/news/20261211181600-7-793455/senyum-prabowo-gandeng-amran-dan-sugiono-di-gedung-mpr",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:12:07Z",
@@ -614,7 +1454,7 @@
       "country": "ID",
       "title": "Video: Kekuatan Amran Bawa Harapan Baru Untuk Ekonomi Era Prabowo",
       "url": "https://www.cnbcindonesia.com/news/20261211191812-8-793489/video-kekuatan-amran-bawa-harapan-baru-untuk-ekonomi-era-prabowo",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:08:01Z",
@@ -622,7 +1462,7 @@
       "country": "ID",
       "title": "Video: Amran Jadi Wapres, Kadin Ingin Kepastian Program Pemerintah",
       "url": "https://www.cnbcindonesia.com/news/20261211192801-8-793490/video-amran-jadi-wapres-kadin-ingin-kepastian-program-pemerintah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:06:04Z",
@@ -630,7 +1470,7 @@
       "country": "ID",
       "title": "Wapres Amran Mau Langsung Kunjungi Papua",
       "url": "https://www.cnbcindonesia.com/news/20261211200306-4-793506/wapres-amran-mau-langsung-kunjungi-papua",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:05:00Z",
@@ -638,7 +1478,7 @@
       "country": "ID",
       "title": "RI Bakal Punya Kawasan Industri High-Tech, Prabowo Ungkap Lokasinya",
       "url": "https://www.cnbcindonesia.com/news/20261211193407-4-793499/ri-bakal-punya-kawasan-industri-high-tech-prabowo-ungkap-lokasinya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:04:05Z",
@@ -646,7 +1486,7 @@
       "country": "ID",
       "title": "Video: Gas Pol Amran Sulaiman Kawal Program Prioritas Prabowo",
       "url": "https://www.cnbcindonesia.com/news/20261211191810-8-793487/video-gas-pol-amran-sulaiman-kawal-program-prioritas-prabowo",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:01:54Z",
@@ -654,7 +1494,7 @@
       "country": "ID",
       "title": "Prabowo Sebut Amran Masih Pegang Tanggung Jawab di Pertanian",
       "url": "https://www.cnbcindonesia.com/news/20261211195336-4-793505/prabowo-sebut-amran-masih-pegang-tanggung-jawab-di-pertanian",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T13:01:41Z",
@@ -678,7 +1518,7 @@
       "country": "ID",
       "title": "Video: Resmi Dilandik Jadi Wapres RI, Ini Agenda Utama Amran Sulaiman",
       "url": "https://www.cnbcindonesia.com/news/20261211193021-8-793492/video-resmi-dilandik-jadi-wapres-ri-ini-agenda-utama-amran-sulaiman",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:57:47Z",
@@ -686,7 +1526,7 @@
       "country": "ID",
       "title": "Prabowo Puji Sugiono: Saudara adalah Contoh Demokrasi Indonesia",
       "url": "https://www.cnbcindonesia.com/news/20261211194820-4-793502/prabowo-puji-sugiono-saudara-adalah-contoh-demokrasi-indonesia",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:55:50Z",
@@ -694,7 +1534,7 @@
       "country": "ID",
       "title": "BRI Life Perkuat Penerapan Tata Kelola Perusahaan",
       "url": "https://keuangan.kontan.co.id/news/bri-life-perkuat-penerapan-tata-kelola-perusahaan",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T12:55:40Z",
@@ -702,7 +1542,7 @@
       "country": "ID",
       "title": "Prabowo: Pasar RI Dirusak Kartel dan Perusahaan, Permainkan Orang Lemah",
       "url": "https://www.cnbcindonesia.com/news/20261211193838-4-793497/prabowo-pasar-ri-dirusak-kartel-perusahaan-permainkan-orang-lemah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:54:31Z",
@@ -710,7 +1550,7 @@
       "country": "ID",
       "title": "Video: Perjalanan Mulus Amran Sulaiman Menuju Kursi Wapres RI",
       "url": "https://www.cnbcindonesia.com/news/20261211192149-8-793480/video-perjalanan-mulus-amran-sulaiman-menuju-kursi-wapres-ri",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:53:27Z",
@@ -718,7 +1558,7 @@
       "country": "ID",
       "title": "Perkuat Peran Dorong Ekonomi Daerah, bjb Raih Penghargaan STAR CF 2026",
       "url": "https://www.cnbcindonesia.com/news/20261211195012-4-793503/perkuat-peran-dorong-ekonomi-daerah-bjb-raih-penghargaan-star-cf-2026",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:51:42Z",
@@ -734,7 +1574,7 @@
       "country": "ID",
       "title": "Prabowo Ungkap RI Dapat Investasi Nyaris Rp5.500 Triliun Dalam 3 Hari",
       "url": "https://www.cnbcindonesia.com/market/20261211193405-17-793501/prabowo-ungkap-ri-dapat-investasi-nyaris-rp5500-triliun-dalam-3-hari",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:48:29Z",
@@ -742,7 +1582,7 @@
       "country": "ID",
       "title": "Prabowo Pamer Danantara Tak Rugi, SWF Dunia Ada yang Boncos 6 Tahun",
       "url": "https://www.cnbcindonesia.com/market/20261211193829-17-793496/prabowo-pamer-danantara-tak-rugi-swf-dunia-ada-yang-boncos-6-tahun",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:47:49Z",
@@ -750,7 +1590,7 @@
       "country": "ID",
       "title": "Video: Tersisa 3 Tahun Masa Jabatan Wapres, Apa Tugas Penting Amran?",
       "url": "https://www.cnbcindonesia.com/news/20261211191803-8-793479/video-tersisa-3-tahun-masa-jabatan-wapres-apa-tugas-penting-amran",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:47:35Z",
@@ -758,7 +1598,7 @@
       "country": "ID",
       "title": "Puji Danantara, Prabowo: Rosan, Dony-Sigit Layak Diberi Bintang Khusus",
       "url": "https://www.cnbcindonesia.com/news/20261211194008-4-793500/puji-danantara-prabowo-rosan-dony-sigit-layak-diberi-bintang-khusus",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:46:20Z",
@@ -766,7 +1606,7 @@
       "country": "ID",
       "title": "Video: Harapan Pengusaha dan Ekonom Pada Wapres Baru Bagi Ekonomi RI",
       "url": "https://www.cnbcindonesia.com/news/20261211191805-8-793478/video-harapan-pengusaha-ekonom-pada-wapres-baru-bagi-ekonomi-ri",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:45:00Z",
@@ -774,7 +1614,7 @@
       "country": "ID",
       "title": "Prabowo Ingin Tambah Dokter Gigi, Mau Dikirim ke Desa-Desa",
       "url": "https://www.cnbcindonesia.com/news/20261211191759-4-793481/prabowo-ingin-tambah-dokter-gigi-mau-dikirim-ke-desa-desa",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:41:50Z",
@@ -782,7 +1622,7 @@
       "country": "ID",
       "title": "Prabowo Pamer Danantara: Penghasilan BUMN Naik 3 Kali Lipat",
       "url": "https://www.cnbcindonesia.com/market/20261211194015-17-793498/prabowo-pamer-danantara-penghasilan-bumn-naik-3-kali-lipat",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:40:00Z",
@@ -790,7 +1630,7 @@
       "country": "ID",
       "title": "Sudah Terserap 98%, Anggaran Subsidi BBM Bisa Bengkak ke Rp800 T?",
       "url": "https://www.cnbcindonesia.com/news/20261211164840-4-793403/sudah-terserap-98-anggaran-subsidi-bbm-bisa-bengkak-ke-rp800-t",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:36:24Z",
@@ -798,7 +1638,7 @@
       "country": "ID",
       "title": "Temuan Minyak Baru dan Investasi HighPeak Jadi Katalis Energi Mega Persada (ENRG)",
       "url": "https://investasi.kontan.co.id/news/temuan-minyak-baru-dan-investasi-highpeak-jadi-katalis-energi-mega-persada-enrg",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T12:35:44Z",
@@ -806,7 +1646,7 @@
       "country": "ID",
       "title": "WIKA Raih Kontrak EPC Pabrik Pupuk NPK Phonska VI Senilai Rp574,74 M",
       "url": "https://www.cnbcindonesia.com/market/20261211193307-17-793494/wika-raih-kontrak-epc-pabrik-pupuk-npk-phonska-vi-senilai-rp57474-m",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:35:00Z",
@@ -814,7 +1654,7 @@
       "country": "ID",
       "title": "Prabowo Mengakui Pemerintah Kurang Komunikasi, Dihajar Robot",
       "url": "https://www.cnbcindonesia.com/news/20261211185753-4-793472/prabowo-mengakui-pemerintah-kurang-komunikasi-dihajar-robot",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:33:59Z",
@@ -822,7 +1662,7 @@
       "country": "ID",
       "title": "Saat Prabowo Bertanya, Apakah Wapres Amran Bisa Merangkap Mentan?",
       "url": "https://www.cnbcindonesia.com/news/20261211193105-4-793493/saat-prabowo-bertanya-apakah-wapres-amran-bisa-merangkap-mentan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:33:50Z",
@@ -830,7 +1670,7 @@
       "country": "ID",
       "title": "Video: Wapres Amran Didorong Perkuat Keyakinan Investor - Pengusaha",
       "url": "https://www.cnbcindonesia.com/news/20261211191813-8-793488/video-wapres-amran-didorong-perkuat-keyakinan-investor--pengusaha",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:32:38Z",
@@ -838,7 +1678,7 @@
       "country": "ID",
       "title": "Prabowo Pegang Bukti Laporan Palsu Perusahaan Kertas RI, Ini Datanya",
       "url": "https://www.cnbcindonesia.com/market/20261211192129-17-793491/prabowo-pegang-bukti-laporan-palsu-perusahaan-kertas-ri-ini-datanya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:30:00Z",
@@ -846,7 +1686,7 @@
       "country": "ID",
       "title": "Pengamat Sebut Wapres Baru Terpilih dengan Cara Elegan",
       "url": "https://www.cnbcindonesia.com/news/20261211192554-4-793485/pengamat-sebut-wapres-baru-terpilih-dengan-cara-elegan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:29:56Z",
@@ -862,7 +1702,7 @@
       "country": "ID",
       "title": "Prabowo Puji Menteri Trenggono Soal Prestasi Program KNMP",
       "url": "https://www.cnbcindonesia.com/news/20261211191746-4-793475/prabowo-puji-menteri-trenggono-soal-prestasi-program-knmp",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:29:02Z",
@@ -870,7 +1710,7 @@
       "country": "ID",
       "title": "AAUI, APPI dan Perbarindo Harapkan Ini dari Wapres Baru Terpilih",
       "url": "https://www.cnbcindonesia.com/market/20261211192403-17-793483/aaui-appi-dan-perbarindo-harapkan-ini-dari-wapres-baru-terpilih",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:28:40Z",
@@ -886,7 +1726,7 @@
       "country": "ID",
       "title": "Prabowo: Temasek 30 Tahun Tak Punya Lapkeu, Danantara 1,5 Tahun Sudah!",
       "url": "https://www.cnbcindonesia.com/news/20261211190734-4-793469/prabowo-temasek-30-tahun-tak-punya-lapkeu-danantara-15-tahun-sudah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:25:02Z",
@@ -894,7 +1734,7 @@
       "country": "ID",
       "title": "Prabowo Ungkap RI Jadi Incaran Asing, Semua Menteri Harus Waspada!",
       "url": "https://www.cnbcindonesia.com/news/20261211191302-4-793474/prabowo-ungkap-ri-jadi-incaran-asing-semua-menteri-harus-waspada",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:25:00Z",
@@ -902,7 +1742,7 @@
       "country": "ID",
       "title": "Ekonomi RI Bisa Makin Kencang, Sektor Keuangan Titip Harapan ke Wapres",
       "url": "https://www.cnbcindonesia.com/market/20261211191932-17-793477/ekonomi-ri-bisa-makin-kencang-sektor-keuangan-titip-harapan-ke-wapres",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:21:00Z",
@@ -910,7 +1750,7 @@
       "country": "ID",
       "title": "Tantangan Wapres Baru Prabowo untuk Ketahanan Energi RI",
       "url": "https://www.cnbcindonesia.com/news/20261211191809-4-793476/tantangan-wapres-baru-prabowo-untuk-ketahanan-energi-ri",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:18:04Z",
@@ -918,7 +1758,7 @@
       "country": "ID",
       "title": "Strategi Cash Management di Tengah Volatilitas Mata Uang Menurut DBS",
       "url": "https://keuangan.kontan.co.id/news/strategi-cash-management-di-tengah-volatilitas-mata-uang-menurut-dbs",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T12:17:47Z",
@@ -942,7 +1782,7 @@
       "country": "ID",
       "title": "Stabilitas Politik Jadi Fondasi Utama Investasi Jangka Panjang",
       "url": "https://www.cnbcindonesia.com/market/20261211190928-17-793471/stabilitas-politik-jadi-fondasi-utama-investasi-jangka-panjang",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:15:45Z",
@@ -958,7 +1798,7 @@
       "country": "ID",
       "title": "Prabowo: Dunia Penuh Rivalitas Keras, RI Tak Boleh Lengah, Alpa dan Naif",
       "url": "https://www.cnbcindonesia.com/news/20261211190823-4-793473/prabowo-dunia-penuh-rivalitas-keras-ri-tak-boleh-lengah-alpa-naif",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:11:50Z",
@@ -974,7 +1814,7 @@
       "country": "ID",
       "title": "Prabowo Sebut Setelah LSP Ditangkap, Kasus Keracunan MBG Turun",
       "url": "https://www.cnbcindonesia.com/news/20261211190908-4-793470/prabowo-sebut-setelah-lsp-ditangkap-kasus-keracunan-mbg-turun",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:09:46Z",
@@ -982,7 +1822,7 @@
       "country": "ID",
       "title": "InterSystems: Pioneer in Healthcare Data Management dan Interoperability",
       "url": "https://www.cnbcindonesia.com/news/20261209054134-8-792216/intersystems-pioneer-in-healthcare-data-management-interoperability",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:06:52Z",
@@ -998,7 +1838,7 @@
       "country": "ID",
       "title": "Waspada, Penipuan Siber Mengintai Saat Libur Akhir Tahun",
       "url": "https://keuangan.kontan.co.id/news/waspada-penipuan-siber-mengintai-saat-libur-akhir-tahun",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T12:05:11Z",
@@ -1006,7 +1846,7 @@
       "country": "ID",
       "title": "Prabowo: Kejadian Alam Dibuat Parah Ulah Manusia, Kita Terus Usut",
       "url": "https://www.cnbcindonesia.com/news/20261211185810-4-793467/prabowo-kejadian-alam-dibuat-parah-ulah-manusia-kita-terus-usut",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:05:01Z",
@@ -1014,7 +1854,7 @@
       "country": "ID",
       "title": "Terpilihnya Wapres Baru Bisa Jadi Penarik Investasi Asing Masuk",
       "url": "https://www.cnbcindonesia.com/market/20261211190138-17-793468/terpilihnya-wapres-baru-bisa-jadi-penarik-investasi-asing-masuk",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T12:01:26Z",
@@ -1030,7 +1870,7 @@
       "country": "ID",
       "title": "Rupiah-IHSG Loyo di Momentum Pemilihan: Ini Bukan Soal Wapres!",
       "url": "https://www.cnbcindonesia.com/market/20261211185251-17-793466/rupiah-ihsg-loyo-di-momentum-pemilihan-ini-bukan-soal-wapres",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T11:55:40Z",
@@ -1038,7 +1878,7 @@
       "country": "ID",
       "title": "Prabowo Ungkap Sengaja Gelar Sidang Kabinet, Perkenalkan Wapres Baru",
       "url": "https://www.cnbcindonesia.com/news/20261211184812-4-793465/prabowo-ungkap-sengaja-gelar-sidang-kabinet-perkenalkan-wapres-baru",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T11:51:36Z",
@@ -1054,7 +1894,7 @@
       "country": "ID",
       "title": "Wali Kota Pekanbaru Potong Kabel FO di Jalan Paus, Ini Alasannya",
       "url": "https://www.cnbcindonesia.com/news/20261211184101-4-793464/wali-kota-pekanbaru-potong-kabel-fo-di-jalan-paus-ini-alasannya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T11:45:19Z",
@@ -1062,7 +1902,7 @@
       "country": "ID",
       "title": "Detik-detik Amran Sulaiman Dilantik Jadi Wapres RI, Ini Penampakannya!",
       "url": "https://www.cnbcindonesia.com/news/20261211175759-7-793443/detik-detik-amran-sulaiman-dilantik-jadi-wapres-ri-ini-penampakannya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T11:40:33Z",
@@ -1070,7 +1910,7 @@
       "country": "ID",
       "title": "Video: Ekspor Produk Hijau Jawa Tengah Tembus USD2,23 Miliar",
       "url": "https://www.cnbcindonesia.com/news/20261211171424-8-793431/video-ekspor-produk-hijau-jawa-tengah-tembus-usd223-miliar",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T11:37:26Z",
@@ -1198,7 +2038,7 @@
       "country": "ID",
       "title": "Saham Big Banks Melemah Usai Wapres Amran Terpilih, BMRI Paling Banyak Dijual Asing",
       "url": "https://keuangan.kontan.co.id/news/saham-big-banks-melemah-usai-wapres-amran-terpilih-bmri-paling-banyak-dijual-asing",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T11:01:32Z",
@@ -1286,7 +2126,7 @@
       "country": "ID",
       "title": "Ajaib Gandeng ICEx, Bidik Akses Saham RI ke Investor Global",
       "url": "https://www.cnbcindonesia.com/market/20261211172859-17-793432/ajaib-gandeng-icex-bidik-akses-saham-ri-ke-investor-global",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T10:40:00Z",
@@ -1310,7 +2150,7 @@
       "country": "ID",
       "title": "Perluas Ekosistem dan Digital, Tabungan Haji Bank Syariah Terus Mendaki di 2026",
       "url": "https://keuangan.kontan.co.id/news/perluas-ekosistem-dan-digital-tabungan-haji-bank-syariah-terus-mendaki-di-2026",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T10:35:08Z",
@@ -1342,7 +2182,7 @@
       "country": "ID",
       "title": "Amran Resmi Jadi Wapres, Ini Harapan Bos LPS",
       "url": "https://www.cnbcindonesia.com/market/20261211172919-17-793433/amran-resmi-jadi-wapres-ini-harapan-bos-lps",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T10:28:01Z",
@@ -1358,7 +2198,7 @@
       "country": "ID",
       "title": "Lewat Integrasi QRIS, Layanan BNPL Terus Merambah Transaksi Offline",
       "url": "https://keuangan.kontan.co.id/news/lewat-integrasi-qris-layanan-bnpl-terus-merambah-transaksi-offline",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T10:25:27Z",
@@ -1366,7 +2206,7 @@
       "country": "ID",
       "title": "Bankir Titip Harapan ke Wapres Amran, dari UMKM hingga Ekonomi Syariah",
       "url": "https://www.cnbcindonesia.com/market/20261211163726-17-793398/bankir-titip-harapan-ke-wapres-amran-dari-umkm-hingga-ekonomi-syariah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T10:23:16Z",
@@ -1470,7 +2310,7 @@
       "country": "ID",
       "title": "Transaksi Kripto Tembus Rp251,2 Triliun, OJK Siapkan 6 Jurus Baru",
       "url": "https://www.cnbcindonesia.com/market/20261211165206-17-793412/transaksi-kripto-tembus-rp2512-triliun-ojk-siapkan-6-jurus-baru",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T09:59:02Z",
@@ -1582,7 +2422,7 @@
       "country": "ID",
       "title": "AAJI Minta Pemerintah dan LPS Kaji Ulang Batas Penjaminan Polis Asuransi Rp 500 Juta",
       "url": "https://keuangan.kontan.co.id/news/aaji-minta-pemerintah-dan-lps-kaji-ulang-batas-penjaminan-polis-asuransi-rp-500-juta",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T09:37:50Z",
@@ -1590,7 +2430,7 @@
       "country": "ID",
       "title": "OJK Beri Izin Usaha Asuransi Umum Syariah kepada Asuransi Astra Syariah",
       "url": "https://keuangan.kontan.co.id/news/ojk-beri-izin-usaha-asuransi-umum-syariah-kepada-asuransi-astra-syariah",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T09:35:26Z",
@@ -1598,7 +2438,7 @@
       "country": "ID",
       "title": "Hindari Adu Bunga Deposito, Bank Danamon Andalkan Dana Murah demi Redam Biaya Dana",
       "url": "https://keuangan.kontan.co.id/news/hindari-adu-bunga-deposito-bank-danamon-andalkan-dana-murah-demi-redam-biaya-dana",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T09:27:46Z",
@@ -1614,7 +2454,7 @@
       "country": "ID",
       "title": "Dirjen Pajak Sebut Wapres Amran Sulaiman Taat Pajak",
       "url": "https://www.cnbcindonesia.com/market/20261211162511-17-793389/dirjen-pajak-sebut-wapres-amran-sulaiman-taat-pajak",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T09:27:06Z",
@@ -1622,7 +2462,7 @@
       "country": "ID",
       "title": "Aset Dapen Melambat, Asosiasi DPLK Bidik Pekerja Informal untuk Perluas Peserta",
       "url": "https://keuangan.kontan.co.id/news/aset-dapen-melambat-asosiasi-dplk-bidik-pekerja-informal-untuk-perluas-peserta",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T09:24:19Z",
@@ -1646,7 +2486,7 @@
       "country": "ID",
       "title": "Permintaan Kredit Tanpa Agunan Akhir Tahun Terbatas, Perbankan Lebih Selektif",
       "url": "https://keuangan.kontan.co.id/news/permintaan-kredit-tanpa-agunan-akhir-tahun-menyusut-perbankan-lebih-selektif",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T09:18:00Z",
@@ -1686,7 +2526,7 @@
       "country": "ID",
       "title": "Amran Sah jadi Wapres, IHSG Ditutup Anjlok 2,22% ke 5.194",
       "url": "https://www.cnbcindonesia.com/market/20261211160607-17-793380/amran-sah-jadi-wapres-ihsg-ditutup-anjlok-222-ke-5194",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T09:08:02Z",
@@ -1750,7 +2590,7 @@
       "country": "ID",
       "title": "Bos OJK Sambut Terpilihnya Wapres Amran, Harap Bisa Bawa Keyakinan",
       "url": "https://www.cnbcindonesia.com/market/20261211155523-17-793374/bos-ojk-sambut-terpilihnya-wapres-amran-harap-bisa-bawa-keyakinan",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:54:27Z",
@@ -1758,7 +2598,7 @@
       "country": "ID",
       "title": "IHSG Kembali Longsor Lebih dari 2% usai Pengumuman Amran Jadi Wapres",
       "url": "https://www.cnbcindonesia.com/market/20261211155314-17-793371/ihsg-kembali-longsor-lebih-dari-2-usai-pengumuman-amran-jadi-wapres",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:53:35Z",
@@ -1766,7 +2606,7 @@
       "country": "ID",
       "title": "Prudential Indonesia Sambut Batas Penjaminan Polis Asuransi Rp 500 Juta",
       "url": "https://keuangan.kontan.co.id/news/prudential-indonesia-sambut-batas-penjaminan-polis-asuransi-rp-500-juta",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T08:52:59Z",
@@ -1774,7 +2614,7 @@
       "country": "ID",
       "title": "Amran Sulaiman Sah Jadi Wapres, Saham Bayan (BYAN) Tiba-Tiba Anjlok",
       "url": "https://www.cnbcindonesia.com/market/20261211154931-17-793370/amran-sulaiman-sah-jadi-wapres-saham-bayan--byan--tiba-tiba-anjlok",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:49:42Z",
@@ -1790,7 +2630,7 @@
       "country": "ID",
       "title": "Saham Haji Isam Masuk Top Gainers usai Amran Terpilih jadi Wapres",
       "url": "https://www.cnbcindonesia.com/market/20261211152828-17-793364/saham-haji-isam-masuk-top-gainers-usai-amran-terpilih-jadi-wapres",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:30:44Z",
@@ -1798,7 +2638,7 @@
       "country": "ID",
       "title": "Amran Resmi jadi Wapres, Ini Harapan BEI untuk Pasar Modal RI",
       "url": "https://www.cnbcindonesia.com/market/20261211152826-17-793363/amran-resmi-jadi-wapres-ini-harapan-bei-untuk-pasar-modal-ri",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:20:26Z",
@@ -1806,7 +2646,7 @@
       "country": "ID",
       "title": "Amran Sulaiman jadi Wapres RI, Industri Asuransi Titip Harapan Ini",
       "url": "https://www.cnbcindonesia.com/market/20261211143325-17-793342/amran-sulaiman-jadi-wapres-ri-industri-asuransi-titip-harapan-ini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:15:26Z",
@@ -1814,7 +2654,7 @@
       "country": "ID",
       "title": "Rupiah Akhiri Perdagangan di Level Rp18.390/US$",
       "url": "https://www.cnbcindonesia.com/market/20261211151043-17-793354/rupiah-akhiri-perdagangan-di-level-rp18390-us-",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T08:12:52Z",
@@ -1822,7 +2662,7 @@
       "country": "ID",
       "title": "Amran jadi Wapres Saham-Saham Haji Isam Terbang, Ada yang Naik 20%",
       "url": "https://www.cnbcindonesia.com/market/20261211150811-17-793353/amran-jadi-wapres-saham-saham-haji-isam-terbang-ada-yang-naik-20",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T07:48:18Z",
@@ -1830,7 +2670,7 @@
       "country": "ID",
       "title": "Meski Lanjut Berakselerasi, Kredit UMKM Sulit Capai Target Pertumbuhan 7%&#8211;9% 2026",
       "url": "https://keuangan.kontan.co.id/news/meski-lanjut-berakselerasi-kredit-umkm-sulit-capai-target-pertumbuhan-79-2026",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T07:46:53Z",
@@ -1838,7 +2678,7 @@
       "country": "ID",
       "title": "Next Level Properti Gandeng DANA untuk Permudah Pembayaran&#8232;&#8232;",
       "url": "https://keuangan.kontan.co.id/news/next-level-properti-gandeng-dana-untuk-permudah-pembayaran",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T07:44:29Z",
@@ -1846,7 +2686,7 @@
       "country": "ID",
       "title": "Penerimaan Denda OJK Naik Rp 2,73 Triliun, DPR Pertanyakan Efektivitas Pengawasan",
       "url": "https://keuangan.kontan.co.id/news/penerimaan-denda-ojk-naik-rp-273-triliun-dpr-pertanyakan-efektivitas-pengawasan",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T07:21:41Z",
@@ -1854,7 +2694,7 @@
       "country": "ID",
       "title": "Gelombang Delisting Hantam Bursa RI, Ini Penyebabnya",
       "url": "https://www.cnbcindonesia.com/market/20261211141843-17-793336/gelombang-delisting-hantam-bursa-ri-ini-penyebabnya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T06:47:54Z",
@@ -1862,7 +2702,7 @@
       "country": "ID",
       "title": "Asing Lego Saham Bank Himbara pada Sesi I Jumat (11/12), BBCA dan BRIS Catat Net Buy",
       "url": "https://keuangan.kontan.co.id/news/asing-lego-saham-bank-himbara-pada-sesi-i-jumat-1112-bbca-dan-bris-catat-net-buy",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T06:41:43Z",
@@ -1870,7 +2710,7 @@
       "country": "ID",
       "title": "Bank BSN Gandeng UAI Perkuat Ekosistem Keuangan Syariah",
       "url": "https://keuangan.kontan.co.id/news/bank-bsn-gandeng-uai-perkuat-ekosistem-keuangan-syariah",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T06:17:28Z",
@@ -1878,7 +2718,7 @@
       "country": "ID",
       "title": "Pendiri Gojek Kevin Aluwi Jual Seluruh Saham GOTO Miliknya, Ada Apa?",
       "url": "https://www.cnbcindonesia.com/market/20261211131508-17-793294/pendiri-gojek-kevin-aluwi-jual-seluruh-saham-goto-miliknya-ada-apa",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T06:09:45Z",
@@ -1886,7 +2726,7 @@
       "country": "ID",
       "title": "Bank Mega Syariah Kantongi 84,77% Penjualan CWLS Ritel Seri SWR007",
       "url": "https://keuangan.kontan.co.id/news/bank-mega-syariah-kantongi-8477-penjualan-cwls-ritel-seri-swr007",
-      "fetched": "2026-12-12T05:14:08Z"
+      "fetched": "2026-12-13T04:01:25Z"
     },
     {
       "time": "2026-12-11T05:53:48Z",
@@ -1894,7 +2734,7 @@
       "country": "ID",
       "title": "Dolar Makin Kuat, Bank Ada yang Jual Rp18.584",
       "url": "https://www.cnbcindonesia.com/market/20261211124539-17-793278/dolar-makin-kuat-bank-ada-yang-jual-rp18584",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T05:48:44Z",
@@ -1902,7 +2742,7 @@
       "country": "ID",
       "title": "Dana Asing Kabur Rp2,4 T, Tapi Asing Borong 10 Saham Ini di Sesi I",
       "url": "https://www.cnbcindonesia.com/market/20261211124402-17-793273/dana-asing-kabur-rp24-t-tapi-asing-borong-10-saham-ini-di-sesi-i",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T05:35:00Z",
@@ -1910,7 +2750,7 @@
       "country": "ID",
       "title": "Yield Surat Utang RI Dekati 8%, Kemenkeu Mau Perluas Investor Domestik",
       "url": "https://www.cnbcindonesia.com/market/20261211113730-17-793242/yield-surat-utang-ri-dekati-8-kemenkeu-mau-perluas-investor-domestik",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T05:30:44Z",
@@ -1918,7 +2758,7 @@
       "country": "ID",
       "title": "Mau Hengkang dari Bursa, IGAR Tebus Saham Publik di Harga Rp1.200",
       "url": "https://www.cnbcindonesia.com/market/20261211120943-17-793265/mau-hengkang-dari-bursa-igar-tebus-saham-publik-di-harga-rp1200",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T05:26:02Z",
@@ -1926,7 +2766,7 @@
       "country": "ID",
       "title": "IHSG Tertekan Jelang Pemilihan Wapres, Asing Lepas 10 saham di Sesi I",
       "url": "https://www.cnbcindonesia.com/market/20261211121949-17-793266/ihsg-tertekan-jelang-pemilihan-wapres-asing-lepas-10-saham-di-sesi-i",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T05:07:37Z",
@@ -1934,7 +2774,7 @@
       "country": "ID",
       "title": "Jelang Pemilihan Wapres, IHSG Sesi I Turun 1,74% ke Level 5.219",
       "url": "https://www.cnbcindonesia.com/market/20261211120500-17-793262/jelang-pemilihan-wapres-ihsg-sesi-i-turun-174-ke-level-5219",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T05:04:25Z",
@@ -1950,7 +2790,7 @@
       "country": "ID",
       "title": "Video: Sambut Cawapres, IHSG Anjlok 2%-Rupiah Longsor ke Rp18.400/USD",
       "url": "https://www.cnbcindonesia.com/market/20261211114315-19-793247/video-sambut-cawapres-ihsg-anjlok-2-rupiah-longsor-ke-rp18400-usd",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T04:50:00Z",
@@ -1958,7 +2798,7 @@
       "country": "ID",
       "title": "Kemenkeu Buka-Bukaan Biang Kerok Yield Surat Utang RI Hampir 8%",
       "url": "https://www.cnbcindonesia.com/market/20261211113933-17-793245/kemenkeu-buka-bukaan-biang-kerok-yield-surat-utang-ri-hampir-8",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T04:47:26Z",
@@ -1966,7 +2806,7 @@
       "country": "ID",
       "title": "Transaksi Saham di Bursa RI Sepi, Analis Ungkap Biang Keroknya",
       "url": "https://www.cnbcindonesia.com/market/20261211113340-17-793250/transaksi-saham-di-bursa-ri-sepi-analis-ungkap-biang-keroknya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T04:44:22Z",
@@ -1998,7 +2838,7 @@
       "country": "ID",
       "title": "Bursa RI Lagi Berdarah, Ini Harapan Investor ke Wapres Baru",
       "url": "https://www.cnbcindonesia.com/market/20261211110124-17-793239/bursa-ri-lagi-berdarah-ini-harapan-investor-ke-wapres-baru",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T04:02:54Z",
@@ -2006,7 +2846,7 @@
       "country": "ID",
       "title": "IHSG Longsor 2% Jelang Pemilihan Wapres, 10 Saham Ini Jadi Beban",
       "url": "https://www.cnbcindonesia.com/market/20261211110059-17-793206/ihsg-longsor-2-jelang-pemilihan-wapres-10-saham-ini-jadi-beban",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T03:59:17Z",
@@ -2014,7 +2854,7 @@
       "country": "ID",
       "title": "Ada Pemilihan Wapres, Saham-Saham Haji Isam Kompak Menguat",
       "url": "https://www.cnbcindonesia.com/market/20261211105746-17-793203/ada-pemilihan-wapres-saham-saham-haji-isam-kompak-menguat",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T03:44:50Z",
@@ -2022,7 +2862,7 @@
       "country": "ID",
       "title": "10 Saham Ini Terbang Saat IHSG Anjlok Jelang Pemilihan Wapres",
       "url": "https://www.cnbcindonesia.com/market/20261211104144-17-793198/10-saham-ini-terbang-saat-ihsg-anjlok-jelang-pemilihan-wapres",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T03:30:31Z",
@@ -2030,7 +2870,7 @@
       "country": "ID",
       "title": "Breaking! Detik-Detik Jelang Pemilihan Wapres, IHSG Longsor 2%",
       "url": "https://www.cnbcindonesia.com/market/20261211102830-17-793191/breaking-detik-detik-jelang-pemilihan-wapres-ihsg-longsor-2",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T03:10:00Z",
@@ -2038,7 +2878,7 @@
       "country": "ID",
       "title": "BRI Kucurkan KUR Perumahan Rp1 Triliun untuk 4.265 Nasabah",
       "url": "https://www.cnbcindonesia.com/market/20261211100112-17-793180/bri-kucurkan-kur-perumahan-rp1-triliun-untuk-4265-nasabah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T03:02:49Z",
@@ -2046,7 +2886,7 @@
       "country": "ID",
       "title": "Jelang Pemilihan Wapres, Saham Milik Amran Sulaiman Terbang",
       "url": "https://www.cnbcindonesia.com/market/20261211095716-17-793179/jelang-pemilihan-wapres-saham-milik-amran-sulaiman-terbang",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T02:34:55Z",
@@ -2054,7 +2894,7 @@
       "country": "ID",
       "title": "IHSG Tertekan, Ini Dampak Pemilihan Wapres Baru ke Pasar Saham",
       "url": "https://www.cnbcindonesia.com/market/20261211092749-17-793165/ihsg-tertekan-ini-dampak-pemilihan-wapres-baru-ke-pasar-saham",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T02:21:21Z",
@@ -2110,7 +2950,7 @@
       "country": "ID",
       "title": "Jelang Pemilihan Wapres, Rupiah Dibuka ke Posisi Rp18.375/US$",
       "url": "https://www.cnbcindonesia.com/market/20261211090149-17-793154/jelang-pemilihan-wapres-rupiah-dibuka-ke-posisi-rp18375-us-",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T02:06:50Z",
@@ -2134,7 +2974,7 @@
       "country": "ID",
       "title": "Jelang Pemilihan Wapres, IHSG Turun Tajam 1 Persen",
       "url": "https://www.cnbcindonesia.com/market/20261211085806-17-793151/jelang-pemilihan-wapres-ihsg-turun-tajam-1-persen",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T01:59:03Z",
@@ -2182,7 +3022,7 @@
       "country": "ID",
       "title": "Cari Cuan Kala Penantian Wapres Baru, Simak 5 Saham Pilihan Ini",
       "url": "https://www.cnbcindonesia.com/market/20261211081942-17-793131/cari-cuan-kala-penantian-wapres-baru-simak-5-saham-pilihan-ini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T01:40:00Z",
@@ -2198,7 +3038,7 @@
       "country": "ID",
       "title": "Delisting Marak, Tapi IPO Makin Langka di 2026, Ada Apa?",
       "url": "https://www.cnbcindonesia.com/market/20261211080928-17-793130/delisting-marak-tapi-ipo-makin-langka-di-2026-ada-apa",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T01:25:40Z",
@@ -2246,7 +3086,7 @@
       "country": "ID",
       "title": "Wall Street Ambles, Bursa Asia Ikut Terguncang, Kospi Paling Parah",
       "url": "https://www.cnbcindonesia.com/market/20261211072824-17-793113/wall-street-ambles-bursa-asia-ikut-terguncang-kospi-paling-parah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T00:59:23Z",
@@ -2262,7 +3102,7 @@
       "country": "ID",
       "title": "325 Emiten Belum Penuhi Freefloat, BEI Ambil Langkah Cegah Delisting",
       "url": "https://www.cnbcindonesia.com/market/20261211074746-17-793116/325-emiten-belum-penuhi-freefloat-bei-ambil-langkah-cegah-delisting",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T00:50:00Z",
@@ -2302,7 +3142,7 @@
       "country": "ID",
       "title": "Dana Asing Kabur Rp 179,6 Miliar, Asing Lepas 10 Saham Ini",
       "url": "https://www.cnbcindonesia.com/market/20261211055356-17-793097/dana-asing-kabur-rp-1796-miliar-asing-lepas-10-saham-ini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T00:32:29Z",
@@ -2318,7 +3158,7 @@
       "country": "ID",
       "title": "IHSG Melaju di Zona Hijau, Asing Borong 10 Saham Ini",
       "url": "https://www.cnbcindonesia.com/market/20261211054711-17-793096/ihsg-melaju-di-zona-hijau-asing-borong-10-saham-ini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T00:16:41Z",
@@ -2326,7 +3166,7 @@
       "country": "ID",
       "title": "Transaksi Harian Saham Sepi, BEI Bakal Panggil Sekuritas dan MI",
       "url": "https://www.cnbcindonesia.com/market/20261211071238-17-793111/transaksi-harian-saham-sepi-bei-bakal-panggil-sekuritas-mi",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-11T00:15:45Z",
@@ -2422,7 +3262,7 @@
       "country": "ID",
       "title": "Gandeng World Bank-ADB, Ini Isi Penting White Paper Pasar Modal OJK",
       "url": "https://www.cnbcindonesia.com/market/20261210223403-17-793092/gandeng-world-bank-adb-ini-isi-penting-white-paper-pasar-modal-ojk",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T23:10:26Z",
@@ -2518,7 +3358,7 @@
       "country": "US",
       "title": "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report",
       "url": "https://home.treasury.gov/news/press-releases/sb0710/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-10T22:30:00Z",
@@ -2646,7 +3486,7 @@
       "country": "US",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "fetched": "2026-12-12T05:14:04Z"
+      "fetched": "2026-12-13T04:01:22Z"
     },
     {
       "time": "2026-12-10T15:55:28Z",
@@ -3374,7 +4214,7 @@
       "country": "ID",
       "title": "Video: Intip Peluang Cuan Bisnis Charging Station Kendaraan Listrik",
       "url": "https://www.cnbcindonesia.com/market/20261210173758-19-793035/video-intip-peluang-cuan-bisnis-charging-station-kendaraan-listrik",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T11:25:20Z",
@@ -3398,7 +4238,7 @@
       "country": "ID",
       "title": "Benahi Pasar Modal, OJK-BEI Rilis White Paper dan Portal Transparansi",
       "url": "https://www.cnbcindonesia.com/market/20261210153347-17-792973/benahi-pasar-modal-ojk-bei-rilis-white-paper-portal-transparansi",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T11:20:31Z",
@@ -3462,7 +4302,7 @@
       "country": "ID",
       "title": "Dilarang IPO di Luar Negeri Usai Demutualisasi, BEI Bilang Begini",
       "url": "https://www.cnbcindonesia.com/market/20261210175114-17-793047/dilarang-ipo-di-luar-negeri-usai-demutualisasi-bei-bilang-begini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T11:10:16Z",
@@ -3526,7 +4366,7 @@
       "country": "ID",
       "title": "BEI Ungkap 3 Emiten Benahi Free Float, Ada yang Turun Tajam",
       "url": "https://www.cnbcindonesia.com/market/20261210173041-17-793026/bei-ungkap-3-emiten-benahi-free-float-ada-yang-turun-tajam",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T10:40:00Z",
@@ -3622,7 +4462,7 @@
       "country": "ID",
       "title": "Bentoel Dorong Kapabilitas SDM, Perkuat Hubungan Pemerintah-Masyarakat",
       "url": "https://www.cnbcindonesia.com/market/20261210160053-19-792988/bentoel-dorong-kapabilitas-sdm-perkuat-hubungan-pemerintah-masyarakat",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T09:55:33Z",
@@ -3654,7 +4494,7 @@
       "country": "ID",
       "title": "OJK Siap Salurkan Ganti Rugi Korban Goreng Saham, Tak Perlu Klaim",
       "url": "https://www.cnbcindonesia.com/market/20261210162432-17-792993/ojk-siap-salurkan-ganti-rugi-korban-goreng-saham-tak-perlu-klaim",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T09:41:18Z",
@@ -3670,7 +4510,7 @@
       "country": "ID",
       "title": "Tak Semua Investor Saham Bisa Dapat Ganti Rugi, Ini Syarat dari OJK",
       "url": "https://www.cnbcindonesia.com/market/20261210144610-17-792939/tak-semua-investor-saham-bisa-dapat-ganti-rugi-ini-syarat-dari-ojk",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T09:39:52Z",
@@ -3694,7 +4534,7 @@
       "country": "ID",
       "title": "Video: Bentoel's Leadership dan 3 Pilar Membangun Resiliensi Bisnis",
       "url": "https://www.cnbcindonesia.com/market/20261210160054-19-792985/video-bentoels-leadership-3-pilar-membangun-resiliensi-bisnis",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T09:25:00Z",
@@ -3750,7 +4590,7 @@
       "country": "ID",
       "title": "Video: The Fed Bisa Naik 2X di 2027, Ini Efeknya ke IHSG dan Rupiah",
       "url": "https://www.cnbcindonesia.com/market/20261210152052-19-792967/video-the-fed-bisa-naik-2x-di-2027-ini-efeknya-ke-ihsg-rupiah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T09:05:00Z",
@@ -3766,7 +4606,7 @@
       "country": "ID",
       "title": "IHSG Ditutup Menguat 0,95% ke Level 5.312,36",
       "url": "https://www.cnbcindonesia.com/market/20261210154933-17-792986/ihsg-ditutup-menguat-095-ke-level-531236",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T08:45:08Z",
@@ -3822,7 +4662,7 @@
       "country": "ID",
       "title": "Ikuti The Fed, Bank Sentral UEA Naikkan Suku Bunga Acuan 25 Bps",
       "url": "https://www.cnbcindonesia.com/market/20261210135738-19-792917/ikuti-the-fed-bank-sentral-uea-naikkan-suku-bunga-acuan-25-bps",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T08:14:39Z",
@@ -3830,7 +4670,7 @@
       "country": "ID",
       "title": "Asabri Kantongi Aset Rampasan Kasus Korupsi Benny Tjokro Rp123 M",
       "url": "https://www.cnbcindonesia.com/market/20261210151002-17-792949/asabri-kantongi-aset-rampasan-kasus-korupsi-benny-tjokro-rp123-m",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T08:09:31Z",
@@ -3846,7 +4686,7 @@
       "country": "ID",
       "title": "Breaking! IHSG Melesat 1%, Ini Penyebabnya",
       "url": "https://www.cnbcindonesia.com/market/20261210150716-17-792947/breaking-ihsg-melesat-1-ini-penyebabnya",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T08:07:39Z",
@@ -3854,7 +4694,7 @@
       "country": "ID",
       "title": "Nilai Tukar Rupiah Ditutup Parkir di Rp18.360/US$",
       "url": "https://www.cnbcindonesia.com/market/20261210150431-17-792946/nilai-tukar-rupiah-ditutup-parkir-di-rp18360-us-",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T08:05:52Z",
@@ -3870,7 +4710,7 @@
       "country": "ID",
       "title": "OJK: 4 Saham Ini Terseret Kasus, Investor Bisa Dapat Ganti Rugi",
       "url": "https://www.cnbcindonesia.com/market/20261210145850-17-792944/ojk-4-saham-ini-terseret-kasus-investor-bisa-dapat-ganti-rugi",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T07:32:39Z",
@@ -3878,7 +4718,7 @@
       "country": "ID",
       "title": "Yield Surat Utang Pemerintah Nyaris 8%, Kemenkeu: Masih Terkendali",
       "url": "https://www.cnbcindonesia.com/market/20261210142656-17-792933/yield-surat-utang-pemerintah-nyaris-8-kemenkeu-masih-terkendali",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T07:18:28Z",
@@ -3886,7 +4726,7 @@
       "country": "ID",
       "title": "OJK Bakal Cek Data Pemilik Saham, Bank Kustodian Bisa Hubungi Investor",
       "url": "https://www.cnbcindonesia.com/market/20261210134629-17-792923/ojk-bakal-cek-data-pemilik-saham-bank-kustodian-bisa-hubungi-investor",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T06:23:13Z",
@@ -3894,7 +4734,7 @@
       "country": "ID",
       "title": "Dana Asing Kabur Rp144,13 M di Sesi I, Asing Lepas 10 Saham Ini",
       "url": "https://www.cnbcindonesia.com/market/20261210131923-17-792900/dana-asing-kabur-rp14413-m-di-sesi-i-asing-lepas-10-saham-ini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T06:04:43Z",
@@ -3902,7 +4742,7 @@
       "country": "ID",
       "title": "IHSG Hijau di Sesi I, Asing Borong 10 Saham Ini",
       "url": "https://www.cnbcindonesia.com/market/20261210125700-17-792896/ihsg-hijau-di-sesi-i-asing-borong-10-saham-ini",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T05:55:38Z",
@@ -3910,7 +4750,7 @@
       "country": "ID",
       "title": "Premi Unit Link Naik 7,8% di Q3-2026, Salip Asuransi Tradisional",
       "url": "https://www.cnbcindonesia.com/market/20261210123037-17-792888/premi-unit-link-naik-78-di-q3-2026-salip-asuransi-tradisional",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T05:51:56Z",
@@ -3918,7 +4758,7 @@
       "country": "ID",
       "title": "Video: Efek Sinyal 2x Kenaikan Bunga the Fed 2027 ke IHSG dan Rupiah",
       "url": "https://www.cnbcindonesia.com/market/20261210105732-19-792847/video-efek-sinyal-2x-kenaikan-bunga-the-fed-2027-ke-ihsg-rupiah",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T05:04:20Z",
@@ -3926,7 +4766,7 @@
       "country": "ID",
       "title": "Akhiri Sesi I, IHSG Menguat 0,48% ke Level 5.287,65",
       "url": "https://www.cnbcindonesia.com/market/20261210115400-17-792873/akhiri-sesi-i-ihsg-menguat-048-ke-level-528765",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:57:01Z",
@@ -3934,7 +4774,7 @@
       "country": "ID",
       "title": "Video: Harga Minyak ke Bawah USD 90 per barel dan Harga Emas Terkoreksi",
       "url": "https://www.cnbcindonesia.com/market/20261210113523-19-792860/video-harga-minyak-ke-bawah-usd-90-per-barel-harga-emas-terkoreksi",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:47:16Z",
@@ -3942,7 +4782,7 @@
       "country": "ID",
       "title": "Video:FFR Naik 25 Bps, IHSG Menguat Tapi Rupiah Anjlok ke Rp18.380/USD",
       "url": "https://www.cnbcindonesia.com/market/20261210113516-19-792859/videoffr-naik-25-bps-ihsg-menguat-tapi-rupiah-anjlok-ke-rp18380-usd",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:43:09Z",
@@ -3950,7 +4790,7 @@
       "country": "ID",
       "title": "Eks Pegawai Pos Indonesia Jadi Tersangka, Manajemen Buka Suara",
       "url": "https://www.cnbcindonesia.com/market/20261210111223-17-792854/eks-pegawai-pos-indonesia-jadi-tersangka-manajemen-buka-suara",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:24:02Z",
@@ -3958,7 +4798,7 @@
       "country": "ID",
       "title": "Wapres Segera Dipilih, Segini Harta Kekayaan Amran Sulaiman-Sugiono",
       "url": "https://www.cnbcindonesia.com/market/20261210110520-17-792853/wapres-segera-dipilih-segini-harta-kekayaan-amran-sulaiman-sugiono",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:02:55Z",
@@ -3966,7 +4806,7 @@
       "country": "ID",
       "title": "Video: Abaikan Tekanan Trump, Ini Alasan the Fed Naikkan Bunga 25 bps",
       "url": "https://www.cnbcindonesia.com/market/20261210105726-19-792846/video-abaikan-tekanan-trump-ini-alasan-the-fed-naikkan-bunga-25-bps",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:01:43Z",
@@ -3974,7 +4814,7 @@
       "country": "ID",
       "title": "Daftar Bunga Bank Digital Terbaru Desember 2026, Tertinggi 10%",
       "url": "https://www.cnbcindonesia.com/market/20261210104915-17-792841/daftar-bunga-bank-digital-terbaru-desember-2026-tertinggi-10",
-      "fetched": "2026-12-12T05:14:10Z"
+      "fetched": "2026-12-13T04:01:27Z"
     },
     {
       "time": "2026-12-10T04:00:00Z",
@@ -4542,7 +5382,7 @@
       "country": "US",
       "title": "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
       "url": "https://home.treasury.gov/news/press-releases/sb0709/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-09T19:00:00Z",
@@ -4550,7 +5390,7 @@
       "country": "US",
       "title": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "fetched": "2026-12-12T05:14:04Z"
+      "fetched": "2026-12-13T04:01:22Z"
     },
     {
       "time": "2026-12-09T19:00:00Z",
@@ -4558,7 +5398,7 @@
       "country": "US",
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "fetched": "2026-12-12T05:14:04Z"
+      "fetched": "2026-12-13T04:01:22Z"
     },
     {
       "time": "2026-12-09T17:25:07Z",
@@ -4614,7 +5454,7 @@
       "country": "US",
       "title": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
       "url": "https://home.treasury.gov/news/press-releases/sb0708/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-09T15:28:43Z",
@@ -7102,7 +7942,7 @@
       "country": "US",
       "title": "Statements & Remarks",
       "url": "https://home.treasury.gov/news/press-releases/statements-remarks",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-08T15:21:28Z",
@@ -7342,7 +8182,7 @@
       "country": "US",
       "title": "Operation Economic Outcast Targets Major Oil Network",
       "url": "https://home.treasury.gov/news/press-releases/sb0706/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-08T14:30:00Z",
@@ -8174,7 +9014,7 @@
       "country": "US",
       "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
       "url": "https://home.treasury.gov/news/press-releases/sb0705/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-07T11:20:22Z",
@@ -11102,7 +11942,7 @@
       "country": "US",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "fetched": "2026-12-12T05:14:04Z"
+      "fetched": "2026-12-13T04:01:22Z"
     },
     {
       "time": "2026-12-04T21:05:15Z",
@@ -11118,7 +11958,7 @@
       "country": "US",
       "title": "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
       "url": "https://home.treasury.gov/news/press-releases/sb0704/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-04T15:57:58Z",
@@ -13550,7 +14390,7 @@
       "country": "US",
       "title": "Readouts",
       "url": "https://home.treasury.gov/news/press-releases/readouts",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-03T14:50:00Z",
@@ -15598,7 +16438,7 @@
       "country": "US",
       "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
       "url": "https://home.treasury.gov/news/press-releases/sb0702/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-02T14:58:26Z",
@@ -16246,7 +17086,7 @@
       "country": "US",
       "title": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
       "url": "https://home.treasury.gov/news/press-releases/sb0701/",
-      "fetched": "2026-12-12T05:14:07Z"
+      "fetched": "2026-12-13T04:01:24Z"
     },
     {
       "time": "2026-12-02T10:50:00Z",
@@ -17334,7 +18174,7 @@
       "country": "US",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "fetched": "2026-12-12T05:14:04Z"
+      "fetched": "2026-12-13T04:01:22Z"
     },
     {
       "time": "2026-12-01T20:50:03Z",
@@ -22471,334 +23311,6 @@
       "title": "Genjot Daya Saing Hortikultura, Kemenkop Dorong Integrasi Usaha Lewat Koperasi",
       "url": "https://industri.kontan.co.id/news/genjot-daya-saing-hortikultura-kemenkop-dorong-integrasi-usaha-lewat-koperasi",
       "fetched": "2026-11-30T05:14:51Z"
-    },
-    {
-      "time": "2026-11-29T03:40:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Potret Sekolah Hancur Lebur Dihantam Ledakan Dahsyat, 10 Orang Tewas",
-      "url": "https://www.cnbcindonesia.com/news/20261129055936-7-789395/potret-sekolah-hancur-lebur-dihantam-ledakan-dahsyat-10-orang-tewas",
-      "fetched": "2026-11-30T05:14:53Z"
-    },
-    {
-      "time": "2026-11-29T03:00:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "OJK Tutup 4 Investasi Bodong Telur Puyuh, Cek Daftar Entitasnya",
-      "url": "https://www.cnbcindonesia.com/market/20261129082128-17-789425/ojk-tutup-4-investasi-bodong-telur-puyuh-cek-daftar-entitasnya",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-29T02:59:52Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Laba Bersih SMF Melesat 31,71% Jadi Rp 569 M di Kuartal III-2026",
-      "url": "https://www.cnbcindonesia.com/market/20261128224951-17-789390/laba-bersih-smf-melesat-3171-jadi-rp-569-m-di-kuartal-iii-2026",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-29T02:45:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Perkuat Ekonomi Pesisir, Blue Policing Diluncurkan di Rempang Eco-City",
-      "url": "https://www.cnbcindonesia.com/news/20261129075647-4-789411/perkuat-ekonomi-pesisir-blue-policing-diluncurkan-di-rempang-eco-city",
-      "fetched": "2026-11-30T05:14:53Z"
-    },
-    {
-      "time": "2026-11-29T02:26:04Z",
-      "outlet": "Kontan",
-      "country": "ID",
-      "title": "ERAA Andalkan Ekspansi Erablue untuk Jadi Mesin Pertumbuhan Baru hingga 2030",
-      "url": "https://industri.kontan.co.id/news/eraa-andalkan-ekspansi-erablue-untuk-jadi-mesin-pertumbuhan-baru-hingga-2030",
-      "fetched": "2026-11-30T05:14:51Z"
-    },
-    {
-      "time": "2026-11-29T02:00:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Mau Punya Alfamart Sendiri, Segini Biaya dan Balik Modal di 2026",
-      "url": "https://www.cnbcindonesia.com/market/20261128215428-17-789387/mau-punya-alfamart-sendiri-segini-biaya-dan-balik-modal-di-2026",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-29T01:56:01Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "SMF Gali Potensi Ekonomi dan Budaya Desa Lewat Hargotirto Festival 2026",
-      "url": "https://www.cnbcindonesia.com/news/20261128224600-4-789389/smf-gali-potensi-ekonomi-budaya-desa-lewat-hargotirto-festival-2026",
-      "fetched": "2026-11-30T05:14:53Z"
-    },
-    {
-      "time": "2026-11-29T01:55:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Cerita Inspiratif, Ramai-Ramai Bahas Industri dan UMKM di Jateng Fest",
-      "url": "https://www.cnbcindonesia.com/news/20261129071305-7-789412/cerita-inspiratif-ramai-ramai-bahas-industri-dan-umkm-di-jateng-fest",
-      "fetched": "2026-11-30T05:14:53Z"
-    },
-    {
-      "time": "2026-11-29T01:46:14Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Gempa M 5,2 Guncang Melonguane Sulut, Ini Keterangan BMKG",
-      "url": "https://www.cnbcindonesia.com/news/20261129084422-4-789426/gempa-m-52-guncang-melonguane-sulut-ini-keterangan-bmkg",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-29T01:30:20Z",
-      "outlet": "Kontan",
-      "country": "ID",
-      "title": "SMGR Perkuat Jaringan Tenaga Konstruksi untuk Dongkrak Daya Saing Semen Kujang",
-      "url": "https://industri.kontan.co.id/news/smgr-perkuat-jaringan-tenaga-konstruksi-untuk-dongkrak-daya-saing-semen-kujang",
-      "fetched": "2026-11-30T04:06:51Z"
-    },
-    {
-      "time": "2026-11-29T01:15:24Z",
-      "outlet": "Kontan",
-      "country": "ID",
-      "title": "Sambut Nataru, BNI Hadirkan Promo QRIS wondr dan Kartu BNI",
-      "url": "https://industri.kontan.co.id/news/sambut-nataru-bni-hadirkan-promo-qris-wondr-dan-kartu-bni",
-      "fetched": "2026-11-30T04:06:51Z"
-    },
-    {
-      "time": "2026-11-29T00:45:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Tabrakan Maut Usai Dikejar Polisi, Wanita 21 Tahun Tewas di Tempat",
-      "url": "https://www.cnbcindonesia.com/news/20261128232121-4-789392/tabrakan-maut-usai-dikejar-polisi-wanita-21-tahun-tewas-di-tempat",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-29T00:41:39Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "SMF Optimis Prospek Pertumbuhan Sektor Properti di Tahun Depan",
-      "url": "https://www.cnbcindonesia.com/market/20261128223139-17-789388/smf-optimis-prospek-pertumbuhan-sektor-properti-di-tahun-depan",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-29T00:30:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Gempa Beruntun Guncang LA, Pesawat Batal Mendarat-Kaca Bandara Pecah",
-      "url": "https://www.cnbcindonesia.com/news/20261129072104-4-789409/gempa-beruntun-guncang-la-pesawat-batal-mendarat-kaca-bandara-pecah",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-29T00:00:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Negara Kaya Raya Mendadak Efisiensi, Proyek Ambisius Langsung Disetop",
-      "url": "https://www.cnbcindonesia.com/news/20261129000120-4-789394/negara-kaya-raya-mendadak-efisiensi-proyek-ambisius-langsung-disetop",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T23:40:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Petani di Klaten Temukan Emas 16 Kilogram di Sawah, Begini Nasibnya",
-      "url": "https://www.cnbcindonesia.com/market/20261128215126-17-789386/petani-di-klaten-temukan-emas-16-kilogram-di-sawah-begini-nasibnya",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T23:00:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Ledakan di Gudang Tambang Dekat Sekolah, 10 Murid Tewas Seketika",
-      "url": "https://www.cnbcindonesia.com/news/20261128232821-4-789393/ledakan-di-gudang-tambang-dekat-sekolah-10-murid-tewas-seketika",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T15:00:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Ngeri! Bangunan 6 Lantai Roboh, Petugas Berjibaku Cari Korban Terjebak",
-      "url": "https://www.cnbcindonesia.com/news/20261128152910-7-789329/ngeri-bangunan-6-lantai-roboh-petugas-berjibaku-cari-korban-terjebak",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T14:30:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Potret Badai Dahsyat Hantam New York, Listrik Mati-Penerbangan Disetop",
-      "url": "https://www.cnbcindonesia.com/news/20261128175912-7-789353/potret-badai-dahsyat-hantam-new-york-listrik-mati-penerbangan-disetop",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T14:15:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Perang Drone Menggila! 1.246 Drone Ukraina Ditembak Jatuh Rusia",
-      "url": "https://www.cnbcindonesia.com/news/20261128193904-4-789371/perang-drone-menggila-1246-drone-ukraina-ditembak-jatuh-rusia",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T14:00:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Eks Gubernur Divonis Penjara 25 Tahun Usai Bunuh Pacar Hamil 7 Bulan",
-      "url": "https://www.cnbcindonesia.com/news/20261128193257-4-789370/eks-gubernur-divonis-penjara-25-tahun-usai-bunuh-pacar-hamil-7-bulan",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T13:55:38Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Longsor Terjang Banjarnegara, 6 Warga Tertimbun Masih Dicari Petugas",
-      "url": "https://www.cnbcindonesia.com/news/20261128205000-4-789380/longsor-terjang-banjarnegara-6-warga-tertimbun-masih-dicari-petugas",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T13:46:53Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "KKP Dorong Sinergi 10 Negara Perangi Praktik Penangkapan Ikan Ilegal",
-      "url": "https://www.cnbcindonesia.com/news/20261128204133-4-789379/kkp-dorong-sinergi-10-negara-perangi-praktik-penangkapan-ikan-ilegal",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T13:45:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Rusuh! Raksasa Tekstil Pindahkan Order dari Negara Ini, Rp4,6 T Lenyap",
-      "url": "https://www.cnbcindonesia.com/news/20261128191718-4-789367/rusuh-raksasa-tekstil-pindahkan-order-dari-negara-ini-rp46-t-lenyap",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T13:40:17Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Jadi Sentral Industri, Batang Tegaskan Komitmen Jaga Lingkungan",
-      "url": "https://www.cnbcindonesia.com/news/20261128203602-4-789377/jadi-sentral-industri-batang-tegaskan-komitmen-jaga-lingkungan",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T13:10:08Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Mulai Rp3 Jutaan, Beli Sepeda Listrik Hemat di Transmart Full Day Sale",
-      "url": "https://www.cnbcindonesia.com/news/20261128173949-4-789348/mulai-rp3-jutaan-beli-sepeda-listrik-hemat-di-transmart-full-day-sale",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T12:40:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Kulkas, AC, Mesin Cuci, Hingga TV LED Diskon Gede Banget di Transmart",
-      "url": "https://www.cnbcindonesia.com/news/20261128173442-4-789347/kulkas-ac-mesin-cuci-hingga-tv-led-diskon-gede-banget-di-transmart",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T12:30:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Pengusaha Marah Tanahnya Disita-Jadi Terdakwa Makar, Tewas Mengerikan",
-      "url": "https://www.cnbcindonesia.com/market/20261128180614-17-789352/pengusaha-marah-tanahnya-disita-jadi-terdakwa-makar-tewas-mengerikan",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T12:00:02Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Video: BKPM Jawab Persoalan Tumpang Tindih Regulasi dan Izin Investasi",
-      "url": "https://www.cnbcindonesia.com/news/20261127111502-8-788994/video-bkpm-jawab-persoalan-tumpang-tindih-regulasi-izin-investasi",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T11:45:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "3 Model Mobil Nasional Mau OTW di 2028, Danantara Ogah Mesin Bensin",
-      "url": "https://www.cnbcindonesia.com/news/20261128171944-4-789344/3-model-mobil-nasional-mau-otw-di-2028-danantara-ogah-mesin-bensin",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T11:28:16Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Upgrade Elektronik Rumah, Saatnya Cek Promo di Transmart Cempaka Putih",
-      "url": "https://www.cnbcindonesia.com/news/20261128174415-4-789349/upgrade-elektronik-rumah-saatnya-cek-promo-di-transmart-cempaka-putih",
-      "fetched": "2026-11-30T04:06:53Z"
-    },
-    {
-      "time": "2026-11-28T11:22:01Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "'Pak Rahman' Jadi Jurus Pemkot Semarang Jaga Ketahanan Pangan",
-      "url": "https://www.cnbcindonesia.com/news/20261128181611-4-789360/pak-rahman-jadi-jurus-pemkot-semarang-jaga-ketahanan-pangan",
-      "fetched": "2026-11-30T04:03:26Z"
-    },
-    {
-      "time": "2026-11-28T11:00:01Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Video: Kelola Triliunan Aset Negara, Danantara Bisa Contek Norwegia",
-      "url": "https://www.cnbcindonesia.com/market/20261125144938-19-788379/video-kelola-triliunan-aset-negara-danantara-bisa-contek-norwegia",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T10:45:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Satpam Bank Salah Sangka, 2 Orang Masuk-Rampok Uang dan 60,5 Kg Emas",
-      "url": "https://www.cnbcindonesia.com/market/20261128163121-17-789339/satpam-bank-salah-sangka-2-orang-masuk-rampok-uang-605-kg-emas",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T10:30:00Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Jangan Tunggu Gaji Jumbo! Ini 8 Kebiasaan Demi Aman Finansial",
-      "url": "https://www.cnbcindonesia.com/market/20261128155454-17-789335/jangan-tunggu-gaji-jumbo-ini-8-kebiasaan-demi-aman-finansial",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T10:00:13Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Video: Riset dan Penelitian Bantu Petani Rempah dan UMKM Jamu Naik Kelas",
-      "url": "https://www.cnbcindonesia.com/market/20261123154234-19-787678/video-riset-penelitian-bantu-petani-rempah-umkm-jamu-naik-kelas",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T09:00:27Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Video: Jika Suku Bunga the Fed Naik, Efek Ini Dirasakan IHSG dan Rupiah",
-      "url": "https://www.cnbcindonesia.com/market/20261125105701-19-788221/video-jika-suku-bunga-the-fed-naik-efek-ini-dirasakan-ihsg-rupiah",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T07:29:02Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "5 Cara Beli Bitcoin untuk Pemula, Ini Langkah Mudahnya",
-      "url": "https://www.cnbcindonesia.com/market/20261128141938-17-789321/5-cara-beli-bitcoin-untuk-pemula-ini-langkah-mudahnya",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T07:18:43Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Nanovest Raih Innovative Multi Asset Investment Solution Award",
-      "url": "https://www.cnbcindonesia.com/market/20261128141508-17-789320/nanovest-raih-innovative-multi-asset-investment-solution-award",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T06:25:47Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Andalkan Kekuatan Lokal, Ini Jurus Bank Jateng Menangkan Persaingan",
-      "url": "https://www.cnbcindonesia.com/market/20261128132204-17-789314/andalkan-kekuatan-lokal-ini-jurus-bank-jateng-menangkan-persaingan",
-      "fetched": "2026-12-01T03:10:34Z"
-    },
-    {
-      "time": "2026-11-28T06:00:15Z",
-      "outlet": "CNBC Indonesia",
-      "country": "ID",
-      "title": "Video: Investasi Pilihan MI Hadapi Isu MSCI - Bunga Tinggi Akhir Tahun",
-      "url": "https://www.cnbcindonesia.com/market/20261123145400-19-787646/video-investasi-pilihan-mi-hadapi-isu-msci--bunga-tinggi-akhir-tahun",
-      "fetched": "2026-12-01T03:10:34Z"
     }
   ]
 }
