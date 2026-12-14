@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T02:11:25Z",
+  "generated": "2026-12-14T03:32:20Z",
   "rows": [
     {
       "id": "cmd_coal_newcastle_m",
@@ -18,11 +18,11 @@
       "chgPeriod": "m/m",
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-      "note": "monthly average, not a daily price; ICE Newcastle futures are licensed | unit in file: ($/mt)",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to thedocs.worldbank.org: ConnectionError: HTTPSConnectionPool(host='thedocs.worldbank.org', port=443): Max retries exceeded with url: /en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx (Caused by NameResolutionError(\"HTTPSConnection(host='thedocs.worldbank.org', port=443): Failed to resolve 'thedocs.worldbank.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:10:28Z"
+      "lastChecked": "2026-12-14T00:12:55Z"
     },
     {
       "id": "cmd_cpo_m",
@@ -41,11 +41,11 @@
       "chgPeriod": "m/m",
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-      "note": "monthly average, not a daily price; Bursa Malaysia futures are paid | unit in file: ($/mt)",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.worldbank.org: ConnectionError: HTTPSConnectionPool(host='www.worldbank.org', port=443): Max retries exceeded with url: /en/research/commodity-markets (Caused by NameResolutionError(\"HTTPSConnection(host='www.worldbank.org', port=443): Failed to resolve 'www.worldbank.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:10:39Z"
+      "lastChecked": "2026-12-14T02:56:31Z"
     },
     {
       "id": "cmd_gold_m",
@@ -64,11 +64,11 @@
       "chgPeriod": "m/m",
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-      "note": "monthly average, not a daily price; LBMA prices are licensed | unit in file: ($/troy oz)",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.worldbank.org: ConnectionError: HTTPSConnectionPool(host='www.worldbank.org', port=443): Max retries exceeded with url: /en/research/commodity-markets (Caused by NameResolutionError(\"HTTPSConnection(host='www.worldbank.org', port=443): Failed to resolve 'www.worldbank.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:10:40Z"
+      "lastChecked": "2026-12-14T03:16:59Z"
     },
     {
       "id": "cmd_nickel_m",
@@ -87,11 +87,11 @@
       "chgPeriod": "m/m",
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-      "note": "monthly average, not a daily price; LME data is licensed | unit in file: ($/mt)",
-      "status": "ok",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.worldbank.org: ConnectionError: HTTPSConnectionPool(host='www.worldbank.org', port=443): Max retries exceeded with url: /en/research/commodity-markets (Caused by NameResolutionError(\"HTTPSConnection(host='www.worldbank.org', port=443): Failed to resolve 'www.worldbank.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+      "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:10:39Z"
+      "lastChecked": "2026-12-14T03:16:53Z"
     },
     {
       "id": "id_bi_deposit_facility",
@@ -113,7 +113,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:29:47Z"
+      "lastChecked": "2026-12-14T03:29:57Z"
     },
     {
       "id": "id_bi_lending_facility",
@@ -135,7 +135,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:29:47Z"
+      "lastChecked": "2026-12-14T03:29:57Z"
     },
     {
       "id": "id_birate",
@@ -157,7 +157,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:29:45Z"
+      "lastChecked": "2026-12-14T03:29:56Z"
     },
     {
       "id": "id_car_sales",
@@ -180,7 +180,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:51:06Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_cds5y",
@@ -203,7 +203,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-13T01:01:38Z"
+      "lastChecked": "2026-12-14T03:30:26Z"
     },
     {
       "id": "id_consumer_confidence",
@@ -226,7 +226,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:51:06Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_corecpi_yoy",
@@ -243,12 +243,12 @@
       "chg": -0.15,
       "chgPeriod": "m/m",
       "source": "BPS (Statistics Indonesia) official press release",
-      "url": "https://webapi.bps.go.id/download.php?f=AQAD_yYl97-CCfPuZmXJCnjRddofW5AjlOb2ruJnJ1E-hU0lVHl7LXrrAKmR047sXma3vvW375dEoyLvcETT9b87jotP2Tx2BjSQXBhHc8r_BlgtceY7gshflMoyWzEyIvhRcu5rEkidCEKjNb1MhMYWSmO6UKj9t2dz0Is7DADYqMteAH1QwpQDlOuwbTd48BEeJKO2sjnmsnIwO5L_K5WgjQpAdiy89yio5zqN2JhuUz-7jDpk380y5GIgQklDEhJU1wNSvrRsumBWCDZ_DcQsR2oHwEGod_vapg",
+      "url": "https://webapi.bps.go.id/download.php?f=AQADeOSMx9gdvlBelf7yZ_qX0L5PzZsGJc8QNB7qbGeuQeuKxfIVZm3JayJ-rTjy6-KWm2byqNBgwFK6X3brNDmFpBSAKN92oOZTDEsJZmuMcpblQh_z5MZtcQFqC_-k6_cNeV-VLPDmyNEBZ9WUId792zJu4K7fS1cVwifGtFhUdn-HkEXvhv1f6_gEreFdFNK7k5lsS8lXbkFFthmsEpSV838L-oW7xRR0pjoURCTYseJB1AfOUNKM4irQ-1Jc_0hdB2a0ivJZQjBCYgRgnMvgA57ze4uGfvakEA",
       "note": "value as stated in the BPS press-release summary",
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:34:55Z"
+      "lastChecked": "2026-12-14T03:31:24Z"
     },
     {
       "id": "id_cpi_yoy",
@@ -271,7 +271,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:34:44Z"
+      "lastChecked": "2026-12-14T03:31:13Z"
     },
     {
       "id": "id_credit_yoy",
@@ -294,7 +294,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_current_account",
@@ -316,7 +316,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-13T01:18:16Z"
+      "lastChecked": "2026-12-14T03:30:28Z"
     },
     {
       "id": "id_deposit_yoy",
@@ -338,7 +338,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_external_debt",
@@ -360,7 +360,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:18:44Z"
+      "lastChecked": "2026-12-14T03:31:01Z"
     },
     {
       "id": "id_fx_reserves",
@@ -382,7 +382,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:18:16Z"
+      "lastChecked": "2026-12-14T03:30:28Z"
     },
     {
       "id": "id_gdp_yoy",
@@ -404,7 +404,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-13T01:18:44Z"
+      "lastChecked": "2026-12-14T03:31:01Z"
     },
     {
       "id": "id_hba_coal",
@@ -423,11 +423,11 @@
       "chgPeriod": null,
       "source": "Kementerian ESDM",
       "url": "https://www.esdm.go.id/",
-      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: site says it is under maintenance | https://www.esdm.go.id/id/media-center/arsip-berita: www.esdm.go.id refused the request (HTTP 403)",
+      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: could not connect to minerba.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='minerba.esdm.go.id', port=443): Max retries exceeded with url: /harga_acuan (Caused by NameResolutionError(\"HTTPSConnection(host='minerba.esdm.go.id', port=443): Failed to resolve 'minerba.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\")) | https://www.esdm.go.id/id/media-center/arsip-berita: could not connect to www.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='www.esdm.go.id', port=443): Max retries exceeded with url: /id/media-center/arsip-berita (Caused by NameResolutionError(\"HTTPSConnection(host='www.esdm.go.id', port=443): Failed to resolve 'www.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:29:43Z"
+      "lastChecked": "2026-12-14T03:29:35Z"
     },
     {
       "id": "id_hma_nickel",
@@ -446,11 +446,11 @@
       "chgPeriod": null,
       "source": "Kementerian ESDM",
       "url": "https://www.esdm.go.id/",
-      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: site says it is under maintenance | https://www.esdm.go.id/id/media-center/arsip-berita: www.esdm.go.id refused the request (HTTP 403)",
+      "note": "fetch failed: RuntimeError: ESDM retried this run: https://minerba.esdm.go.id/harga_acuan: could not connect to minerba.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='minerba.esdm.go.id', port=443): Max retries exceeded with url: /harga_acuan (Caused by NameResolutionError(\"HTTPSConnection(host='minerba.esdm.go.id', port=443): Failed to resolve 'minerba.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\")) | https://www.esdm.go.id/id/media-center/arsip-berita: could not connect to www.esdm.go.id: ConnectionError: HTTPSConnectionPool(host='www.esdm.go.id', port=443): Max retries exceeded with url: /id/media-center/arsip-berita (Caused by NameResolutionError(\"HTTPSConnection(host='www.esdm.go.id', port=443): Failed to resolve 'www.esdm.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:29:43Z"
+      "lastChecked": "2026-12-14T03:29:45Z"
     },
     {
       "id": "id_hr_cpo",
@@ -470,11 +470,11 @@
       "chgPeriod": null,
       "source": "Kementerian Perdagangan (Kemendag) press release",
       "url": "https://www.kemendag.go.id/berita/siaran-pers/periode-november-2026-hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-komoditas-lainnya-bervariasi",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.kemendag.go.id: ReadTimeout: HTTPSConnectionPool(host='www.kemendag.go.id', port=443): Read timed out. (read timeout=45)",
+      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.kemendag.go.id: ConnectionError: HTTPSConnectionPool(host='www.kemendag.go.id', port=443): Max retries exceeded with url: /berita/siaran-pers (Caused by NameResolutionError(\"HTTPSConnection(host='www.kemendag.go.id', port=443): Failed to resolve 'www.kemendag.go.id' ([Errno 8] nodename nor servname provided, or not known)\"))",
       "status": "failed",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T00:10:40Z"
+      "lastChecked": "2026-12-14T03:29:29Z"
     },
     {
       "id": "id_idx_sectors",
@@ -496,7 +496,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_ihsg",
@@ -518,7 +518,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_indonia",
@@ -541,7 +541,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-13T00:29:47Z"
+      "lastChecked": "2026-12-14T03:29:57Z"
     },
     {
       "id": "id_ldr",
@@ -563,7 +563,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_m2_yoy",
@@ -586,7 +586,7 @@
       "status": "stale",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:51:06Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_motorbike_sales",
@@ -609,7 +609,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:51:06Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_npl",
@@ -631,7 +631,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_oilgas_balance",
@@ -654,7 +654,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:18:23Z"
+      "lastChecked": "2026-12-14T03:30:36Z"
     },
     {
       "id": "id_pmi",
@@ -676,7 +676,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:51:06Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_retail_sales",
@@ -699,7 +699,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:51:06Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "id_sbn10y",
@@ -721,7 +721,7 @@
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T01:01:32Z"
+      "lastChecked": "2026-12-14T03:30:19Z"
     },
     {
       "id": "id_sbn1y",
@@ -743,7 +743,7 @@
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T00:29:47Z"
+      "lastChecked": "2026-12-14T03:29:57Z"
     },
     {
       "id": "id_sbn20y",
@@ -765,7 +765,7 @@
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T01:01:35Z"
+      "lastChecked": "2026-12-14T03:30:23Z"
     },
     {
       "id": "id_sbn5y",
@@ -787,7 +787,7 @@
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T00:29:49Z"
+      "lastChecked": "2026-12-14T03:29:59Z"
     },
     {
       "id": "id_trade_balance",
@@ -809,7 +809,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T01:18:18Z"
+      "lastChecked": "2026-12-14T03:30:30Z"
     },
     {
       "id": "id_usdidr_bis",
@@ -831,7 +831,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T01:01:38Z"
+      "lastChecked": "2026-12-14T03:30:26Z"
     },
     {
       "id": "id_usdidr_jisdor",
@@ -853,7 +853,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-13T01:01:38Z"
+      "lastChecked": "2026-12-14T03:30:26Z"
     },
     {
       "id": "us_5y5y",
@@ -876,7 +876,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:27Z"
+      "lastChecked": "2026-12-14T03:31:56Z"
     },
     {
       "id": "us_breakeven10y",
@@ -899,7 +899,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:25Z"
+      "lastChecked": "2026-12-14T03:31:54Z"
     },
     {
       "id": "us_brent",
@@ -922,7 +922,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:49Z"
+      "lastChecked": "2026-12-14T03:32:18Z"
     },
     {
       "id": "us_broad_dollar",
@@ -945,7 +945,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:31Z"
+      "lastChecked": "2026-12-14T03:32:00Z"
     },
     {
       "id": "us_corecpi_mom",
@@ -967,7 +967,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:41Z"
+      "lastChecked": "2026-12-14T03:32:10Z"
     },
     {
       "id": "us_corecpi_yoy",
@@ -989,7 +989,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:39Z"
+      "lastChecked": "2026-12-14T03:32:08Z"
     },
     {
       "id": "us_cpi_mom",
@@ -1011,7 +1011,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:37Z"
+      "lastChecked": "2026-12-14T03:32:06Z"
     },
     {
       "id": "us_cpi_yoy",
@@ -1033,7 +1033,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:35Z"
+      "lastChecked": "2026-12-14T03:32:04Z"
     },
     {
       "id": "us_dxy",
@@ -1056,7 +1056,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:31Z"
+      "lastChecked": "2026-12-14T03:32:00Z"
     },
     {
       "id": "us_effr",
@@ -1079,7 +1079,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:15Z"
+      "lastChecked": "2026-12-14T03:31:44Z"
     },
     {
       "id": "us_fedfunds_lower",
@@ -1091,9 +1091,9 @@
       "name": "Fed funds target range, lower limit",
       "value": 4.0,
       "unit": "%",
-      "asOf": "2026-12-12",
+      "asOf": "2026-12-13",
       "prev": 4.0,
-      "prevAsOf": "2026-12-11",
+      "prevAsOf": "2026-12-12",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
@@ -1102,7 +1102,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:13Z"
+      "lastChecked": "2026-12-14T03:31:42Z"
     },
     {
       "id": "us_fedfunds_upper",
@@ -1114,9 +1114,9 @@
       "name": "Fed funds target range, upper limit",
       "value": 4.25,
       "unit": "%",
-      "asOf": "2026-12-12",
+      "asOf": "2026-12-13",
       "prev": 4.25,
-      "prevAsOf": "2026-12-11",
+      "prevAsOf": "2026-12-12",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
@@ -1125,7 +1125,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:12Z"
+      "lastChecked": "2026-12-14T03:31:41Z"
     },
     {
       "id": "us_gdpnow",
@@ -1148,7 +1148,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-13T02:07:47Z"
+      "lastChecked": "2026-12-14T03:32:16Z"
     },
     {
       "id": "us_nfci",
@@ -1171,7 +1171,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "weekly",
-      "lastChecked": "2026-12-13T02:07:33Z"
+      "lastChecked": "2026-12-14T03:32:02Z"
     },
     {
       "id": "us_payrolls_chg",
@@ -1194,7 +1194,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:43Z"
+      "lastChecked": "2026-12-14T03:32:12Z"
     },
     {
       "id": "us_real10y",
@@ -1217,7 +1217,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:23Z"
+      "lastChecked": "2026-12-14T03:31:52Z"
     },
     {
       "id": "us_termpremium10y",
@@ -1240,7 +1240,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:29Z"
+      "lastChecked": "2026-12-14T03:31:58Z"
     },
     {
       "id": "us_unemployment",
@@ -1263,7 +1263,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-13T02:07:45Z"
+      "lastChecked": "2026-12-14T03:32:14Z"
     },
     {
       "id": "us_ust10y",
@@ -1286,7 +1286,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:19Z"
+      "lastChecked": "2026-12-14T03:31:48Z"
     },
     {
       "id": "us_ust2y",
@@ -1309,7 +1309,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:17Z"
+      "lastChecked": "2026-12-14T03:31:46Z"
     },
     {
       "id": "us_ust30y",
@@ -1332,7 +1332,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-13T02:07:21Z"
+      "lastChecked": "2026-12-14T03:31:50Z"
     }
   ]
 }
