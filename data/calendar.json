@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-15T03:57:22Z",
+  "generated": "2026-12-16T03:21:49Z",
   "window": {
-    "from": "2026-12-01",
-    "to": "2027-01-26"
+    "from": "2026-12-02",
+    "to": "2027-01-27"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-15T03:55:02Z",
+      "checked": "2026-12-16T03:03:36Z",
       "status": "ok",
-      "events": 1,
+      "events": 2,
       "note": null
     },
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-15T03:55:30Z",
+      "checked": "2026-12-16T03:03:38Z",
       "status": "ok",
       "events": 7,
       "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
@@ -24,23 +24,23 @@
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-15T03:55:32Z",
+      "checked": "2026-12-16T03:03:40Z",
       "status": "ok",
-      "events": 16,
+      "events": 18,
       "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
     },
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-15T03:55:37Z",
+      "checked": "2026-12-16T03:03:44Z",
       "status": "ok",
-      "events": 8,
+      "events": 7,
       "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
     },
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-15T03:57:22Z",
+      "checked": "2026-12-16T03:21:49Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-15T03:57:22Z",
+      "checked": "2026-12-16T03:21:49Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-15T03:57:22Z",
+      "checked": "2026-12-16T03:21:49Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,58 +73,13 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-15T03:57:22Z",
+      "checked": "2026-12-16T03:21:49Z",
       "status": "ok",
-      "events": 2,
+      "events": 1,
       "note": null
     }
   ],
   "rows": [
-    {
-      "date": "2026-12-01",
-      "time": null,
-      "country": "US",
-      "event": "Job Openings and Labor Turnover (JOLTS)",
-      "type": "release",
-      "previous": null,
-      "actual": null,
-      "consensus": null,
-      "confirmed": false,
-      "source": "BLS (schedule via FRED)",
-      "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
-      "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule",
-      "_src": "bls_via_fred"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:00 WIB",
-      "country": "ID",
-      "event": "BPS releases: November 2026 inflation; October 2026 trade balance",
-      "type": "release",
-      "previous": null,
-      "actual": null,
-      "consensus": null,
-      "confirmed": false,
-      "source": "manual (news report, not an official BPS schedule)",
-      "url": "https://www.cnbcindonesia.com/research/20261129093133-128-789432/ada-9-kabar-genting-pekan-depan-pasar-ri-bersiap-hadapi-ujian",
-      "note": "date reported by CNBC Indonesia; no official BPS release calendar found",
-      "_src": "manual_list"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "6-Week Bill auction (reopening)",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.14,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 90 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
     {
       "date": "2026-12-02",
       "time": "08:30 ET",
@@ -507,12 +462,12 @@
       "event": "6-Week Bill auction (reopening)",
       "type": "auction",
       "previous": null,
-      "actual": null,
+      "actual": 4.135,
       "consensus": null,
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 90 bn",
+      "note": "offering USD 90 bn; actual = high discount rate (%)",
       "_src": "us_treasury_auctions"
     },
     {
@@ -529,6 +484,51 @@
       "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2730825.aspx",
       "note": "decision announced on the second day; from Bank Indonesia press release No. 27/308/DKom (Dec 2025); bi.go.id cannot be read by this program, so the dates were checked against several news reports of that release",
       "_src": "manual_list"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "17-Week Bill auction",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 75 bn",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "4-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 100 bn",
+      "_src": "us_treasury_auctions"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "11:30 ET",
+      "country": "US",
+      "event": "8-Week Bill auction (reopening)",
+      "type": "auction",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "us_treasury_auctions",
+      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
+      "note": "offering USD 95 bn",
+      "_src": "us_treasury_auctions"
     },
     {
       "date": "2026-12-18",
@@ -589,6 +589,21 @@
       "url": "https://www.bea.gov/news/schedule",
       "note": null,
       "_src": "bea"
+    },
+    {
+      "date": "2027-01-27",
+      "time": null,
+      "country": "US",
+      "event": "FOMC meeting (26-27 January 2027)",
+      "type": "meeting",
+      "previous": null,
+      "actual": null,
+      "consensus": null,
+      "confirmed": true,
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "note": "decision announced on the last day of the meeting",
+      "_src": "fomc"
     }
   ]
 }
