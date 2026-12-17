@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:03:36Z",
+  "generated": "2026-12-17T01:54:15Z",
   "rows": [
     {
       "id": "cmd_coal_newcastle_m",
@@ -18,11 +18,11 @@
       "chgPeriod": "m/m",
       "source": "World Bank Commodity Price Data (Pink Sheet)",
       "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-      "note": "fetch failed, showing last good value: ConnectionError: could not connect to www.worldbank.org: ConnectionError: HTTPSConnectionPool(host='www.worldbank.org', port=443): Max retries exceeded with url: /en/research/commodity-markets (Caused by NameResolutionError(\"HTTPSConnection(host='www.worldbank.org', port=443): Failed to resolve 'www.worldbank.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
-      "status": "failed",
+      "note": "monthly average, not a daily price; ICE Newcastle futures are licensed | unit in file: ($/mt)",
+      "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:14:03Z"
+      "lastChecked": "2026-12-17T00:11:15Z"
     },
     {
       "id": "cmd_cpo_m",
@@ -45,7 +45,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:14:48Z"
+      "lastChecked": "2026-12-17T00:11:19Z"
     },
     {
       "id": "cmd_gold_m",
@@ -68,7 +68,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:14:54Z"
+      "lastChecked": "2026-12-17T00:11:19Z"
     },
     {
       "id": "cmd_nickel_m",
@@ -91,7 +91,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:14:54Z"
+      "lastChecked": "2026-12-17T00:11:19Z"
     },
     {
       "id": "id_bi_deposit_facility",
@@ -113,7 +113,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:51:36Z"
+      "lastChecked": "2026-12-17T00:11:57Z"
     },
     {
       "id": "id_bi_lending_facility",
@@ -135,7 +135,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:51:36Z"
+      "lastChecked": "2026-12-17T00:11:57Z"
     },
     {
       "id": "id_birate",
@@ -157,7 +157,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:51:33Z"
+      "lastChecked": "2026-12-17T00:11:56Z"
     },
     {
       "id": "id_car_sales",
@@ -180,7 +180,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:29Z"
+      "lastChecked": "2026-12-17T01:24:54Z"
     },
     {
       "id": "id_cds5y",
@@ -203,7 +203,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:47Z"
+      "lastChecked": "2026-12-17T00:28:12Z"
     },
     {
       "id": "id_consumer_confidence",
@@ -226,7 +226,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:29Z"
+      "lastChecked": "2026-12-17T01:24:54Z"
     },
     {
       "id": "id_corecpi_yoy",
@@ -243,12 +243,12 @@
       "chg": -0.15,
       "chgPeriod": "m/m",
       "source": "BPS (Statistics Indonesia) official press release",
-      "url": "https://webapi.bps.go.id/download.php?f=AQAD7_iYgpSOad8cazgT784HDkH-atLg_1SDnSYGaInhnqQ7dz-k79FxAkipB1s-QhK0k6EgfesvttdsYrpQ_AlWw9j22oLTI0lRj_J2-2GylLEdviLvM-q4T8UzEWxVlIDEhBq4XUvb_s9Z5-vmQdpZ5kQrmwNnsj8NbUwCTWxPyX1TNUwVHUcG6TORmzqxQeig-1YTXpq28XR2W5GwZ5zhL5wpatXRUhkqTGvtT_1gqB-QSB-JAZkuFG6fwKEkFgmC2bV2idXFwDBgg15CZjkHVSAkFn4M5Ym0Pg",
+      "url": "https://webapi.bps.go.id/download.php?f=AQADE7G6sl3uZhNjDj81XKxNEPTz85lzZxrlcaRElLXsgaAZJ5u2Hzl4-hK0kp7DhBT0qQ1mPWXM1GDbFODsIS_AjxUKYQJeESZGsEUIvVn2Kk1sYy5DtsxHh_OmDpKRHctoWKyQFkWTOhTHFmLjk_95frArysE0f5J0e7p8LyeMovoU1wOb2AuluwwQ48CU6dhAb6g1ODRYstEumke-IZ5hnKydTvl9NGNF97qVdwLB2eXgCQrkgFMzP9X83O1txAhYrohOl6JFkfO9FDh2QImdTDMv-KhZAwdQMw",
       "note": "value as stated in the BPS press-release summary",
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:13Z"
+      "lastChecked": "2026-12-17T01:08:43Z"
     },
     {
       "id": "id_cpi_yoy",
@@ -271,7 +271,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:02Z"
+      "lastChecked": "2026-12-17T01:08:33Z"
     },
     {
       "id": "id_credit_yoy",
@@ -294,7 +294,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "id_current_account",
@@ -316,7 +316,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-16T00:51:49Z"
+      "lastChecked": "2026-12-17T00:52:02Z"
     },
     {
       "id": "id_deposit_yoy",
@@ -338,7 +338,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "id_external_debt",
@@ -360,7 +360,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:17:29Z"
+      "lastChecked": "2026-12-17T00:52:31Z"
     },
     {
       "id": "id_fx_reserves",
@@ -382,7 +382,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:51:49Z"
+      "lastChecked": "2026-12-17T00:52:02Z"
     },
     {
       "id": "id_gdp_yoy",
@@ -404,7 +404,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-16T02:17:29Z"
+      "lastChecked": "2026-12-17T00:52:31Z"
     },
     {
       "id": "id_hba_coal",
@@ -427,7 +427,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:33:41Z"
+      "lastChecked": "2026-12-17T00:11:54Z"
     },
     {
       "id": "id_hma_nickel",
@@ -450,7 +450,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:33:41Z"
+      "lastChecked": "2026-12-17T00:11:55Z"
     },
     {
       "id": "id_hr_cpo",
@@ -470,11 +470,11 @@
       "chgPeriod": null,
       "source": "Kementerian Perdagangan (Kemendag) press release",
       "url": "https://www.kemendag.go.id/berita/siaran-pers/periode-november-2026-hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-komoditas-lainnya-bervariasi",
-      "note": "official monthly reference price for CPO export duty; asOf is the month it applies to",
-      "status": "ok",
+      "note": "official monthly reference price for CPO export duty; asOf is the month it applies to | latest available data is for 2026-11-01",
+      "status": "stale",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T00:14:54Z"
+      "lastChecked": "2026-12-17T00:11:19Z"
     },
     {
       "id": "id_idx_sectors",
@@ -496,7 +496,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "id_ihsg",
@@ -518,7 +518,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "id_indonia",
@@ -541,7 +541,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:36Z"
+      "lastChecked": "2026-12-17T00:11:57Z"
     },
     {
       "id": "id_ldr",
@@ -563,7 +563,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "id_m2_yoy",
@@ -586,7 +586,7 @@
       "status": "stale",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:29Z"
+      "lastChecked": "2026-12-17T01:24:54Z"
     },
     {
       "id": "id_motorbike_sales",
@@ -609,7 +609,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:29Z"
+      "lastChecked": "2026-12-17T01:24:54Z"
     },
     {
       "id": "id_npl",
@@ -631,7 +631,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "id_oilgas_balance",
@@ -654,7 +654,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:17:08Z"
+      "lastChecked": "2026-12-17T00:52:10Z"
     },
     {
       "id": "id_pmi",
@@ -676,7 +676,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:29Z"
+      "lastChecked": "2026-12-17T01:24:54Z"
     },
     {
       "id": "id_retail_sales",
@@ -699,7 +699,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:27:29Z"
+      "lastChecked": "2026-12-17T01:24:54Z"
     },
     {
       "id": "id_sbn10y",
@@ -717,11 +717,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '15-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '16-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:41Z"
+      "lastChecked": "2026-12-17T00:28:07Z"
     },
     {
       "id": "id_sbn1y",
@@ -739,11 +739,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '15-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '16-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:36Z"
+      "lastChecked": "2026-12-17T00:11:57Z"
     },
     {
       "id": "id_sbn20y",
@@ -761,11 +761,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '15-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '16-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:44Z"
+      "lastChecked": "2026-12-17T00:28:10Z"
     },
     {
       "id": "id_sbn5y",
@@ -783,11 +783,11 @@
       "chgPeriod": "vs prior observation (d/d)",
       "source": "PHEI/IBPA Indonesia Government Securities Yield Curve",
       "url": "https://www.phei.co.id/Data/HPW-dan-Imbal-Hasil",
-      "note": "fetch failed, showing last good value: ValueError: time data '15-Desember-2026' does not match format '%d-%B-%Y'",
+      "note": "fetch failed, showing last good value: ValueError: time data '16-Desember-2026' does not match format '%d-%B-%Y'",
       "status": "failed",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:38Z"
+      "lastChecked": "2026-12-17T00:11:59Z"
     },
     {
       "id": "id_trade_balance",
@@ -809,7 +809,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:00:33Z"
+      "lastChecked": "2026-12-17T00:52:04Z"
     },
     {
       "id": "id_usdidr_bis",
@@ -831,7 +831,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:47Z"
+      "lastChecked": "2026-12-17T00:28:12Z"
     },
     {
       "id": "id_usdidr_jisdor",
@@ -853,7 +853,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-16T00:51:47Z"
+      "lastChecked": "2026-12-17T00:28:12Z"
     },
     {
       "id": "us_5y5y",
@@ -865,10 +865,10 @@
       "name": "5-year, 5-year forward inflation expectation",
       "value": 2.11,
       "unit": "%",
-      "asOf": "2026-12-15",
-      "prev": 2.09,
-      "prevAsOf": "2026-12-14",
-      "chg": 0.02,
+      "asOf": "2026-12-16",
+      "prev": 2.11,
+      "prevAsOf": "2026-12-15",
+      "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve Bank of St. Louis (FRED)",
       "url": "https://fred.stlouisfed.org/series/T5YIFR",
@@ -876,7 +876,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:53Z"
+      "lastChecked": "2026-12-17T01:37:09Z"
     },
     {
       "id": "us_breakeven10y",
@@ -886,12 +886,12 @@
         "growth_inflation"
       ],
       "name": "10-year breakeven inflation",
-      "value": 2.07,
+      "value": 2.09,
       "unit": "%",
-      "asOf": "2026-12-15",
-      "prev": 2.08,
-      "prevAsOf": "2026-12-14",
-      "chg": -0.01,
+      "asOf": "2026-12-16",
+      "prev": 2.07,
+      "prevAsOf": "2026-12-15",
+      "chg": 0.02,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve Bank of St. Louis (FRED)",
       "url": "https://fred.stlouisfed.org/series/T10YIE",
@@ -899,7 +899,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:51Z"
+      "lastChecked": "2026-12-17T01:37:07Z"
     },
     {
       "id": "us_brent",
@@ -909,12 +909,12 @@
         "global_drivers"
       ],
       "name": "Brent crude oil spot price",
-      "value": 101.36,
+      "value": 83.33,
       "unit": "USD/barrel",
-      "asOf": "2026-12-08",
-      "prev": 95.19,
-      "prevAsOf": "2026-12-07",
-      "chg": 6.17,
+      "asOf": "2026-12-15",
+      "prev": 84.28,
+      "prevAsOf": "2026-12-14",
+      "chg": -0.95,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US EIA via FRED",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
@@ -922,7 +922,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T03:03:33Z"
+      "lastChecked": "2026-12-17T01:54:13Z"
     },
     {
       "id": "us_broad_dollar",
@@ -945,7 +945,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:57Z"
+      "lastChecked": "2026-12-17T01:37:13Z"
     },
     {
       "id": "us_corecpi_mom",
@@ -967,7 +967,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:45:08Z"
+      "lastChecked": "2026-12-17T01:37:23Z"
     },
     {
       "id": "us_corecpi_yoy",
@@ -989,7 +989,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:45:06Z"
+      "lastChecked": "2026-12-17T01:37:21Z"
     },
     {
       "id": "us_cpi_mom",
@@ -1011,7 +1011,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:45:04Z"
+      "lastChecked": "2026-12-17T01:37:19Z"
     },
     {
       "id": "us_cpi_yoy",
@@ -1033,7 +1033,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:45:01Z"
+      "lastChecked": "2026-12-17T01:37:17Z"
     },
     {
       "id": "us_dxy",
@@ -1056,7 +1056,7 @@
       "status": "failed",
       "fallback": "news",
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:57Z"
+      "lastChecked": "2026-12-17T01:37:13Z"
     },
     {
       "id": "us_effr",
@@ -1068,9 +1068,9 @@
       "name": "Effective federal funds rate",
       "value": 4.14,
       "unit": "%",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "prev": 4.14,
-      "prevAsOf": "2026-12-11",
+      "prevAsOf": "2026-12-14",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "New York Fed via FRED",
@@ -1079,7 +1079,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:40Z"
+      "lastChecked": "2026-12-17T01:36:56Z"
     },
     {
       "id": "us_fedfunds_lower",
@@ -1091,9 +1091,9 @@
       "name": "Fed funds target range, lower limit",
       "value": 4.0,
       "unit": "%",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "prev": 4.0,
-      "prevAsOf": "2026-12-14",
+      "prevAsOf": "2026-12-15",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
@@ -1102,7 +1102,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:38Z"
+      "lastChecked": "2026-12-17T01:36:54Z"
     },
     {
       "id": "us_fedfunds_upper",
@@ -1114,9 +1114,9 @@
       "name": "Fed funds target range, upper limit",
       "value": 4.25,
       "unit": "%",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "prev": 4.25,
-      "prevAsOf": "2026-12-14",
+      "prevAsOf": "2026-12-15",
       "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve via FRED",
@@ -1125,7 +1125,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:37Z"
+      "lastChecked": "2026-12-17T01:36:53Z"
     },
     {
       "id": "us_gdpnow",
@@ -1135,12 +1135,12 @@
         "global_drivers"
       ],
       "name": "Atlanta Fed GDPNow (current-quarter nowcast)",
-      "value": 1.508,
+      "value": 1.6601,
       "unit": "% q/q annualised",
       "asOf": "2026-10-01",
       "prev": 3.2721,
       "prevAsOf": "2026-07-01",
-      "chg": -1.7641,
+      "chg": -1.612,
       "chgPeriod": "q/q",
       "source": "Federal Reserve Bank of Atlanta via FRED",
       "url": "https://fred.stlouisfed.org/series/GDPNOW",
@@ -1148,7 +1148,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "quarterly",
-      "lastChecked": "2026-12-16T03:03:31Z"
+      "lastChecked": "2026-12-17T01:54:10Z"
     },
     {
       "id": "us_nfci",
@@ -1158,12 +1158,12 @@
         "global_drivers"
       ],
       "name": "Chicago Fed National Financial Conditions Index",
-      "value": -0.422,
+      "value": -0.433,
       "unit": "index (0 = average; positive = tighter)",
-      "asOf": "2026-12-04",
-      "prev": -0.423,
-      "prevAsOf": "2026-11-27",
-      "chg": 0.001,
+      "asOf": "2026-12-11",
+      "prev": -0.429,
+      "prevAsOf": "2026-12-04",
+      "chg": -0.004,
       "chgPeriod": "w/w",
       "source": "Federal Reserve Bank of Chicago via FRED",
       "url": "https://fred.stlouisfed.org/series/NFCI",
@@ -1171,7 +1171,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "weekly",
-      "lastChecked": "2026-12-16T02:44:59Z"
+      "lastChecked": "2026-12-17T01:37:15Z"
     },
     {
       "id": "us_payrolls_chg",
@@ -1194,7 +1194,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:45:10Z"
+      "lastChecked": "2026-12-17T01:54:06Z"
     },
     {
       "id": "us_real10y",
@@ -1204,11 +1204,11 @@
         "global_drivers"
       ],
       "name": "10-year real yield (TIPS)",
-      "value": 2.78,
+      "value": 2.77,
       "unit": "%",
-      "asOf": "2026-12-14",
-      "prev": 2.79,
-      "prevAsOf": "2026-12-11",
+      "asOf": "2026-12-15",
+      "prev": 2.78,
+      "prevAsOf": "2026-12-14",
       "chg": -0.01,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "Federal Reserve H.15 via FRED",
@@ -1217,7 +1217,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:48Z"
+      "lastChecked": "2026-12-17T01:37:05Z"
     },
     {
       "id": "us_termpremium10y",
@@ -1240,7 +1240,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:55Z"
+      "lastChecked": "2026-12-17T01:37:11Z"
     },
     {
       "id": "us_unemployment",
@@ -1263,7 +1263,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "monthly",
-      "lastChecked": "2026-12-16T02:45:12Z"
+      "lastChecked": "2026-12-17T01:54:08Z"
     },
     {
       "id": "us_ust10y",
@@ -1273,11 +1273,11 @@
         "global_drivers"
       ],
       "name": "US Treasury 10-year yield",
-      "value": 4.86,
+      "value": 4.84,
       "unit": "%",
-      "asOf": "2026-12-14",
-      "prev": 4.88,
-      "prevAsOf": "2026-12-11",
+      "asOf": "2026-12-15",
+      "prev": 4.86,
+      "prevAsOf": "2026-12-14",
       "chg": -0.02,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US Treasury / Federal Reserve H.15 via FRED",
@@ -1286,7 +1286,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:44Z"
+      "lastChecked": "2026-12-17T01:37:01Z"
     },
     {
       "id": "us_ust2y",
@@ -1296,12 +1296,12 @@
         "global_drivers"
       ],
       "name": "US Treasury 2-year yield",
-      "value": 4.72,
+      "value": 4.67,
       "unit": "%",
-      "asOf": "2026-12-14",
-      "prev": 4.74,
-      "prevAsOf": "2026-12-11",
-      "chg": -0.02,
+      "asOf": "2026-12-15",
+      "prev": 4.72,
+      "prevAsOf": "2026-12-14",
+      "chg": -0.05,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US Treasury / Federal Reserve H.15 via FRED",
       "url": "https://fred.stlouisfed.org/series/DGS2",
@@ -1309,7 +1309,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:42Z"
+      "lastChecked": "2026-12-17T01:36:58Z"
     },
     {
       "id": "us_ust30y",
@@ -1321,10 +1321,10 @@
       "name": "US Treasury 30-year yield",
       "value": 5.24,
       "unit": "%",
-      "asOf": "2026-12-14",
-      "prev": 5.26,
-      "prevAsOf": "2026-12-11",
-      "chg": -0.02,
+      "asOf": "2026-12-15",
+      "prev": 5.24,
+      "prevAsOf": "2026-12-14",
+      "chg": 0.0,
       "chgPeriod": "vs prior observation (d/d)",
       "source": "US Treasury / Federal Reserve H.15 via FRED",
       "url": "https://fred.stlouisfed.org/series/DGS30",
@@ -1332,7 +1332,7 @@
       "status": "ok",
       "fallback": null,
       "frequency": "daily",
-      "lastChecked": "2026-12-16T02:44:46Z"
+      "lastChecked": "2026-12-17T01:37:03Z"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T03:21:49Z",
+  "generated": "2026-12-17T02:38:16Z",
   "window": {
-    "from": "2026-12-02",
-    "to": "2027-01-27"
+    "from": "2026-12-03",
+    "to": "2027-01-28"
   },
   "sources": [
     {
       "source": "fomc",
       "country": "US",
-      "checked": "2026-12-16T03:03:36Z",
+      "checked": "2026-12-17T01:54:15Z",
       "status": "ok",
       "events": 2,
       "note": null
@@ -16,23 +16,23 @@
     {
       "source": "bea",
       "country": "US",
-      "checked": "2026-12-16T03:03:38Z",
+      "checked": "2026-12-17T01:54:16Z",
       "status": "ok",
-      "events": 7,
+      "events": 6,
       "note": "BEA's schedule page lists upcoming releases only; past BEA releases appear once they have been seen on an earlier run"
     },
     {
       "source": "us_treasury_auctions",
       "country": "US",
-      "checked": "2026-12-16T03:03:40Z",
+      "checked": "2026-12-17T01:54:19Z",
       "status": "ok",
-      "events": 18,
+      "events": 17,
       "note": "only auctions Treasury has formally announced (usually up to about a week ahead) are listed"
     },
     {
       "source": "bls_via_fred",
       "country": "US",
-      "checked": "2026-12-16T03:03:44Z",
+      "checked": "2026-12-17T02:26:37Z",
       "status": "ok",
       "events": 7,
       "note": "BLS refuses automated access (HTTP 403); dates taken from FRED's copy of the BLS schedule"
@@ -40,7 +40,7 @@
     {
       "source": "bank_indonesia_rdg",
       "country": "ID",
-      "checked": "2026-12-16T03:21:49Z",
+      "checked": "2026-12-17T02:38:16Z",
       "status": "failed",
       "events": 0,
       "note": "bi.go.id refuses automated access (connection reset); not worked around; 2026 meeting dates are covered by the hand-entered list (manual_list)",
@@ -51,7 +51,7 @@
     {
       "source": "bps_release_calendar",
       "country": "ID",
-      "checked": "2026-12-16T03:21:49Z",
+      "checked": "2026-12-17T02:38:16Z",
       "status": "failed",
       "events": 0,
       "note": "BPS does not offer its release calendar in a machine-readable form (no calendar in the Web API; calendar pages not found); known dates are in the hand-entered list (manual_list)",
@@ -62,7 +62,7 @@
     {
       "source": "djppr_auction_schedule",
       "country": "ID",
-      "checked": "2026-12-16T03:21:49Z",
+      "checked": "2026-12-17T02:38:16Z",
       "status": "failed",
       "events": 0,
       "note": "djppr.kemenkeu.go.id is a JavaScript app whose data service has not been identified; the 'www.' address fails a security-certificate check",
@@ -73,43 +73,13 @@
     {
       "source": "manual_list",
       "country": "ID",
-      "checked": "2026-12-16T03:21:49Z",
+      "checked": "2026-12-17T02:38:16Z",
       "status": "ok",
       "events": 1,
       "note": null
     }
   ],
   "rows": [
-    {
-      "date": "2026-12-02",
-      "time": "08:30 ET",
-      "country": "US",
-      "event": "GDP by County and Personal Income by County, 2025",
-      "type": "release",
-      "previous": null,
-      "actual": null,
-      "consensus": null,
-      "confirmed": true,
-      "source": "BEA",
-      "url": "https://www.bea.gov/news/schedule",
-      "note": null,
-      "_src": "bea"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "11:30 ET",
-      "country": "US",
-      "event": "17-Week Bill auction",
-      "type": "auction",
-      "previous": null,
-      "actual": 4.315,
-      "consensus": null,
-      "confirmed": true,
-      "source": "us_treasury_auctions",
-      "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 75 bn; actual = high discount rate (%)",
-      "_src": "us_treasury_auctions"
-    },
     {
       "date": "2026-12-03",
       "time": "11:30 ET",
@@ -492,12 +462,12 @@
       "event": "17-Week Bill auction",
       "type": "auction",
       "previous": null,
-      "actual": null,
+      "actual": 4.365,
       "consensus": null,
       "confirmed": true,
       "source": "us_treasury_auctions",
       "url": "https://www.treasurydirect.gov/auctions/upcoming/",
-      "note": "offering USD 75 bn",
+      "note": "offering USD 75 bn; actual = high discount rate (%)",
       "_src": "us_treasury_auctions"
     },
     {
