@@ -1,6 +1,6 @@
 {
   "latest": {
-    "started": "2026-12-17T00:11:15Z",
+    "started": "2026-12-19T00:11:54Z",
     "modules": {
       "indicators": {
         "result": "ran",
@@ -9,24 +9,24 @@
           "stale": 2,
           "failed": 25
         },
-        "seconds": 6179.9
+        "seconds": 13937.3
       },
       "calendar": {
         "result": "ran",
         "summary": {
-          "events": 33,
+          "events": 35,
           "sources_ok": 5,
           "sources_failed": 3
         },
-        "seconds": 2641.5
+        "seconds": 1692.5
       },
       "auctions": {
         "result": "ran",
         "summary": {
-          "auctions": 1297,
+          "auctions": 1299,
           "sources_failed": 2
         },
-        "seconds": 1989.7
+        "seconds": 1922.9
       },
       "decisions": {
         "result": "ran",
@@ -34,7 +34,7 @@
           "meetings": 30,
           "failed": 1
         },
-        "seconds": 2614.9
+        "seconds": 999.4
       },
       "fiscal": {
         "result": "ran",
@@ -50,18 +50,18 @@
           "rows": 35,
           "failed": 10
         },
-        "seconds": 1.0
+        "seconds": 718.2
       },
       "news": {
         "result": "ran",
         "summary": {
-          "headlines": 2891,
+          "headlines": 2899,
           "sources_failed": 3
         },
-        "seconds": 6.7
+        "seconds": 10.9
       }
     },
-    "finished": "2026-12-17T03:55:15Z"
+    "finished": "2026-12-19T05:33:22Z"
   },
   "runs": [
     {
@@ -1379,7 +1379,144 @@
           "seconds": 6.7
         }
       },
-      "finished": "2026-12-17T03:55:15Z"
+      "finished": "2026-12-17T03:55:15Z",
+      "upload": {
+        "result": "uploaded",
+        "repo": "trisbhojwani/macro-tracker-data",
+        "branch": "main"
+      }
+    },
+    {
+      "started": "2026-12-18T00:11:14Z",
+      "modules": {
+        "indicators": {
+          "result": "ran",
+          "summary": {
+            "ok": 32,
+            "stale": 1,
+            "failed": 26
+          },
+          "seconds": 7751.0
+        },
+        "calendar": {
+          "result": "ran",
+          "summary": {
+            "events": 38,
+            "sources_ok": 5,
+            "sources_failed": 3
+          },
+          "seconds": 983.8
+        },
+        "auctions": {
+          "result": "ran",
+          "summary": {
+            "auctions": 1299,
+            "sources_failed": 2
+          },
+          "seconds": 881.0
+        },
+        "decisions": {
+          "result": "ran",
+          "summary": {
+            "meetings": 30,
+            "failed": 1
+          },
+          "seconds": 2784.7
+        },
+        "fiscal": {
+          "result": "ran",
+          "summary": {
+            "rows": 22,
+            "failed": 6
+          },
+          "seconds": 75.8
+        },
+        "flows": {
+          "result": "ran",
+          "summary": {
+            "rows": 35,
+            "failed": 10
+          },
+          "seconds": 2.3
+        },
+        "news": {
+          "result": "ran",
+          "summary": {
+            "headlines": 2899,
+            "sources_failed": 3
+          },
+          "seconds": 5.5
+        }
+      },
+      "finished": "2026-12-18T03:39:18Z",
+      "upload": {
+        "result": "failed",
+        "error": "TimeoutExpired: Command '['git', '-c', 'credential.helper=', 'pull', '--ff-only', 'origin', 'main']' timed out after 300 seconds"
+      }
+    },
+    {
+      "started": "2026-12-19T00:11:54Z",
+      "modules": {
+        "indicators": {
+          "result": "ran",
+          "summary": {
+            "ok": 32,
+            "stale": 2,
+            "failed": 25
+          },
+          "seconds": 13937.3
+        },
+        "calendar": {
+          "result": "ran",
+          "summary": {
+            "events": 35,
+            "sources_ok": 5,
+            "sources_failed": 3
+          },
+          "seconds": 1692.5
+        },
+        "auctions": {
+          "result": "ran",
+          "summary": {
+            "auctions": 1299,
+            "sources_failed": 2
+          },
+          "seconds": 1922.9
+        },
+        "decisions": {
+          "result": "ran",
+          "summary": {
+            "meetings": 30,
+            "failed": 1
+          },
+          "seconds": 999.4
+        },
+        "fiscal": {
+          "result": "ran",
+          "summary": {
+            "rows": 22,
+            "failed": 6
+          },
+          "seconds": 5.9
+        },
+        "flows": {
+          "result": "ran",
+          "summary": {
+            "rows": 35,
+            "failed": 10
+          },
+          "seconds": 718.2
+        },
+        "news": {
+          "result": "ran",
+          "summary": {
+            "headlines": 2899,
+            "sources_failed": 3
+          },
+          "seconds": 10.9
+        }
+      },
+      "finished": "2026-12-19T05:33:22Z"
     }
   ]
 }
